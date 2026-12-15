@@ -27,3 +27,7 @@ This is a static site. In GitHub Settings → Pages, choose Deploy from a branch
 ## Contributing
 
 Ideas: additional agent policies, scenarios, richer memory, telemetry, and accessible interfaces. Licensed under MIT.
+
+## v2: cooperative alliances and agent inspector
+
+Allies can share one food unit with a neighboring ally while keeping at least one. Cooperative AI agents consider sharing when an ally is low on food. The inspector shows current pacts, food sent/received and the chosen utility-ranked action with alternatives. These are heuristic scores, not hidden neural reasoning. Sharing does not create resources or points.
