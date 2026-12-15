@@ -1,0 +1,49 @@
+// AgentVerse simulation engine. No network or external dependencies.
+export function createWorld(seed=42,mode="play"){
+ let rng=Number(seed)>>>0;const rand=()=>{rng=(Math.imul(rng,1664525)+1013904223)>>>0;return rng/4294967296};
+ const width=15,height=10,limit=60,dirs=[[0,-1],[1,0],[0,1],[-1,0]],names=["You","Nova","Atlas","Echo","Orion","Vega"],colors=["#67e8f9","#a78bfa","#fbbf24","#34d399","#fb7185","#93c5fd"];
+ const cells=Array.from({length:width*height},(_,i)=>({x:i%width,y:Math.floor(i/width),kind:rand()<.13?"rock":rand()<.36?"food":rand()<.33?"ore":"plain",stock:0}));
+ const at=(x,y)=>x>=0&&x<width&&y>=0&&y<height?cells[y*width+x]:null;
+ for(const c of cells)c.stock=c.kind==="food"||c.kind==="ore"?2+Math.floor(rand()*4):0;
+ const starts=[[1,1],[13,8],[13,1],[1,8],[7,2],[7,7]];
+ const agents=names.map((name,id)=>({id,name:id===0&&mode==="watch"?"Sol":name,color:colors[id],x:starts[id][0],y:starts[id][1],energy:12,food:4,ore:0,score:0,alive:true,goal:"Explore",strategy:["balanced","cooperate","harvest","explore","compete","cooperate"][id],memory:{},pacts:[]}));
+ for(const a of agents){at(a.x,a.y).kind="plain";at(a.x,a.y).stock=0}
+ let turn=0,done=false;const events=[];const log=(a,msg)=>{events.unshift({turn,agent:a.name,message:msg});if(events.length>100)events.pop()};
+ const distance=(a,b)=>Math.abs(a.x-b.x)+Math.abs(a.y-b.y);
+ const occupied=(x,y,a)=>agents.some(b=>b.alive&&b.id!==a.id&&b.x===x&&b.y===y);
+ const canMove=(a,x,y)=>!!at(x,y)&&at(x,y).kind!=="rock"&&!occupied(x,y,a);
+ function paths(a){const q=[{x:a.x,y:a.y,steps:0,first:null}],seen=new Set([a.x+","+a.y]);for(let i=0;i<q.length;i++){const p=q[i];for(const [dx,dy] of dirs){const x=p.x+dx,y=p.y+dy,k=x+","+y;if(!seen.has(k)&&canMove(a,x,y)){seen.add(k);q.push({x,y,steps:p.steps+1,first:p.first||{dx,dy}})}}}return q;}
+ const adjacent=a=>agents.filter(b=>b.alive&&b.id!==a.id&&distance(a,b)===1);
+ function action(a,act){if(!a.alive||done)return false;const b=agents.find(x=>x.id===act.target);
+  switch(act.type){
+   case "move":{if(!dirs.some(d=>d[0]===act.dx&&d[1]===act.dy))return false;const x=a.x+act.dx,y=a.y+act.dy;if(!canMove(a,x,y)||a.energy<1)return false;a.x=x;a.y=y;a.energy--;return true}
+   case "gather":{const c=at(a.x,a.y);if(!c.stock||a.energy<1)return false;c.stock--;a.energy--;if(c.kind==="food")a.food++;else if(c.kind==="ore"){a.ore++;a.score+=2}else return false;log(a,"Gathered "+c.kind);return true}
+   case "rest":a.energy=Math.min(12,a.energy+4);return true;
+   case "eat":if(!a.food||a.energy>=12)return false;a.food--;a.energy=Math.min(12,a.energy+6);return true;
+   case "trade":if(!b||!b.alive||distance(a,b)!==1||a.ore<1||b.food<2)return false;a.ore--;b.ore++;b.food--;a.food++;log(a,"Traded ore for food with "+b.name);return true;
+   case "ally":if(!b||!b.alive||distance(a,b)!==1||a.pacts.includes(b.id))return false;if(b.id===0&&mode==="play"&&a.id!==0)return false;if(b.strategy==="compete"&&a.id!==0)return false;a.pacts.push(b.id);b.pacts.push(a.id);a.score+=3;b.score+=3;log(a,"Formed a pact with "+b.name);return true;
+   case "wait":return true;
+   default:return false;
+  }
+ }
+ function decide(a){
+ const near=adjacent(a),c=at(a.x,a.y),choices=[];
+ const offer=(act,u,goal)=>choices.push({act,u,goal});
+ offer({type:"rest"},a.energy<4?12:a.energy<9?3:-2,"Recover");
+ if(a.food&&a.energy<=6)offer({type:"eat"},15,"Refuel");
+ if(c.stock&&a.energy>0)offer({type:"gather"},c.kind==="food"?(a.food<4?14:4):9,"Gather "+c.kind);
+ for(const b of near){if(a.ore&&b.food>=2&&a.food<3)offer({type:"trade",target:b.id},13,"Trade with "+b.name);if(!a.pacts.includes(b.id)&&a.strategy!=="compete"&&(b.id!==0||mode==="watch")&&b.strategy!=="compete")offer({type:"ally",target:b.id},a.strategy==="cooperate"?13:6,"Ally with "+b.name)}
+ const reach=paths(a);for(const p of reach){if(!p.first||!a.energy)continue;const cell=at(p.x,p.y),visits=a.memory[p.x+","+p.y]||0;let u=1/(1+visits)-p.steps*.1;let goal="Explore";if(cell.stock){u=(cell.kind==="food"?(a.food<3?12:3):8)-p.steps*.75;goal="Seek "+cell.kind}if(a.strategy==="explore")u+=1/(1+visits);if(a.strategy==="harvest"&&cell.kind==="ore"&&cell.stock)u+=2;if(a.strategy==="compete"&&cell.kind==="ore"&&cell.stock)u+=3;if(a.strategy==="cooperate"&&agents.some(b=>b.id!==a.id&&b.alive&&!a.pacts.includes(b.id)&&distance(p,b)===1)){u+=2;goal="Meet a neighbor"}offer({type:"move",...p.first},u,goal);}
+ choices.sort((x,y)=>y.u-x.u);const chosen=choices[0];a.goal=chosen.goal;if(!action(a,chosen.act))action(a,{type:"rest"});a.memory[a.x+","+a.y]=(a.memory[a.x+","+a.y]||0)+1;
+ }
+ function step(input={type:"wait"}){
+ if(done)return false;if(mode==="play"&&!action(agents[0],input))return false;
+ turn++;
+ for(const a of agents)if(a.alive&&(a.id!==0||mode==="watch"))decide(a);
+ if(turn%5===0)for(const a of agents)if(a.alive){if(a.food>0)a.food--;else a.energy=Math.max(0,a.energy-3)}
+ if(turn%4===0)for(const c of cells)if((c.kind==="food"||c.kind==="ore")&&c.stock<5&&rand()<.22)c.stock++;
+ if(turn>=limit)done=true;return true;
+ }
+ function state(){return {width,height,turn,limit,done,mode,cells:cells.map(c=>({...c})),agents:agents.map(a=>({...a,pacts:[...a.pacts],memory:{...a.memory}})),events:events.map(e=>({...e})),leaderboard:[...agents].sort((a,b)=>b.score-a.score||b.ore-a.ore||a.id-b.id).map(a=>({id:a.id,name:a.name,score:a.score,ore:a.ore})),nearby:adjacent(agents[0]).map(a=>a.id)}}
+ return {step,state};
+}
