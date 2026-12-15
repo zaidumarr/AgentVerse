@@ -53,3 +53,18 @@ export function createWorld(seed=42,mode="play",profile=null){
  function state(){return {width,height,turn,limit,done,mode,cooperationBonus,market:{...market},cells:cells.map(c=>({...c})),agents:agents.map(a=>({...a,pacts:[...a.pacts],memory:{...a.memory},decision:a.decision?{...a.decision,alternatives:a.decision.alternatives.map(x=>({...x}))}:null})),events:events.map(e=>({...e})),leaderboard:[...agents].sort((a,b)=>b.score-a.score||b.ore-a.ore||a.id-b.id).map(a=>({id:a.id,name:a.name,score:a.score,ore:a.ore})),nearby:adjacent(agents[0]).map(a=>a.id)}}
  return {step,state};
 }
+
+export function readWorldLink(url){
+ const params=new URL(url).searchParams, raw=params.get('seed');
+ const seed=raw!==null&&/^\d{1,10}$/.test(raw)&&Number(raw)<=0xffffffff?Number(raw):42;
+ return {seed,mode:params.get('mode')==='watch'?'watch':'play'};
+}
+export function createWorldLink(url,seed,mode){
+ const link=new URL(url);
+ if(!['https:','http:'].includes(link.protocol))return null;
+ link.search='';
+ link.hash='';
+ link.searchParams.set('seed',String(Number(seed)>>>0));
+ link.searchParams.set('mode',mode==='watch'?'watch':'play');
+ return link.href;
+}

@@ -12,6 +12,8 @@ Clone or download the repository. From its directory, run `python3 -m http.serve
 
 Move with arrows or WASD; gather on resource tiles, eat food to recover, trade one ore for one food with an adjacent rival or form a pact. Ore earns 2 points; pacts earn 3 points. Every action advances the world one turn. Food is consumed every five turns. Watch mode lets every agent act.
 
+On the hosted page, select **Share this world** to copy a replay link for the current world seed and mode. Anyone who opens it starts the same world at turn zero; played turns are not included. On the downloaded offline page, share the seed and mode manually.
+
 ## Agent architecture
 
 Agents use goal scoring, breadth-first pathfinding, visit memory, resource budgets and distinct strategy preferences. They choose actions independently on each turn. This is utility-based agent AI, not neural reinforcement learning or an LLM.
