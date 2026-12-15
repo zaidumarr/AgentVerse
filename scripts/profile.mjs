@@ -1,0 +1,2 @@
+import {readFileSync} from 'node:fs';import {createWorld} from '../engine.mjs';import {makeProfile,parseProfile} from '../agent-profile.mjs';
+const seed=Number(process.argv[2]??42)>>>0;const profile=process.argv[3]?parseProfile(readFileSync(process.argv[3],'utf8')):null;const w=createWorld(seed,'watch',profile);while(!w.state().done)w.step();const s=w.state();const gifts=s.agents.reduce((n,a)=>n+a.sharedFood,0);console.log(JSON.stringify(makeProfile('AgentVerse',seed,s.turn*s.agents.length,Math.min(1,gifts/Math.max(1,s.turn*s.agents.length))),null,2));

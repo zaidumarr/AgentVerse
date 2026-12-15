@@ -1,5 +1,6 @@
 // AgentVerse simulation engine. No network or external dependencies.
-export function createWorld(seed=42,mode="play"){
+export function createWorld(seed=42,mode="play",profile=null){
+ const hint=profile?.skills?.cooperation;const cooperationBonus=Number.isFinite(hint)?4*Math.max(0,Math.min(1,hint)):0;
  let rng=Number(seed)>>>0;const rand=()=>{rng=(Math.imul(rng,1664525)+1013904223)>>>0;return rng/4294967296};
  const width=15,height=10,limit=60,dirs=[[0,-1],[1,0],[0,1],[-1,0]],names=["You","Nova","Atlas","Echo","Orion","Vega"],colors=["#67e8f9","#a78bfa","#fbbf24","#34d399","#fb7185","#93c5fd"];
  const cells=Array.from({length:width*height},(_,i)=>({x:i%width,y:Math.floor(i/width),kind:rand()<.13?"rock":rand()<.36?"food":rand()<.33?"ore":"plain",stock:0}));
@@ -37,7 +38,7 @@ export function createWorld(seed=42,mode="play"){
  offer({type:"rest"},a.energy<4?12:a.energy<9?3:-2,"Recover");
  if(a.food&&a.energy<=6)offer({type:"eat"},15,"Refuel");
  if(c.stock&&a.energy>0)offer({type:"gather"},c.kind==="food"?(a.food<4?14:4):9,"Gather "+c.kind);
- for(const b of near){if(a.pacts.includes(b.id)&&a.food>=3&&b.food<2&&a.strategy==="cooperate")offer({type:"share",target:b.id},16,"Help ally "+b.name);if(a.ore&&b.food>=2&&a.food<3)offer({type:"trade",target:b.id},13,"Trade with "+b.name);if(!a.pacts.includes(b.id)&&a.strategy!=="compete"&&(b.id!==0||mode==="watch")&&b.strategy!=="compete")offer({type:"ally",target:b.id},a.strategy==="cooperate"?13:6,"Ally with "+b.name)}
+ for(const b of near){if(a.pacts.includes(b.id)&&a.food>=3&&b.food<2&&a.strategy==="cooperate")offer({type:"share",target:b.id},16+cooperationBonus,"Help ally "+b.name);if(a.ore&&b.food>=2&&a.food<3)offer({type:"trade",target:b.id},13,"Trade with "+b.name);if(!a.pacts.includes(b.id)&&a.strategy!=="compete"&&(b.id!==0||mode==="watch")&&b.strategy!=="compete")offer({type:"ally",target:b.id},a.strategy==="cooperate"?13:6,"Ally with "+b.name)}
  const reach=paths(a);for(const p of reach){if(!p.first||!a.energy)continue;const cell=at(p.x,p.y),visits=a.memory[p.x+","+p.y]||0;let u=1/(1+visits)-p.steps*.1;let goal="Explore";if(cell.stock){u=(cell.kind==="food"?(a.food<3?12:3):8)-p.steps*.75;goal="Seek "+cell.kind}if(a.strategy==="explore")u+=1/(1+visits);if(a.strategy==="harvest"&&cell.kind==="ore"&&cell.stock)u+=2;if(a.strategy==="compete"&&cell.kind==="ore"&&cell.stock)u+=3;if(a.strategy==="cooperate"&&agents.some(b=>b.id!==a.id&&b.alive&&!a.pacts.includes(b.id)&&distance(p,b)===1)){u+=2;goal="Meet a neighbor"}offer({type:"move",...p.first},u,goal);}
  choices.sort((x,y)=>y.u-x.u);const chosen=choices[0];a.goal=chosen.goal;const success=action(a,chosen.act);if(!success)action(a,{type:"rest"});a.decision={action:success?chosen.act.type:"rest",goal:chosen.goal,utility:chosen.u,alternatives:choices.slice(1,4).map(x=>({action:x.act.type,goal:x.goal,utility:x.u})),fallback:!success};a.memory[a.x+","+a.y]=(a.memory[a.x+","+a.y]||0)+1;
  }
@@ -49,6 +50,6 @@ export function createWorld(seed=42,mode="play"){
  if(turn%4===0)for(const c of cells)if((c.kind==="food"||c.kind==="ore")&&c.stock<5&&rand()<.22)c.stock++;
  if(turn>=limit)done=true;return true;
  }
- function state(){return {width,height,turn,limit,done,mode,market:{...market},cells:cells.map(c=>({...c})),agents:agents.map(a=>({...a,pacts:[...a.pacts],memory:{...a.memory},decision:a.decision?{...a.decision,alternatives:a.decision.alternatives.map(x=>({...x}))}:null})),events:events.map(e=>({...e})),leaderboard:[...agents].sort((a,b)=>b.score-a.score||b.ore-a.ore||a.id-b.id).map(a=>({id:a.id,name:a.name,score:a.score,ore:a.ore})),nearby:adjacent(agents[0]).map(a=>a.id)}}
+ function state(){return {width,height,turn,limit,done,mode,cooperationBonus,market:{...market},cells:cells.map(c=>({...c})),agents:agents.map(a=>({...a,pacts:[...a.pacts],memory:{...a.memory},decision:a.decision?{...a.decision,alternatives:a.decision.alternatives.map(x=>({...x}))}:null})),events:events.map(e=>({...e})),leaderboard:[...agents].sort((a,b)=>b.score-a.score||b.ore-a.ore||a.id-b.id).map(a=>({id:a.id,name:a.name,score:a.score,ore:a.ore})),nearby:adjacent(agents[0]).map(a=>a.id)}}
  return {step,state};
 }
