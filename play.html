@@ -1,7 +1,8 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AgentVerse · ServeMaison</title><style>
 *{box-sizing:border-box}body{margin:0;background:#0c1520;color:#f0f5fb;font:14px system-ui}main{max-width:1120px;margin:auto;padding:24px 14px}header{border-bottom:1px solid #324254;margin-bottom:16px}h1{font-size:clamp(32px,6vw,56px);letter-spacing:-2px;margin:6px 0}h2{font-size:16px;margin:0 0 12px}p,small{color:#aabbd0}.eyebrow{color:#67e8f9;font-size:11px;font-weight:800;letter-spacing:2px}.controls,.actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}button,select,input{font:inherit}button{background:#203448;color:#e7f0fd;border:1px solid #405c72;border-radius:8px;padding:9px 13px;cursor:pointer;font-weight:650}button.primary{background:#67e8f9;color:#10202e;border-color:transparent}button:disabled{opacity:.45;cursor:default}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #67e8f9}input,select{background:#172637;color:white;border:1px solid #405c72;border-radius:7px;padding:8px}input{width:90px}.layout{display:grid;grid-template-columns:minmax(0,2fr) minmax(230px,1fr);gap:14px;margin-top:16px}.card{background:#142230;border:1px solid #2d4255;padding:14px;border-radius:13px;margin-bottom:12px}.board{display:grid;gap:3px;touch-action:manipulation}.tile{aspect-ratio:1;min-width:0;border:1px solid #43536b;border-radius:4px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;font-size:clamp(10px,2vw,21px);padding:0}.tile .pawn{display:inline-grid;place-items:center;width:74%;height:74%;border-radius:50%;font-size:clamp(8px,1.7vw,15px);font-weight:900;color:#091420;z-index:1;border:1px solid #fff6}.tile .stock{position:absolute;right:1px;bottom:0;font-size:9px;color:#fff9}.tile .shelter{position:absolute;left:2px;top:0;font-size:11px;color:#fff}.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:12px 0}.stat{background:#1b2e40;border-radius:7px;padding:8px}.stat b{font-size:20px;display:block;color:#67e8f9}.agent{border-bottom:1px solid #2d4255;padding:9px 0}.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}.logs{height:180px;overflow:auto}.log{padding:6px 0;border-bottom:1px solid #263748;font-size:12px}.directions{display:flex;gap:5px;margin:12px 0}.status{min-height:22px;color:#fbbf24}.goal{font-size:12px;color:#9fb3c9}.bar{height:4px;background:#334155;margin-top:4px}.bar b{display:block;height:100%;background:#67e8f9}a{color:#67e8f9}@media(max-width:700px){.layout{grid-template-columns:1fr}.card{padding:10px}.board{gap:2px}.stats{grid-template-columns:repeat(3,minmax(0,1fr))}}
 </style><main><header><div class="eyebrow">SERVEMAISON OPEN ARCADE · COOPERATE · COMPETE · EVOLVE</div><h1>AgentVerse</h1><p>Build alliances, trade resources and outscore five autonomous rivals in 60 turns.</p></header>
-<div class="controls"><label>World seed <input id="seed" type="number" value="42"></label><label>Mode <select id="mode"><option value="play">Play</option><option value="watch">Watch AI</option></select></label><button id="reset">New world</button><button id="step" class="primary">Next turn</button><button id="auto">Auto play AI</button></div>
+<div class="controls"><label>World seed <input id="seed" type="number" value="42"></label><label>Mode <select id="mode"><option value="play">Play</option><option value="watch">Watch AI</option></select></label><button id="reset">New world</button><button id="step" class="primary">Next turn</button><button id="auto">Auto play AI</button><button id="share" type="button" hidden>Share this world</button></div>
+<div id="share-panel" class="card" hidden><label>Replay link <input id="share-link" type="url" size="38" readonly></label><p id="share-status" role="status"></p></div>
 <div class="layout"><div><section class="card"><h2 id="turn">World</h2><div id="board" class="board" aria-label="Game board"></div><p>🌿 Food · ◆ Ore · ▪ Rock · colored agents</p><div id="stats" class="stats"></div><div class="directions"><button data-move="0,-1" aria-label="Move up">↑</button><button data-move="-1,0" aria-label="Move left">←</button><button data-move="0,1" aria-label="Move down">↓</button><button data-move="1,0" aria-label="Move right">→</button></div><div class="actions" id="actions"></div><div id="status" class="status" role="status"></div></section><section class="card"><h2>How to play</h2><p>Move with arrows or WASD; gather on resource tiles, eat food to recover, trade one ore for one food with an adjacent rival or form a pact. Ore earns 2 points; pacts earn 3 points. Every action advances the world one turn. Food is consumed every five turns. Watch mode lets every agent act.</p></section></div><aside><section class="card"><h2>Agent leaderboard</h2><div id="agents"></div></section><section class="card"><h2>Agent activity</h2><div id="logs" class="logs"></div></section><section class="card"><h2>How the AI works</h2><p>Agents use goal scoring, breadth-first pathfinding, visit memory, resource budgets and distinct strategy preferences. They choose actions independently on each turn. This is utility-based agent AI, not neural reinforcement learning or an LLM.</p></section></aside></div><p><a href="https://github.com/zaidumarr/AgentVerse">Open-source code</a> · MIT license · No API keys</p></main>
 <script>
 // AgentVerse simulation engine. No network or external dependencies.
@@ -54,11 +55,44 @@ function createWorld(seed=42,mode="play"){
  return {step,state};
 }
 
+function readWorldLink(url){
+ const params=new URL(url).searchParams, raw=params.get('seed');
+ const seed=raw!==null&&/^\d{1,10}$/.test(raw)&&Number(raw)<=0xffffffff?Number(raw):42;
+ return {seed,mode:params.get('mode')==='watch'?'watch':'play'};
+}
+function createWorldLink(url,seed,mode){
+ const link=new URL(url);
+ if(!['https:','http:'].includes(link.protocol))return null;
+ link.search='';
+ link.hash='';
+ link.searchParams.set('seed',String(Number(seed)>>>0));
+ link.searchParams.set('mode',mode==='watch'?'watch':'play');
+ return link.href;
+}
+
 
 const $=id=>document.getElementById(id), kinds={"food":"#285742","ore":"#655324","rock":"#111827","plain":"#233747"},symbols={"food":"🌿","ore":"◆","rock":"▪","plain":""},stats=["energy","food","ore","score"],actions=[["gather","Gather"],["eat","Eat"],["rest","Rest"],["trade","Trade ore"],["ally","Form pact"],["wait","Wait"]];
-let game=createWorld(),timer=null;
+let active=readWorldLink(location.href),game=createWorld(active.seed,active.mode),timer=null,shareAttempt=0;
+$('seed').value=active.seed;
+$('mode').value=active.mode;
+$('share').hidden=!createWorldLink(location.href,active.seed,active.mode);
+$('share').onclick=async()=>{
+ const link=createWorldLink(location.href,active.seed,active.mode);
+ if(!link)return;
+ const attempt=++shareAttempt;
+ $('share-panel').hidden=false;
+ $('share-link').value=link;
+ $('share-link').focus();
+ $('share-link').select();
+ $('share-status').textContent='Copy this link to share the starting world, not your progress.';
+ try{
+  if(!navigator.clipboard)return;
+  await navigator.clipboard.writeText(link);
+  if(attempt===shareAttempt)$('share-status').textContent='Replay link copied. Your current progress is not included.';
+ }catch{}
+};
 function stop(){clearInterval(timer);timer=null;$('auto').textContent='Auto play AI'}
-function reset(){stop();game=createWorld(Number($('seed').value)||0,$('mode').value);$('status').textContent='';render()}
+function reset(){stop();active={seed:Number($('seed').value)>>>0,mode:$('mode').value};$('seed').value=active.seed;game=createWorld(active.seed,active.mode);shareAttempt++;$('share-panel').hidden=true;$('status').textContent='';render()}
 function run(act){if(!game.step(act)){$('status').textContent=game.state().done?'Game ended. Start a new world.':'Action unavailable on this tile or with current resources.';return}$('status').textContent='';render()}
 function render(){const s=game.state(),player=s.agents[0];$('turn').textContent='Turn '+s.turn+' / '+s.limit+(s.weather?' · '+s.weather:'')+(s.done?' · Game over':'');$('board').style.gridTemplateColumns='repeat('+s.width+',minmax(0,1fr))';$('board').replaceChildren();for(const cell of s.cells){const b=document.createElement('button');b.className='tile';b.style.background=kinds[cell.kind];b.title=cell.kind+' ('+cell.x+','+cell.y+') stock '+cell.stock;const a=s.agents.filter(x=>x.alive&&x.x===cell.x&&x.y===cell.y);b.setAttribute('aria-label',b.title+(a.length?' '+a.map(x=>x.name).join(', '):''));if(a.length){const t=document.createElement('span');t.className='pawn';t.style.background=a[0].color;t.textContent=a.length>1?a.length:a[0].name[0];b.append(t)}else b.textContent=symbols[cell.kind]||'';if(cell.stock&&cell.kind!=='plain'&&cell.kind!=='rock'){const t=document.createElement('span');t.className='stock';t.textContent=cell.stock;b.append(t)}if(cell.shelter){const t=document.createElement('span');t.className='shelter';t.textContent='⌂';b.append(t)}b.onclick=()=>{if(s.mode!=='play')return;const dx=cell.x-player.x,dy=cell.y-player.y;if(Math.abs(dx)+Math.abs(dy)===1)run({type:'move',dx,dy});else if(dx===0&&dy===0)run({type:'gather'})};$('board').append(b)}
 $('stats').innerHTML=stats.map(k=>'<div class="stat"><small>'+({hunger:'Fullness',thirst:'Hydration'}[k]||k)+'</small><b>'+player[k]+'</b></div>').join('');
