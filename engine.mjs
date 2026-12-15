@@ -68,3 +68,13 @@ export function createWorldLink(url,seed,mode){
  link.searchParams.set('mode',mode==='watch'?'watch':'play');
  return link.href;
 }
+
+// Versioned local replay. Never execute file content.
+export function restoreReplay(input){
+ if(typeof input==='string'&&input.length>65536)throw new RangeError('Replay too large');
+ const p=typeof input==='string'?JSON.parse(input):input;
+ if(!p||p.schema!=='agentverse-replay-v1'||!Number.isInteger(p.seed)||p.seed<0||p.seed>4294967295||!['play','watch'].includes(p.mode)||!Array.isArray(p.actions)||p.actions.length>60)throw new TypeError('Invalid replay metadata');
+ const game=createWorld(p.seed,p.mode),actions=[];
+ for(const raw of p.actions){if(!raw||!["move","gather","eat","rest","trade","ally","share","buyFood","sellOre","wait"].includes(raw.type)||p.mode==='watch'&&raw.type!=='wait')throw new TypeError('Invalid replay action');const a={type:raw.type};if(a.type==='move'){if(![[0,1],[0,-1],[1,0],[-1,0]].some(([x,y])=>x===raw.dx&&y===raw.dy))throw new TypeError('Invalid direction');a.dx=raw.dx;a.dy=raw.dy;}if(["trade","ally","share"].includes(a.type)){if(!Number.isInteger(raw.target)||raw.target<1||raw.target>5)throw new TypeError('Invalid target');a.target=raw.target;}if(!game.step(a))throw new Error('Invalid action at turn '+(actions.length+1));actions.push(a);}
+ return {game,replay:{schema:p.schema,seed:p.seed,mode:p.mode,actions}};
+}

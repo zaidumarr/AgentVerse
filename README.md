@@ -39,3 +39,7 @@ Allies can share one food unit with a neighboring ally while keeping at least on
 A finite global market trades food and ore for credits; prices change with inventory. Agents can buy or sell as one action. Credits are conserved between the market and agents. This is a simple shared economy, not a civilization, negotiation or production simulation yet.
 
 Run `node scripts/benchmark.mjs` to export ten deterministic simulations as JSON. See docs/ARCHITECTURE.md and docs/ROADMAP.md.
+
+## Save and replay
+
+Download a local JSON replay after playing or observing agents. Load it to reconstruct the world from its seed, mode and successful actions. Invalid, oversized or out-of-range replay files are rejected without replacing the current game. Replays are intended for the same engine version; future rule changes may alter outcomes. No network, accounts or personal data. The earlier world-sharing feature (where present) shares only the starting seed, not progress.

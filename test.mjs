@@ -28,3 +28,6 @@ test('portable cooperation hint is bounded and optional',()=>{const w=createWorl
 
 import {makeProfile,parseProfile} from './agent-profile.mjs';
 test('portable profile schema roundtrip and rejects invalid values',()=>{const p=makeProfile('AgentVerse',42,60,.3,[{concept:'tree',signal:'zu'}]);assert.deepEqual(parseProfile(JSON.stringify(p)),p);assert.throws(()=>parseProfile({...p,skills:{cooperation:5}}),TypeError);assert.throws(()=>parseProfile({...p,memory:{protocol:[{concept:'x'.repeat(81),signal:'a'}]}}),TypeError);assert.equal(parseProfile({...p,untrusted:'ignored'}).untrusted,undefined)});
+
+import {restoreReplay} from './engine.mjs';
+test('replay restores exact seeded state for play and watch',()=>{for(const mode of ['play','watch']){const game=createWorld(42,mode);const actions=[];for(let i=0;i<15&&!game.state().done;i++){assert.ok(game.step({type:'wait'}));actions.push({type:'wait'})}const payload={schema:'agentverse-replay-v1',seed:42,mode,actions};const restored=restoreReplay(JSON.stringify(payload));assert.deepEqual(restored.game.state(),game.state());assert.deepEqual(restored.replay,payload);assert.throws(()=>restoreReplay({...payload,actions:[{type:'move',dx:99,dy:0}]}));assert.throws(()=>restoreReplay({...payload,actions:Array(100).fill({type:'wait'})}));assert.throws(()=>restoreReplay({...payload,seed:-1}));}});
