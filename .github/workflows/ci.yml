@@ -1,0 +1,25 @@
+name: CI
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  test:
+    name: Engine tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Run regression tests
+        run: node --test test.mjs
+      - name: Check generated offline bundle
+        run: node scripts/build-offline.mjs --check
+      - name: Validate browser script syntax
+        run: |
+          node --input-type=module -e "import {readFileSync,writeFileSync} from 'node:fs'; const h=readFileSync('play.html','utf8'); const m=h.match(/<script>([\\s\\S]*?)<\\/script>/); if(!m) throw Error('Missing script'); writeFileSync('/tmp/game-check.cjs',m[1]);"
+          node --check /tmp/game-check.cjs

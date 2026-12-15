@@ -1,0 +1,6 @@
+# All changes require maintainer review when a matching branch rule is enabled.
+* @zaidumarr
+/.github/ @zaidumarr
+/engine.mjs @zaidumarr
+/LICENSE @zaidumarr
+/SECURITY.md @zaidumarr
