@@ -1,0 +1,2 @@
+import {createWorld} from '../engine.mjs';
+const runs=Array.from({length:10},(_,seed)=>{const w=createWorld(seed,'watch');while(!w.state().done)w.step();const s=w.state();return {seed,turns:s.turn,market:s.market,agents:s.agents.map(a=>({id:a.id,score:a.score,credits:a.credits,sharedFood:a.sharedFood,receivedFood:a.receivedFood,marketTrades:a.marketTrades,pacts:a.pacts.length}))}});console.log(JSON.stringify({schema:'agentverse-benchmark-v1',runs},null,2));

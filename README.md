@@ -29,3 +29,13 @@ This is a static site. In GitHub Settings → Pages, choose Deploy from a branch
 ## Contributing
 
 Ideas: additional agent policies, scenarios, richer memory, telemetry, and accessible interfaces. Licensed under MIT.
+
+## v2: cooperative alliances and agent inspector
+
+Allies can share one food unit with a neighboring ally while keeping at least one. Cooperative AI agents consider sharing when an ally is low on food. The inspector shows current pacts, food sent/received and the chosen utility-ranked action with alternatives. These are heuristic scores, not hidden neural reasoning. Sharing does not create resources or points.
+
+## P2: shared market prototype
+
+A finite global market trades food and ore for credits; prices change with inventory. Agents can buy or sell as one action. Credits are conserved between the market and agents. This is a simple shared economy, not a civilization, negotiation or production simulation yet.
+
+Run `node scripts/benchmark.mjs` to export ten deterministic simulations as JSON. See docs/ARCHITECTURE.md and docs/ROADMAP.md.
