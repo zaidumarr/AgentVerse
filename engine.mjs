@@ -6,9 +6,9 @@ export function createWorld(seed=42,mode="play"){
  const at=(x,y)=>x>=0&&x<width&&y>=0&&y<height?cells[y*width+x]:null;
  for(const c of cells)c.stock=c.kind==="food"||c.kind==="ore"?2+Math.floor(rand()*4):0;
  const starts=[[1,1],[13,8],[13,1],[1,8],[7,2],[7,7]];
- const agents=names.map((name,id)=>({id,name:id===0&&mode==="watch"?"Sol":name,color:colors[id],x:starts[id][0],y:starts[id][1],energy:12,food:4,ore:0,score:0,alive:true,goal:"Explore",strategy:["balanced","cooperate","harvest","explore","compete","cooperate"][id],memory:{},pacts:[],sharedFood:0,receivedFood:0,decision:null}));
+ const agents=names.map((name,id)=>({id,name:id===0&&mode==="watch"?"Sol":name,color:colors[id],x:starts[id][0],y:starts[id][1],energy:12,food:4,ore:0,score:0,alive:true,goal:"Explore",strategy:["balanced","cooperate","harvest","explore","compete","cooperate"][id],memory:{},pacts:[],sharedFood:0,receivedFood:0,decision:null,credits:10,marketTrades:0}));
  for(const a of agents){at(a.x,a.y).kind="plain";at(a.x,a.y).stock=0}
- let turn=0,done=false;const events=[];const log=(a,msg)=>{events.unshift({turn,agent:a.name,message:msg});if(events.length>100)events.pop()};
+ let turn=0,done=false;const market={food:12,ore:0,credits:100};const events=[];const log=(a,msg)=>{events.unshift({turn,agent:a.name,message:msg});if(events.length>100)events.pop()};
  const distance=(a,b)=>Math.abs(a.x-b.x)+Math.abs(a.y-b.y);
  const occupied=(x,y,a)=>agents.some(b=>b.alive&&b.id!==a.id&&b.x===x&&b.y===y);
  const canMove=(a,x,y)=>!!at(x,y)&&at(x,y).kind!=="rock"&&!occupied(x,y,a);
@@ -23,6 +23,8 @@ export function createWorld(seed=42,mode="play"){
    case "trade":if(!b||!b.alive||distance(a,b)!==1||a.ore<1||b.food<2)return false;a.ore--;b.ore++;b.food--;a.food++;log(a,"Traded ore for food with "+b.name);return true;
    case "ally":if(!b||!b.alive||distance(a,b)!==1||a.pacts.includes(b.id))return false;if(b.id===0&&mode==="play"&&a.id!==0)return false;if(b.strategy==="compete"&&a.id!==0)return false;a.pacts.push(b.id);b.pacts.push(a.id);a.score+=3;b.score+=3;log(a,"Formed a pact with "+b.name);return true;
    case "share":if(!b||!b.alive||distance(a,b)!==1||!a.pacts.includes(b.id)||a.food<2)return false;a.food--;b.food++;a.sharedFood++;b.receivedFood++;log(a,"Shared food with "+b.name);return true;
+   case "buyFood":{const price=market.food<5?3:2;if(a.credits<price||market.food<1)return false;a.credits-=price;market.credits+=price;market.food--;a.food++;a.marketTrades++;log(a,"Bought food for "+price+" credits");return true;}
+   case "sellOre":{const price=market.ore>=10?1:2;if(a.ore<1||market.credits<price)return false;a.ore--;market.ore++;a.credits+=price;market.credits-=price;a.marketTrades++;log(a,"Sold ore for "+price+" credits");return true;}
    case "wait":return true;
    default:return false;
   }
@@ -30,6 +32,8 @@ export function createWorld(seed=42,mode="play"){
  function decide(a){
  const near=adjacent(a),c=at(a.x,a.y),choices=[];
  const offer=(act,u,goal)=>choices.push({act,u,goal});
+ if(a.food<2&&market.food>0&&a.credits>=(market.food<5?3:2))offer({type:"buyFood"},14,"Buy food at market");
+ if(a.ore>2&&market.credits>=(market.ore>=10?1:2)&&a.credits<7)offer({type:"sellOre"},10,"Sell ore at market");
  offer({type:"rest"},a.energy<4?12:a.energy<9?3:-2,"Recover");
  if(a.food&&a.energy<=6)offer({type:"eat"},15,"Refuel");
  if(c.stock&&a.energy>0)offer({type:"gather"},c.kind==="food"?(a.food<4?14:4):9,"Gather "+c.kind);
@@ -45,6 +49,6 @@ export function createWorld(seed=42,mode="play"){
  if(turn%4===0)for(const c of cells)if((c.kind==="food"||c.kind==="ore")&&c.stock<5&&rand()<.22)c.stock++;
  if(turn>=limit)done=true;return true;
  }
- function state(){return {width,height,turn,limit,done,mode,cells:cells.map(c=>({...c})),agents:agents.map(a=>({...a,pacts:[...a.pacts],memory:{...a.memory},decision:a.decision?{...a.decision,alternatives:a.decision.alternatives.map(x=>({...x}))}:null})),events:events.map(e=>({...e})),leaderboard:[...agents].sort((a,b)=>b.score-a.score||b.ore-a.ore||a.id-b.id).map(a=>({id:a.id,name:a.name,score:a.score,ore:a.ore})),nearby:adjacent(agents[0]).map(a=>a.id)}}
+ function state(){return {width,height,turn,limit,done,mode,market:{...market},cells:cells.map(c=>({...c})),agents:agents.map(a=>({...a,pacts:[...a.pacts],memory:{...a.memory},decision:a.decision?{...a.decision,alternatives:a.decision.alternatives.map(x=>({...x}))}:null})),events:events.map(e=>({...e})),leaderboard:[...agents].sort((a,b)=>b.score-a.score||b.ore-a.ore||a.id-b.id).map(a=>({id:a.id,name:a.name,score:a.score,ore:a.ore})),nearby:adjacent(agents[0]).map(a=>a.id)}}
  return {step,state};
 }
