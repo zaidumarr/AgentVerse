@@ -1,0 +1,27 @@
+# AgentVerse
+
+Build alliances, trade resources and outscore five autonomous rivals in 60 turns.
+
+An open-source agent simulation by ServeMaison LLC.
+
+## Play locally
+
+Clone or download the repository. From its directory, run `python3 -m http.server 8000` and open http://localhost:8000. No API key, account or npm install needed. Select Play or Watch AI and change the seed to reproduce worlds.
+
+Move with arrows or WASD; gather on resource tiles, eat food to recover, trade one ore for one food with an adjacent rival or form a pact. Ore earns 2 points; pacts earn 3 points. Every action advances the world one turn. Food is consumed every five turns. Watch mode lets every agent act.
+
+## Agent architecture
+
+Agents use goal scoring, breadth-first pathfinding, visit memory, resource budgets and distinct strategy preferences. They choose actions independently on each turn. This is utility-based agent AI, not neural reinforcement learning or an LLM.
+
+## Tests
+
+Run `node --test test.mjs` with Node.js 18+. The deterministic engine is separated from the browser interface. Tests cover seeded simulations, resource bounds, ending conditions and invalid moves.
+
+## Hosting
+
+This is a static site. In GitHub Settings → Pages, choose Deploy from a branch, main, /(root), Save. After a successful Pages deployment, the repository's Pages settings will display the public URL. No server-side API required.
+
+## Contributing
+
+Ideas: additional agent policies, scenarios, richer memory, telemetry, and accessible interfaces. Licensed under MIT.
