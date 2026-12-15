@@ -6,6 +6,8 @@ An open-source agent simulation by ServeMaison LLC.
 
 ## Play locally
 
+**Quick start:** Download [`play.html`](./play.html) using GitHub's Download raw file button, then open it directly in your browser. It is a generated offline bundle of the engine and interface; edit `engine.mjs` and `index.html` for development.
+
 Clone or download the repository. From its directory, run `python3 -m http.server 8000` and open http://localhost:8000. No API key, account or npm install needed. Select Play or Watch AI and change the seed to reproduce worlds.
 
 Move with arrows or WASD; gather on resource tiles, eat food to recover, trade one ore for one food with an adjacent rival or form a pact. Ore earns 2 points; pacts earn 3 points. Every action advances the world one turn. Food is consumed every five turns. Watch mode lets every agent act.
