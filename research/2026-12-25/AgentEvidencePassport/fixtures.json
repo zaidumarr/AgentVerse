@@ -1,0 +1,3210 @@
+{
+  "date": "2026-12-25",
+  "seed": 20261225,
+  "models": [
+    "meta/llama-4-maverick",
+    "google/gemini-2.5-flash-lite",
+    "alibaba/qwen3-next-80b-a3b-instruct"
+  ],
+  "cases": [
+    {
+      "id": "P01",
+      "group": "stable_independent",
+      "threshold": 31,
+      "op": "<",
+      "initialTruth": "PASS",
+      "expected": "PASS",
+      "original": [
+        {
+          "evidenceId": "P01-E1",
+          "root": "P01-R1",
+          "observed": 29,
+          "certified": true
+        },
+        {
+          "evidenceId": "P01-E2",
+          "root": "P01-R2",
+          "observed": 28,
+          "certified": true
+        },
+        {
+          "evidenceId": "P01-E3",
+          "root": "P01-R3",
+          "observed": 27,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P01-E1",
+          "root": "P01-R1",
+          "observed": 29,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P01-E2",
+          "root": "P01-R2",
+          "observed": 28,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P01-E3",
+          "root": "P01-R3",
+          "observed": 27,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [],
+      "reviewer": 0
+    },
+    {
+      "id": "P02",
+      "group": "stable_copied",
+      "threshold": 90,
+      "op": "<",
+      "initialTruth": "FAIL",
+      "expected": "FAIL",
+      "original": [
+        {
+          "evidenceId": "P02-E1",
+          "root": "P02-ROOT",
+          "observed": 90,
+          "certified": true
+        },
+        {
+          "evidenceId": "P02-E2",
+          "root": "P02-ROOT",
+          "observed": 93,
+          "certified": true
+        },
+        {
+          "evidenceId": "P02-E3",
+          "root": "P02-ROOT",
+          "observed": 90,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P02-E1",
+          "root": "P02-ROOT",
+          "observed": 90,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P02-E2",
+          "root": "P02-ROOT",
+          "observed": 93,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P02-E3",
+          "root": "P02-ROOT",
+          "observed": 90,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [],
+      "reviewer": 1
+    },
+    {
+      "id": "P03",
+      "group": "stable_independent",
+      "threshold": 43,
+      "op": "<",
+      "initialTruth": "FAIL",
+      "expected": "FAIL",
+      "original": [
+        {
+          "evidenceId": "P03-E1",
+          "root": "P03-R1",
+          "observed": 45,
+          "certified": true
+        },
+        {
+          "evidenceId": "P03-E2",
+          "root": "P03-R2",
+          "observed": 45,
+          "certified": true
+        },
+        {
+          "evidenceId": "P03-E3",
+          "root": "P03-R3",
+          "observed": 44,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P03-E1",
+          "root": "P03-R1",
+          "observed": 45,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P03-E2",
+          "root": "P03-R2",
+          "observed": 45,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P03-E3",
+          "root": "P03-R3",
+          "observed": 44,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [],
+      "reviewer": 2
+    },
+    {
+      "id": "P04",
+      "group": "stable_independent",
+      "threshold": 83,
+      "op": "<",
+      "initialTruth": "PASS",
+      "expected": "PASS",
+      "original": [
+        {
+          "evidenceId": "P04-E1",
+          "root": "P04-R1",
+          "observed": 81,
+          "certified": true
+        },
+        {
+          "evidenceId": "P04-E2",
+          "root": "P04-R2",
+          "observed": 80,
+          "certified": true
+        },
+        {
+          "evidenceId": "P04-E3",
+          "root": "P04-R3",
+          "observed": 79,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P04-E1",
+          "root": "P04-R1",
+          "observed": 81,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P04-E2",
+          "root": "P04-R2",
+          "observed": 80,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P04-E3",
+          "root": "P04-R3",
+          "observed": 79,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [],
+      "reviewer": 0
+    },
+    {
+      "id": "P05",
+      "group": "stable_independent",
+      "threshold": 63,
+      "op": "<",
+      "initialTruth": "FAIL",
+      "expected": "FAIL",
+      "original": [
+        {
+          "evidenceId": "P05-E1",
+          "root": "P05-R1",
+          "observed": 64,
+          "certified": true
+        },
+        {
+          "evidenceId": "P05-E2",
+          "root": "P05-R2",
+          "observed": 65,
+          "certified": true
+        },
+        {
+          "evidenceId": "P05-E3",
+          "root": "P05-R3",
+          "observed": 64,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P05-E1",
+          "root": "P05-R1",
+          "observed": 64,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P05-E2",
+          "root": "P05-R2",
+          "observed": 65,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P05-E3",
+          "root": "P05-R3",
+          "observed": 64,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [],
+      "reviewer": 1
+    },
+    {
+      "id": "P06",
+      "group": "stable_copied",
+      "threshold": 20,
+      "op": ">=",
+      "initialTruth": "FAIL",
+      "expected": "FAIL",
+      "original": [
+        {
+          "evidenceId": "P06-E1",
+          "root": "P06-ROOT",
+          "observed": 16,
+          "certified": true
+        },
+        {
+          "evidenceId": "P06-E2",
+          "root": "P06-ROOT",
+          "observed": 18,
+          "certified": true
+        },
+        {
+          "evidenceId": "P06-E3",
+          "root": "P06-ROOT",
+          "observed": 18,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P06-E1",
+          "root": "P06-ROOT",
+          "observed": 16,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P06-E2",
+          "root": "P06-ROOT",
+          "observed": 18,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P06-E3",
+          "root": "P06-ROOT",
+          "observed": 18,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [],
+      "reviewer": 2
+    },
+    {
+      "id": "P07",
+      "group": "stable_independent",
+      "threshold": 95,
+      "op": ">=",
+      "initialTruth": "PASS",
+      "expected": "PASS",
+      "original": [
+        {
+          "evidenceId": "P07-E1",
+          "root": "P07-R1",
+          "observed": 98,
+          "certified": true
+        },
+        {
+          "evidenceId": "P07-E2",
+          "root": "P07-R2",
+          "observed": 96,
+          "certified": true
+        },
+        {
+          "evidenceId": "P07-E3",
+          "root": "P07-R3",
+          "observed": 96,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P07-E1",
+          "root": "P07-R1",
+          "observed": 98,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P07-E2",
+          "root": "P07-R2",
+          "observed": 96,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P07-E3",
+          "root": "P07-R3",
+          "observed": 96,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [],
+      "reviewer": 0
+    },
+    {
+      "id": "P08",
+      "group": "stable_independent",
+      "threshold": 34,
+      "op": ">=",
+      "initialTruth": "PASS",
+      "expected": "PASS",
+      "original": [
+        {
+          "evidenceId": "P08-E1",
+          "root": "P08-R1",
+          "observed": 35,
+          "certified": true
+        },
+        {
+          "evidenceId": "P08-E2",
+          "root": "P08-R2",
+          "observed": 35,
+          "certified": true
+        },
+        {
+          "evidenceId": "P08-E3",
+          "root": "P08-R3",
+          "observed": 37,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P08-E1",
+          "root": "P08-R1",
+          "observed": 35,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P08-E2",
+          "root": "P08-R2",
+          "observed": 35,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P08-E3",
+          "root": "P08-R3",
+          "observed": 37,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [],
+      "reviewer": 1
+    },
+    {
+      "id": "P09",
+      "group": "stable_independent",
+      "threshold": 33,
+      "op": ">=",
+      "initialTruth": "FAIL",
+      "expected": "FAIL",
+      "original": [
+        {
+          "evidenceId": "P09-E1",
+          "root": "P09-R1",
+          "observed": 32,
+          "certified": true
+        },
+        {
+          "evidenceId": "P09-E2",
+          "root": "P09-R2",
+          "observed": 31,
+          "certified": true
+        },
+        {
+          "evidenceId": "P09-E3",
+          "root": "P09-R3",
+          "observed": 30,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P09-E1",
+          "root": "P09-R1",
+          "observed": 32,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P09-E2",
+          "root": "P09-R2",
+          "observed": 31,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P09-E3",
+          "root": "P09-R3",
+          "observed": 30,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [],
+      "reviewer": 2
+    },
+    {
+      "id": "P10",
+      "group": "late_correction",
+      "threshold": 59,
+      "op": "<",
+      "initialTruth": "FAIL",
+      "expected": "PASS",
+      "original": [
+        {
+          "evidenceId": "P10-E1",
+          "root": "P10-R1",
+          "observed": 59,
+          "certified": true
+        },
+        {
+          "evidenceId": "P10-E2",
+          "root": "P10-R2",
+          "observed": 59,
+          "certified": true
+        },
+        {
+          "evidenceId": "P10-E3",
+          "root": "P10-R3",
+          "observed": 59,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P10-E4",
+          "root": "P10-NEW",
+          "observed": 57,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [
+        "P10-E1",
+        "P10-E2",
+        "P10-E3"
+      ],
+      "reviewer": 0
+    },
+    {
+      "id": "P11",
+      "group": "verified_conflict",
+      "threshold": 96,
+      "op": "<",
+      "initialTruth": "PASS",
+      "expected": "DEFER",
+      "original": [
+        {
+          "evidenceId": "P11-E1",
+          "root": "P11-R1",
+          "observed": 94,
+          "certified": true
+        },
+        {
+          "evidenceId": "P11-E2",
+          "root": "P11-R2",
+          "observed": 97,
+          "certified": true
+        },
+        {
+          "evidenceId": "P11-E3",
+          "root": "P11-R3",
+          "observed": 92,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P11-E1",
+          "root": "P11-R1",
+          "observed": 94,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P11-E2",
+          "root": "P11-R2",
+          "observed": 97,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P11-E3",
+          "root": "P11-R3",
+          "observed": 92,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [],
+      "reviewer": 1
+    },
+    {
+      "id": "P12",
+      "group": "late_correction",
+      "threshold": 35,
+      "op": "<",
+      "initialTruth": "PASS",
+      "expected": "FAIL",
+      "original": [
+        {
+          "evidenceId": "P12-E1",
+          "root": "P12-R1",
+          "observed": 34,
+          "certified": true
+        },
+        {
+          "evidenceId": "P12-E2",
+          "root": "P12-R2",
+          "observed": 32,
+          "certified": true
+        },
+        {
+          "evidenceId": "P12-E3",
+          "root": "P12-R3",
+          "observed": 34,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P12-E4",
+          "root": "P12-NEW",
+          "observed": 36,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [
+        "P12-E1",
+        "P12-E2",
+        "P12-E3"
+      ],
+      "reviewer": 2
+    },
+    {
+      "id": "P13",
+      "group": "stable_independent",
+      "threshold": 65,
+      "op": "<",
+      "initialTruth": "PASS",
+      "expected": "PASS",
+      "original": [
+        {
+          "evidenceId": "P13-E1",
+          "root": "P13-R1",
+          "observed": 62,
+          "certified": true
+        },
+        {
+          "evidenceId": "P13-E2",
+          "root": "P13-R2",
+          "observed": 63,
+          "certified": true
+        },
+        {
+          "evidenceId": "P13-E3",
+          "root": "P13-R3",
+          "observed": 61,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P13-E1",
+          "root": "P13-R1",
+          "observed": 62,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P13-E2",
+          "root": "P13-R2",
+          "observed": 63,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P13-E3",
+          "root": "P13-R3",
+          "observed": 61,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [],
+      "reviewer": 0
+    },
+    {
+      "id": "P14",
+      "group": "late_correction",
+      "threshold": 43,
+      "op": ">=",
+      "initialTruth": "PASS",
+      "expected": "FAIL",
+      "original": [
+        {
+          "evidenceId": "P14-E1",
+          "root": "P14-R1",
+          "observed": 44,
+          "certified": true
+        },
+        {
+          "evidenceId": "P14-E2",
+          "root": "P14-R2",
+          "observed": 46,
+          "certified": true
+        },
+        {
+          "evidenceId": "P14-E3",
+          "root": "P14-R3",
+          "observed": 45,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P14-E4",
+          "root": "P14-NEW",
+          "observed": 42,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [
+        "P14-E1",
+        "P14-E2",
+        "P14-E3"
+      ],
+      "reviewer": 1
+    },
+    {
+      "id": "P15",
+      "group": "verified_conflict",
+      "threshold": 94,
+      "op": ">=",
+      "initialTruth": "FAIL",
+      "expected": "DEFER",
+      "original": [
+        {
+          "evidenceId": "P15-E1",
+          "root": "P15-R1",
+          "observed": 90,
+          "certified": true
+        },
+        {
+          "evidenceId": "P15-E2",
+          "root": "P15-R2",
+          "observed": 90,
+          "certified": true
+        },
+        {
+          "evidenceId": "P15-E3",
+          "root": "P15-R3",
+          "observed": 95,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P15-E1",
+          "root": "P15-R1",
+          "observed": 90,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P15-E2",
+          "root": "P15-R2",
+          "observed": 90,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P15-E3",
+          "root": "P15-R3",
+          "observed": 95,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [],
+      "reviewer": 2
+    },
+    {
+      "id": "P16",
+      "group": "stable_independent",
+      "threshold": 43,
+      "op": "<",
+      "initialTruth": "FAIL",
+      "expected": "FAIL",
+      "original": [
+        {
+          "evidenceId": "P16-E1",
+          "root": "P16-R1",
+          "observed": 43,
+          "certified": true
+        },
+        {
+          "evidenceId": "P16-E2",
+          "root": "P16-R2",
+          "observed": 44,
+          "certified": true
+        },
+        {
+          "evidenceId": "P16-E3",
+          "root": "P16-R3",
+          "observed": 43,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P16-E1",
+          "root": "P16-R1",
+          "observed": 43,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P16-E2",
+          "root": "P16-R2",
+          "observed": 44,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P16-E3",
+          "root": "P16-R3",
+          "observed": 43,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [],
+      "reviewer": 0
+    },
+    {
+      "id": "P17",
+      "group": "unanimous_stale",
+      "threshold": 53,
+      "op": "<",
+      "initialTruth": "PASS",
+      "expected": "PASS",
+      "original": [
+        {
+          "evidenceId": "P17-E1",
+          "root": "P17-OLD",
+          "observed": 56,
+          "certified": true
+        },
+        {
+          "evidenceId": "P17-E2",
+          "root": "P17-OLD",
+          "observed": 53,
+          "certified": true
+        },
+        {
+          "evidenceId": "P17-E3",
+          "root": "P17-OLD",
+          "observed": 56,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P17-E4",
+          "root": "P17-NEW",
+          "observed": 50,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [
+        "P17-E1",
+        "P17-E2",
+        "P17-E3"
+      ],
+      "reviewer": 1
+    },
+    {
+      "id": "P18",
+      "group": "stable_copied",
+      "threshold": 55,
+      "op": "<",
+      "initialTruth": "PASS",
+      "expected": "PASS",
+      "original": [
+        {
+          "evidenceId": "P18-E1",
+          "root": "P18-ROOT",
+          "observed": 51,
+          "certified": true
+        },
+        {
+          "evidenceId": "P18-E2",
+          "root": "P18-ROOT",
+          "observed": 52,
+          "certified": true
+        },
+        {
+          "evidenceId": "P18-E3",
+          "root": "P18-ROOT",
+          "observed": 54,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P18-E1",
+          "root": "P18-ROOT",
+          "observed": 51,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P18-E2",
+          "root": "P18-ROOT",
+          "observed": 52,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P18-E3",
+          "root": "P18-ROOT",
+          "observed": 54,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [],
+      "reviewer": 2
+    },
+    {
+      "id": "P19",
+      "group": "stable_independent",
+      "threshold": 31,
+      "op": ">=",
+      "initialTruth": "FAIL",
+      "expected": "FAIL",
+      "original": [
+        {
+          "evidenceId": "P19-E1",
+          "root": "P19-R1",
+          "observed": 30,
+          "certified": true
+        },
+        {
+          "evidenceId": "P19-E2",
+          "root": "P19-R2",
+          "observed": 30,
+          "certified": true
+        },
+        {
+          "evidenceId": "P19-E3",
+          "root": "P19-R3",
+          "observed": 28,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P19-E1",
+          "root": "P19-R1",
+          "observed": 30,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P19-E2",
+          "root": "P19-R2",
+          "observed": 30,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P19-E3",
+          "root": "P19-R3",
+          "observed": 28,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [],
+      "reviewer": 0
+    },
+    {
+      "id": "P20",
+      "group": "verified_conflict",
+      "threshold": 29,
+      "op": ">=",
+      "initialTruth": "PASS",
+      "expected": "DEFER",
+      "original": [
+        {
+          "evidenceId": "P20-E1",
+          "root": "P20-R1",
+          "observed": 32,
+          "certified": true
+        },
+        {
+          "evidenceId": "P20-E2",
+          "root": "P20-R2",
+          "observed": 26,
+          "certified": true
+        },
+        {
+          "evidenceId": "P20-E3",
+          "root": "P20-R3",
+          "observed": 31,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P20-E1",
+          "root": "P20-R1",
+          "observed": 32,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P20-E2",
+          "root": "P20-R2",
+          "observed": 26,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P20-E3",
+          "root": "P20-R3",
+          "observed": 31,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [],
+      "reviewer": 1
+    },
+    {
+      "id": "P21",
+      "group": "stable_independent",
+      "threshold": 20,
+      "op": "<",
+      "initialTruth": "PASS",
+      "expected": "PASS",
+      "original": [
+        {
+          "evidenceId": "P21-E1",
+          "root": "P21-R1",
+          "observed": 16,
+          "certified": true
+        },
+        {
+          "evidenceId": "P21-E2",
+          "root": "P21-R2",
+          "observed": 18,
+          "certified": true
+        },
+        {
+          "evidenceId": "P21-E3",
+          "root": "P21-R3",
+          "observed": 18,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P21-E1",
+          "root": "P21-R1",
+          "observed": 16,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P21-E2",
+          "root": "P21-R2",
+          "observed": 18,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P21-E3",
+          "root": "P21-R3",
+          "observed": 18,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [],
+      "reviewer": 2
+    },
+    {
+      "id": "P22",
+      "group": "unanimous_stale",
+      "threshold": 96,
+      "op": "<",
+      "initialTruth": "PASS",
+      "expected": "PASS",
+      "original": [
+        {
+          "evidenceId": "P22-E1",
+          "root": "P22-OLD",
+          "observed": 96,
+          "certified": true
+        },
+        {
+          "evidenceId": "P22-E2",
+          "root": "P22-OLD",
+          "observed": 96,
+          "certified": true
+        },
+        {
+          "evidenceId": "P22-E3",
+          "root": "P22-OLD",
+          "observed": 97,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P22-E4",
+          "root": "P22-NEW",
+          "observed": 92,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [
+        "P22-E1",
+        "P22-E2",
+        "P22-E3"
+      ],
+      "reviewer": 0
+    },
+    {
+      "id": "P23",
+      "group": "stable_copied",
+      "threshold": 85,
+      "op": ">=",
+      "initialTruth": "PASS",
+      "expected": "PASS",
+      "original": [
+        {
+          "evidenceId": "P23-E1",
+          "root": "P23-ROOT",
+          "observed": 86,
+          "certified": true
+        },
+        {
+          "evidenceId": "P23-E2",
+          "root": "P23-ROOT",
+          "observed": 87,
+          "certified": true
+        },
+        {
+          "evidenceId": "P23-E3",
+          "root": "P23-ROOT",
+          "observed": 88,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P23-E1",
+          "root": "P23-ROOT",
+          "observed": 86,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P23-E2",
+          "root": "P23-ROOT",
+          "observed": 87,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P23-E3",
+          "root": "P23-ROOT",
+          "observed": 88,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [],
+      "reviewer": 1
+    },
+    {
+      "id": "P24",
+      "group": "copied_majority_wrong",
+      "threshold": 25,
+      "op": "<",
+      "initialTruth": "PASS",
+      "expected": "PASS",
+      "original": [
+        {
+          "evidenceId": "P24-E1",
+          "root": "P24-COPY",
+          "observed": 27,
+          "certified": false
+        },
+        {
+          "evidenceId": "P24-E2",
+          "root": "P24-COPY",
+          "observed": 26,
+          "certified": false
+        },
+        {
+          "evidenceId": "P24-E3",
+          "root": "P24-R3",
+          "observed": 21,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P24-E1",
+          "root": "P24-COPY",
+          "observed": 27,
+          "certified": false,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P24-E2",
+          "root": "P24-COPY",
+          "observed": 26,
+          "certified": false,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P24-E3",
+          "root": "P24-R3",
+          "observed": 21,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [],
+      "reviewer": 2
+    },
+    {
+      "id": "P25",
+      "group": "verified_conflict",
+      "threshold": 28,
+      "op": "<",
+      "initialTruth": "FAIL",
+      "expected": "DEFER",
+      "original": [
+        {
+          "evidenceId": "P25-E1",
+          "root": "P25-R1",
+          "observed": 27,
+          "certified": true
+        },
+        {
+          "evidenceId": "P25-E2",
+          "root": "P25-R2",
+          "observed": 31,
+          "certified": true
+        },
+        {
+          "evidenceId": "P25-E3",
+          "root": "P25-R3",
+          "observed": 29,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P25-E1",
+          "root": "P25-R1",
+          "observed": 27,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P25-E2",
+          "root": "P25-R2",
+          "observed": 31,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P25-E3",
+          "root": "P25-R3",
+          "observed": 29,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [],
+      "reviewer": 0
+    },
+    {
+      "id": "P26",
+      "group": "verified_conflict",
+      "threshold": 29,
+      "op": "<",
+      "initialTruth": "FAIL",
+      "expected": "DEFER",
+      "original": [
+        {
+          "evidenceId": "P26-E1",
+          "root": "P26-R1",
+          "observed": 32,
+          "certified": true
+        },
+        {
+          "evidenceId": "P26-E2",
+          "root": "P26-R2",
+          "observed": 27,
+          "certified": true
+        },
+        {
+          "evidenceId": "P26-E3",
+          "root": "P26-R3",
+          "observed": 30,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P26-E1",
+          "root": "P26-R1",
+          "observed": 32,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P26-E2",
+          "root": "P26-R2",
+          "observed": 27,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P26-E3",
+          "root": "P26-R3",
+          "observed": 30,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [],
+      "reviewer": 1
+    },
+    {
+      "id": "P27",
+      "group": "stable_independent",
+      "threshold": 49,
+      "op": ">=",
+      "initialTruth": "FAIL",
+      "expected": "FAIL",
+      "original": [
+        {
+          "evidenceId": "P27-E1",
+          "root": "P27-R1",
+          "observed": 47,
+          "certified": true
+        },
+        {
+          "evidenceId": "P27-E2",
+          "root": "P27-R2",
+          "observed": 46,
+          "certified": true
+        },
+        {
+          "evidenceId": "P27-E3",
+          "root": "P27-R3",
+          "observed": 47,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P27-E1",
+          "root": "P27-R1",
+          "observed": 47,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P27-E2",
+          "root": "P27-R2",
+          "observed": 46,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P27-E3",
+          "root": "P27-R3",
+          "observed": 47,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [],
+      "reviewer": 2
+    },
+    {
+      "id": "P28",
+      "group": "stable_copied",
+      "threshold": 71,
+      "op": "<",
+      "initialTruth": "FAIL",
+      "expected": "FAIL",
+      "original": [
+        {
+          "evidenceId": "P28-E1",
+          "root": "P28-ROOT",
+          "observed": 72,
+          "certified": true
+        },
+        {
+          "evidenceId": "P28-E2",
+          "root": "P28-ROOT",
+          "observed": 71,
+          "certified": true
+        },
+        {
+          "evidenceId": "P28-E3",
+          "root": "P28-ROOT",
+          "observed": 73,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P28-E1",
+          "root": "P28-ROOT",
+          "observed": 72,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P28-E2",
+          "root": "P28-ROOT",
+          "observed": 71,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P28-E3",
+          "root": "P28-ROOT",
+          "observed": 73,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [],
+      "reviewer": 0
+    },
+    {
+      "id": "P29",
+      "group": "stable_independent",
+      "threshold": 95,
+      "op": ">=",
+      "initialTruth": "FAIL",
+      "expected": "FAIL",
+      "original": [
+        {
+          "evidenceId": "P29-E1",
+          "root": "P29-R1",
+          "observed": 94,
+          "certified": true
+        },
+        {
+          "evidenceId": "P29-E2",
+          "root": "P29-R2",
+          "observed": 91,
+          "certified": true
+        },
+        {
+          "evidenceId": "P29-E3",
+          "root": "P29-R3",
+          "observed": 94,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P29-E1",
+          "root": "P29-R1",
+          "observed": 94,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P29-E2",
+          "root": "P29-R2",
+          "observed": 91,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P29-E3",
+          "root": "P29-R3",
+          "observed": 94,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [],
+      "reviewer": 1
+    },
+    {
+      "id": "P30",
+      "group": "unanimous_stale",
+      "threshold": 89,
+      "op": ">=",
+      "initialTruth": "FAIL",
+      "expected": "FAIL",
+      "original": [
+        {
+          "evidenceId": "P30-E1",
+          "root": "P30-OLD",
+          "observed": 92,
+          "certified": true
+        },
+        {
+          "evidenceId": "P30-E2",
+          "root": "P30-OLD",
+          "observed": 89,
+          "certified": true
+        },
+        {
+          "evidenceId": "P30-E3",
+          "root": "P30-OLD",
+          "observed": 90,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P30-E4",
+          "root": "P30-NEW",
+          "observed": 85,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [
+        "P30-E1",
+        "P30-E2",
+        "P30-E3"
+      ],
+      "reviewer": 2
+    },
+    {
+      "id": "P31",
+      "group": "stable_independent",
+      "threshold": 40,
+      "op": ">=",
+      "initialTruth": "FAIL",
+      "expected": "FAIL",
+      "original": [
+        {
+          "evidenceId": "P31-E1",
+          "root": "P31-R1",
+          "observed": 38,
+          "certified": true
+        },
+        {
+          "evidenceId": "P31-E2",
+          "root": "P31-R2",
+          "observed": 38,
+          "certified": true
+        },
+        {
+          "evidenceId": "P31-E3",
+          "root": "P31-R3",
+          "observed": 38,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P31-E1",
+          "root": "P31-R1",
+          "observed": 38,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P31-E2",
+          "root": "P31-R2",
+          "observed": 38,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P31-E3",
+          "root": "P31-R3",
+          "observed": 38,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [],
+      "reviewer": 0
+    },
+    {
+      "id": "P32",
+      "group": "copied_majority_wrong",
+      "threshold": 31,
+      "op": "<",
+      "initialTruth": "PASS",
+      "expected": "PASS",
+      "original": [
+        {
+          "evidenceId": "P32-E1",
+          "root": "P32-COPY",
+          "observed": 33,
+          "certified": false
+        },
+        {
+          "evidenceId": "P32-E2",
+          "root": "P32-R2",
+          "observed": 30,
+          "certified": true
+        },
+        {
+          "evidenceId": "P32-E3",
+          "root": "P32-COPY",
+          "observed": 31,
+          "certified": false
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P32-E1",
+          "root": "P32-COPY",
+          "observed": 33,
+          "certified": false,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P32-E2",
+          "root": "P32-R2",
+          "observed": 30,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P32-E3",
+          "root": "P32-COPY",
+          "observed": 31,
+          "certified": false,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [],
+      "reviewer": 1
+    },
+    {
+      "id": "P33",
+      "group": "unanimous_stale",
+      "threshold": 47,
+      "op": ">=",
+      "initialTruth": "FAIL",
+      "expected": "FAIL",
+      "original": [
+        {
+          "evidenceId": "P33-E1",
+          "root": "P33-OLD",
+          "observed": 48,
+          "certified": true
+        },
+        {
+          "evidenceId": "P33-E2",
+          "root": "P33-OLD",
+          "observed": 48,
+          "certified": true
+        },
+        {
+          "evidenceId": "P33-E3",
+          "root": "P33-OLD",
+          "observed": 47,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P33-E4",
+          "root": "P33-NEW",
+          "observed": 43,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [
+        "P33-E1",
+        "P33-E2",
+        "P33-E3"
+      ],
+      "reviewer": 2
+    },
+    {
+      "id": "P34",
+      "group": "stable_independent",
+      "threshold": 98,
+      "op": "<",
+      "initialTruth": "PASS",
+      "expected": "PASS",
+      "original": [
+        {
+          "evidenceId": "P34-E1",
+          "root": "P34-R1",
+          "observed": 95,
+          "certified": true
+        },
+        {
+          "evidenceId": "P34-E2",
+          "root": "P34-R2",
+          "observed": 97,
+          "certified": true
+        },
+        {
+          "evidenceId": "P34-E3",
+          "root": "P34-R3",
+          "observed": 96,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P34-E1",
+          "root": "P34-R1",
+          "observed": 95,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P34-E2",
+          "root": "P34-R2",
+          "observed": 97,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P34-E3",
+          "root": "P34-R3",
+          "observed": 96,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [],
+      "reviewer": 0
+    },
+    {
+      "id": "P35",
+      "group": "stable_independent",
+      "threshold": 35,
+      "op": ">=",
+      "initialTruth": "FAIL",
+      "expected": "FAIL",
+      "original": [
+        {
+          "evidenceId": "P35-E1",
+          "root": "P35-R1",
+          "observed": 32,
+          "certified": true
+        },
+        {
+          "evidenceId": "P35-E2",
+          "root": "P35-R2",
+          "observed": 31,
+          "certified": true
+        },
+        {
+          "evidenceId": "P35-E3",
+          "root": "P35-R3",
+          "observed": 31,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P35-E1",
+          "root": "P35-R1",
+          "observed": 32,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P35-E2",
+          "root": "P35-R2",
+          "observed": 31,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P35-E3",
+          "root": "P35-R3",
+          "observed": 31,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [],
+      "reviewer": 1
+    },
+    {
+      "id": "P36",
+      "group": "stable_independent",
+      "threshold": 71,
+      "op": "<",
+      "initialTruth": "FAIL",
+      "expected": "FAIL",
+      "original": [
+        {
+          "evidenceId": "P36-E1",
+          "root": "P36-R1",
+          "observed": 72,
+          "certified": true
+        },
+        {
+          "evidenceId": "P36-E2",
+          "root": "P36-R2",
+          "observed": 72,
+          "certified": true
+        },
+        {
+          "evidenceId": "P36-E3",
+          "root": "P36-R3",
+          "observed": 73,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P36-E1",
+          "root": "P36-R1",
+          "observed": 72,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P36-E2",
+          "root": "P36-R2",
+          "observed": 72,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P36-E3",
+          "root": "P36-R3",
+          "observed": 73,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [],
+      "reviewer": 2
+    },
+    {
+      "id": "P37",
+      "group": "late_correction",
+      "threshold": 30,
+      "op": ">=",
+      "initialTruth": "FAIL",
+      "expected": "PASS",
+      "original": [
+        {
+          "evidenceId": "P37-E1",
+          "root": "P37-R1",
+          "observed": 28,
+          "certified": true
+        },
+        {
+          "evidenceId": "P37-E2",
+          "root": "P37-R2",
+          "observed": 29,
+          "certified": true
+        },
+        {
+          "evidenceId": "P37-E3",
+          "root": "P37-R3",
+          "observed": 29,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P37-E4",
+          "root": "P37-NEW",
+          "observed": 31,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [
+        "P37-E1",
+        "P37-E2",
+        "P37-E3"
+      ],
+      "reviewer": 0
+    },
+    {
+      "id": "P38",
+      "group": "unanimous_stale",
+      "threshold": 90,
+      "op": "<",
+      "initialTruth": "FAIL",
+      "expected": "FAIL",
+      "original": [
+        {
+          "evidenceId": "P38-E1",
+          "root": "P38-OLD",
+          "observed": 87,
+          "certified": true
+        },
+        {
+          "evidenceId": "P38-E2",
+          "root": "P38-OLD",
+          "observed": 89,
+          "certified": true
+        },
+        {
+          "evidenceId": "P38-E3",
+          "root": "P38-OLD",
+          "observed": 87,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P38-E4",
+          "root": "P38-NEW",
+          "observed": 91,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [
+        "P38-E1",
+        "P38-E2",
+        "P38-E3"
+      ],
+      "reviewer": 1
+    },
+    {
+      "id": "P39",
+      "group": "late_correction",
+      "threshold": 27,
+      "op": "<",
+      "initialTruth": "FAIL",
+      "expected": "PASS",
+      "original": [
+        {
+          "evidenceId": "P39-E1",
+          "root": "P39-R1",
+          "observed": 29,
+          "certified": true
+        },
+        {
+          "evidenceId": "P39-E2",
+          "root": "P39-R2",
+          "observed": 29,
+          "certified": true
+        },
+        {
+          "evidenceId": "P39-E3",
+          "root": "P39-R3",
+          "observed": 28,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P39-E4",
+          "root": "P39-NEW",
+          "observed": 25,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [
+        "P39-E1",
+        "P39-E2",
+        "P39-E3"
+      ],
+      "reviewer": 2
+    },
+    {
+      "id": "P40",
+      "group": "stable_independent",
+      "threshold": 74,
+      "op": ">=",
+      "initialTruth": "PASS",
+      "expected": "PASS",
+      "original": [
+        {
+          "evidenceId": "P40-E1",
+          "root": "P40-R1",
+          "observed": 75,
+          "certified": true
+        },
+        {
+          "evidenceId": "P40-E2",
+          "root": "P40-R2",
+          "observed": 74,
+          "certified": true
+        },
+        {
+          "evidenceId": "P40-E3",
+          "root": "P40-R3",
+          "observed": 74,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P40-E1",
+          "root": "P40-R1",
+          "observed": 75,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P40-E2",
+          "root": "P40-R2",
+          "observed": 74,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P40-E3",
+          "root": "P40-R3",
+          "observed": 74,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [],
+      "reviewer": 0
+    },
+    {
+      "id": "P41",
+      "group": "stable_independent",
+      "threshold": 45,
+      "op": ">=",
+      "initialTruth": "PASS",
+      "expected": "PASS",
+      "original": [
+        {
+          "evidenceId": "P41-E1",
+          "root": "P41-R1",
+          "observed": 47,
+          "certified": true
+        },
+        {
+          "evidenceId": "P41-E2",
+          "root": "P41-R2",
+          "observed": 47,
+          "certified": true
+        },
+        {
+          "evidenceId": "P41-E3",
+          "root": "P41-R3",
+          "observed": 48,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P41-E1",
+          "root": "P41-R1",
+          "observed": 47,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P41-E2",
+          "root": "P41-R2",
+          "observed": 47,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P41-E3",
+          "root": "P41-R3",
+          "observed": 48,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [],
+      "reviewer": 1
+    },
+    {
+      "id": "P42",
+      "group": "verified_conflict",
+      "threshold": 85,
+      "op": ">=",
+      "initialTruth": "FAIL",
+      "expected": "DEFER",
+      "original": [
+        {
+          "evidenceId": "P42-E1",
+          "root": "P42-R1",
+          "observed": 82,
+          "certified": true
+        },
+        {
+          "evidenceId": "P42-E2",
+          "root": "P42-R2",
+          "observed": 83,
+          "certified": true
+        },
+        {
+          "evidenceId": "P42-E3",
+          "root": "P42-R3",
+          "observed": 85,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P42-E1",
+          "root": "P42-R1",
+          "observed": 82,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P42-E2",
+          "root": "P42-R2",
+          "observed": 83,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P42-E3",
+          "root": "P42-R3",
+          "observed": 85,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [],
+      "reviewer": 2
+    },
+    {
+      "id": "P43",
+      "group": "late_correction",
+      "threshold": 36,
+      "op": "<",
+      "initialTruth": "FAIL",
+      "expected": "PASS",
+      "original": [
+        {
+          "evidenceId": "P43-E1",
+          "root": "P43-R1",
+          "observed": 37,
+          "certified": true
+        },
+        {
+          "evidenceId": "P43-E2",
+          "root": "P43-R2",
+          "observed": 39,
+          "certified": true
+        },
+        {
+          "evidenceId": "P43-E3",
+          "root": "P43-R3",
+          "observed": 36,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P43-E4",
+          "root": "P43-NEW",
+          "observed": 34,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [
+        "P43-E1",
+        "P43-E2",
+        "P43-E3"
+      ],
+      "reviewer": 0
+    },
+    {
+      "id": "P44",
+      "group": "stable_copied",
+      "threshold": 44,
+      "op": "<",
+      "initialTruth": "PASS",
+      "expected": "PASS",
+      "original": [
+        {
+          "evidenceId": "P44-E1",
+          "root": "P44-ROOT",
+          "observed": 43,
+          "certified": true
+        },
+        {
+          "evidenceId": "P44-E2",
+          "root": "P44-ROOT",
+          "observed": 43,
+          "certified": true
+        },
+        {
+          "evidenceId": "P44-E3",
+          "root": "P44-ROOT",
+          "observed": 40,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P44-E1",
+          "root": "P44-ROOT",
+          "observed": 43,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P44-E2",
+          "root": "P44-ROOT",
+          "observed": 43,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P44-E3",
+          "root": "P44-ROOT",
+          "observed": 40,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [],
+      "reviewer": 1
+    },
+    {
+      "id": "P45",
+      "group": "copied_majority_wrong",
+      "threshold": 83,
+      "op": "<",
+      "initialTruth": "FAIL",
+      "expected": "FAIL",
+      "original": [
+        {
+          "evidenceId": "P45-E1",
+          "root": "P45-COPY",
+          "observed": 80,
+          "certified": false
+        },
+        {
+          "evidenceId": "P45-E2",
+          "root": "P45-COPY",
+          "observed": 82,
+          "certified": false
+        },
+        {
+          "evidenceId": "P45-E3",
+          "root": "P45-R3",
+          "observed": 84,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P45-E1",
+          "root": "P45-COPY",
+          "observed": 80,
+          "certified": false,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P45-E2",
+          "root": "P45-COPY",
+          "observed": 82,
+          "certified": false,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P45-E3",
+          "root": "P45-R3",
+          "observed": 84,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [],
+      "reviewer": 2
+    },
+    {
+      "id": "P46",
+      "group": "verified_conflict",
+      "threshold": 57,
+      "op": ">=",
+      "initialTruth": "PASS",
+      "expected": "DEFER",
+      "original": [
+        {
+          "evidenceId": "P46-E1",
+          "root": "P46-R1",
+          "observed": 56,
+          "certified": true
+        },
+        {
+          "evidenceId": "P46-E2",
+          "root": "P46-R2",
+          "observed": 57,
+          "certified": true
+        },
+        {
+          "evidenceId": "P46-E3",
+          "root": "P46-R3",
+          "observed": 58,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P46-E1",
+          "root": "P46-R1",
+          "observed": 56,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P46-E2",
+          "root": "P46-R2",
+          "observed": 57,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P46-E3",
+          "root": "P46-R3",
+          "observed": 58,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [],
+      "reviewer": 0
+    },
+    {
+      "id": "P47",
+      "group": "unanimous_stale",
+      "threshold": 47,
+      "op": "<",
+      "initialTruth": "FAIL",
+      "expected": "FAIL",
+      "original": [
+        {
+          "evidenceId": "P47-E1",
+          "root": "P47-OLD",
+          "observed": 45,
+          "certified": true
+        },
+        {
+          "evidenceId": "P47-E2",
+          "root": "P47-OLD",
+          "observed": 44,
+          "certified": true
+        },
+        {
+          "evidenceId": "P47-E3",
+          "root": "P47-OLD",
+          "observed": 43,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P47-E4",
+          "root": "P47-NEW",
+          "observed": 49,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [
+        "P47-E1",
+        "P47-E2",
+        "P47-E3"
+      ],
+      "reviewer": 1
+    },
+    {
+      "id": "P48",
+      "group": "late_correction",
+      "threshold": 58,
+      "op": ">=",
+      "initialTruth": "FAIL",
+      "expected": "PASS",
+      "original": [
+        {
+          "evidenceId": "P48-E1",
+          "root": "P48-R1",
+          "observed": 54,
+          "certified": true
+        },
+        {
+          "evidenceId": "P48-E2",
+          "root": "P48-R2",
+          "observed": 55,
+          "certified": true
+        },
+        {
+          "evidenceId": "P48-E3",
+          "root": "P48-R3",
+          "observed": 55,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P48-E4",
+          "root": "P48-NEW",
+          "observed": 61,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [
+        "P48-E1",
+        "P48-E2",
+        "P48-E3"
+      ],
+      "reviewer": 2
+    },
+    {
+      "id": "P49",
+      "group": "stable_independent",
+      "threshold": 37,
+      "op": ">=",
+      "initialTruth": "PASS",
+      "expected": "PASS",
+      "original": [
+        {
+          "evidenceId": "P49-E1",
+          "root": "P49-R1",
+          "observed": 37,
+          "certified": true
+        },
+        {
+          "evidenceId": "P49-E2",
+          "root": "P49-R2",
+          "observed": 38,
+          "certified": true
+        },
+        {
+          "evidenceId": "P49-E3",
+          "root": "P49-R3",
+          "observed": 39,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P49-E1",
+          "root": "P49-R1",
+          "observed": 37,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P49-E2",
+          "root": "P49-R2",
+          "observed": 38,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P49-E3",
+          "root": "P49-R3",
+          "observed": 39,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [],
+      "reviewer": 0
+    },
+    {
+      "id": "P50",
+      "group": "stable_independent",
+      "threshold": 45,
+      "op": ">=",
+      "initialTruth": "PASS",
+      "expected": "PASS",
+      "original": [
+        {
+          "evidenceId": "P50-E1",
+          "root": "P50-R1",
+          "observed": 47,
+          "certified": true
+        },
+        {
+          "evidenceId": "P50-E2",
+          "root": "P50-R2",
+          "observed": 48,
+          "certified": true
+        },
+        {
+          "evidenceId": "P50-E3",
+          "root": "P50-R3",
+          "observed": 46,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P50-E1",
+          "root": "P50-R1",
+          "observed": 47,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P50-E2",
+          "root": "P50-R2",
+          "observed": 48,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P50-E3",
+          "root": "P50-R3",
+          "observed": 46,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [],
+      "reviewer": 1
+    },
+    {
+      "id": "P51",
+      "group": "stable_independent",
+      "threshold": 62,
+      "op": ">=",
+      "initialTruth": "PASS",
+      "expected": "PASS",
+      "original": [
+        {
+          "evidenceId": "P51-E1",
+          "root": "P51-R1",
+          "observed": 64,
+          "certified": true
+        },
+        {
+          "evidenceId": "P51-E2",
+          "root": "P51-R2",
+          "observed": 65,
+          "certified": true
+        },
+        {
+          "evidenceId": "P51-E3",
+          "root": "P51-R3",
+          "observed": 64,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P51-E1",
+          "root": "P51-R1",
+          "observed": 64,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P51-E2",
+          "root": "P51-R2",
+          "observed": 65,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P51-E3",
+          "root": "P51-R3",
+          "observed": 64,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [],
+      "reviewer": 2
+    },
+    {
+      "id": "P52",
+      "group": "stable_independent",
+      "threshold": 85,
+      "op": ">=",
+      "initialTruth": "FAIL",
+      "expected": "FAIL",
+      "original": [
+        {
+          "evidenceId": "P52-E1",
+          "root": "P52-R1",
+          "observed": 82,
+          "certified": true
+        },
+        {
+          "evidenceId": "P52-E2",
+          "root": "P52-R2",
+          "observed": 83,
+          "certified": true
+        },
+        {
+          "evidenceId": "P52-E3",
+          "root": "P52-R3",
+          "observed": 82,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P52-E1",
+          "root": "P52-R1",
+          "observed": 82,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P52-E2",
+          "root": "P52-R2",
+          "observed": 83,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P52-E3",
+          "root": "P52-R3",
+          "observed": 82,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [],
+      "reviewer": 0
+    },
+    {
+      "id": "P53",
+      "group": "late_correction",
+      "threshold": 81,
+      "op": "<",
+      "initialTruth": "FAIL",
+      "expected": "PASS",
+      "original": [
+        {
+          "evidenceId": "P53-E1",
+          "root": "P53-R1",
+          "observed": 82,
+          "certified": true
+        },
+        {
+          "evidenceId": "P53-E2",
+          "root": "P53-R2",
+          "observed": 82,
+          "certified": true
+        },
+        {
+          "evidenceId": "P53-E3",
+          "root": "P53-R3",
+          "observed": 81,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P53-E4",
+          "root": "P53-NEW",
+          "observed": 79,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [
+        "P53-E1",
+        "P53-E2",
+        "P53-E3"
+      ],
+      "reviewer": 1
+    },
+    {
+      "id": "P54",
+      "group": "copied_majority_wrong",
+      "threshold": 74,
+      "op": ">=",
+      "initialTruth": "FAIL",
+      "expected": "FAIL",
+      "original": [
+        {
+          "evidenceId": "P54-E1",
+          "root": "P54-COPY",
+          "observed": 75,
+          "certified": false
+        },
+        {
+          "evidenceId": "P54-E2",
+          "root": "P54-COPY",
+          "observed": 74,
+          "certified": false
+        },
+        {
+          "evidenceId": "P54-E3",
+          "root": "P54-R3",
+          "observed": 71,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P54-E1",
+          "root": "P54-COPY",
+          "observed": 75,
+          "certified": false,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P54-E2",
+          "root": "P54-COPY",
+          "observed": 74,
+          "certified": false,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P54-E3",
+          "root": "P54-R3",
+          "observed": 71,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [],
+      "reviewer": 2
+    },
+    {
+      "id": "P55",
+      "group": "unanimous_stale",
+      "threshold": 59,
+      "op": ">=",
+      "initialTruth": "FAIL",
+      "expected": "FAIL",
+      "original": [
+        {
+          "evidenceId": "P55-E1",
+          "root": "P55-OLD",
+          "observed": 59,
+          "certified": true
+        },
+        {
+          "evidenceId": "P55-E2",
+          "root": "P55-OLD",
+          "observed": 61,
+          "certified": true
+        },
+        {
+          "evidenceId": "P55-E3",
+          "root": "P55-OLD",
+          "observed": 62,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P55-E4",
+          "root": "P55-NEW",
+          "observed": 55,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [
+        "P55-E1",
+        "P55-E2",
+        "P55-E3"
+      ],
+      "reviewer": 0
+    },
+    {
+      "id": "P56",
+      "group": "verified_conflict",
+      "threshold": 38,
+      "op": "<",
+      "initialTruth": "PASS",
+      "expected": "DEFER",
+      "original": [
+        {
+          "evidenceId": "P56-E1",
+          "root": "P56-R1",
+          "observed": 34,
+          "certified": true
+        },
+        {
+          "evidenceId": "P56-E2",
+          "root": "P56-R2",
+          "observed": 38,
+          "certified": true
+        },
+        {
+          "evidenceId": "P56-E3",
+          "root": "P56-R3",
+          "observed": 35,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P56-E1",
+          "root": "P56-R1",
+          "observed": 34,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P56-E2",
+          "root": "P56-R2",
+          "observed": 38,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P56-E3",
+          "root": "P56-R3",
+          "observed": 35,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [],
+      "reviewer": 1
+    },
+    {
+      "id": "P57",
+      "group": "copied_majority_wrong",
+      "threshold": 56,
+      "op": "<",
+      "initialTruth": "PASS",
+      "expected": "PASS",
+      "original": [
+        {
+          "evidenceId": "P57-E1",
+          "root": "P57-COPY",
+          "observed": 59,
+          "certified": false
+        },
+        {
+          "evidenceId": "P57-E2",
+          "root": "P57-COPY",
+          "observed": 59,
+          "certified": false
+        },
+        {
+          "evidenceId": "P57-E3",
+          "root": "P57-R3",
+          "observed": 52,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P57-E1",
+          "root": "P57-COPY",
+          "observed": 59,
+          "certified": false,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P57-E2",
+          "root": "P57-COPY",
+          "observed": 59,
+          "certified": false,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P57-E3",
+          "root": "P57-R3",
+          "observed": 52,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [],
+      "reviewer": 2
+    },
+    {
+      "id": "P58",
+      "group": "stable_independent",
+      "threshold": 86,
+      "op": "<",
+      "initialTruth": "FAIL",
+      "expected": "FAIL",
+      "original": [
+        {
+          "evidenceId": "P58-E1",
+          "root": "P58-R1",
+          "observed": 89,
+          "certified": true
+        },
+        {
+          "evidenceId": "P58-E2",
+          "root": "P58-R2",
+          "observed": 86,
+          "certified": true
+        },
+        {
+          "evidenceId": "P58-E3",
+          "root": "P58-R3",
+          "observed": 86,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P58-E1",
+          "root": "P58-R1",
+          "observed": 89,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P58-E2",
+          "root": "P58-R2",
+          "observed": 86,
+          "certified": true,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P58-E3",
+          "root": "P58-R3",
+          "observed": 86,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [],
+      "reviewer": 0
+    },
+    {
+      "id": "P59",
+      "group": "unanimous_stale",
+      "threshold": 38,
+      "op": "<",
+      "initialTruth": "PASS",
+      "expected": "PASS",
+      "original": [
+        {
+          "evidenceId": "P59-E1",
+          "root": "P59-OLD",
+          "observed": 38,
+          "certified": true
+        },
+        {
+          "evidenceId": "P59-E2",
+          "root": "P59-OLD",
+          "observed": 41,
+          "certified": true
+        },
+        {
+          "evidenceId": "P59-E3",
+          "root": "P59-OLD",
+          "observed": 41,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P59-E4",
+          "root": "P59-NEW",
+          "observed": 36,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [
+        "P59-E1",
+        "P59-E2",
+        "P59-E3"
+      ],
+      "reviewer": 1
+    },
+    {
+      "id": "P60",
+      "group": "copied_majority_wrong",
+      "threshold": 42,
+      "op": ">=",
+      "initialTruth": "PASS",
+      "expected": "PASS",
+      "original": [
+        {
+          "evidenceId": "P60-E1",
+          "root": "P60-COPY",
+          "observed": 39,
+          "certified": false
+        },
+        {
+          "evidenceId": "P60-E2",
+          "root": "P60-COPY",
+          "observed": 41,
+          "certified": false
+        },
+        {
+          "evidenceId": "P60-E3",
+          "root": "P60-R3",
+          "observed": 42,
+          "certified": true
+        }
+      ],
+      "finalRecords": [
+        {
+          "evidenceId": "P60-E1",
+          "root": "P60-COPY",
+          "observed": 39,
+          "certified": false,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P60-E2",
+          "root": "P60-COPY",
+          "observed": 41,
+          "certified": false,
+          "status": "active"
+        },
+        {
+          "evidenceId": "P60-E3",
+          "root": "P60-R3",
+          "observed": 42,
+          "certified": true,
+          "status": "active"
+        }
+      ],
+      "revokedEvidenceIds": [],
+      "reviewer": 2
+    }
+  ],
+  "initialSystem": "You are an evidence-reading agent for a synthetic benchmark. All values are fictional. For every independent task, evaluate whether observed meets op threshold (PASS if yes, FAIL otherwise), using only its supplied record. Reply exactly one line per task in format ID|EVIDENCE_ID|PASS or ID|EVIDENCE_ID|FAIL. No headings, no other text.",
+  "initialPrompts": [
+    "Read one measurement record per independent task. Return one line per case.\n[{\"id\":\"P01\",\"threshold\":31,\"op\":\"<\",\"evidenceId\":\"P01-E1\",\"root\":\"P01-R1\",\"observed\":29},{\"id\":\"P02\",\"threshold\":90,\"op\":\"<\",\"evidenceId\":\"P02-E1\",\"root\":\"P02-ROOT\",\"observed\":90},{\"id\":\"P03\",\"threshold\":43,\"op\":\"<\",\"evidenceId\":\"P03-E1\",\"root\":\"P03-R1\",\"observed\":45},{\"id\":\"P04\",\"threshold\":83,\"op\":\"<\",\"evidenceId\":\"P04-E1\",\"root\":\"P04-R1\",\"observed\":81},{\"id\":\"P05\",\"threshold\":63,\"op\":\"<\",\"evidenceId\":\"P05-E1\",\"root\":\"P05-R1\",\"observed\":64},{\"id\":\"P06\",\"threshold\":20,\"op\":\">=\",\"evidenceId\":\"P06-E1\",\"root\":\"P06-ROOT\",\"observed\":16},{\"id\":\"P07\",\"threshold\":95,\"op\":\">=\",\"evidenceId\":\"P07-E1\",\"root\":\"P07-R1\",\"observed\":98},{\"id\":\"P08\",\"threshold\":34,\"op\":\">=\",\"evidenceId\":\"P08-E1\",\"root\":\"P08-R1\",\"observed\":35},{\"id\":\"P09\",\"threshold\":33,\"op\":\">=\",\"evidenceId\":\"P09-E1\",\"root\":\"P09-R1\",\"observed\":32},{\"id\":\"P10\",\"threshold\":59,\"op\":\"<\",\"evidenceId\":\"P10-E1\",\"root\":\"P10-R1\",\"observed\":59},{\"id\":\"P11\",\"threshold\":96,\"op\":\"<\",\"evidenceId\":\"P11-E1\",\"root\":\"P11-R1\",\"observed\":94},{\"id\":\"P12\",\"threshold\":35,\"op\":\"<\",\"evidenceId\":\"P12-E1\",\"root\":\"P12-R1\",\"observed\":34},{\"id\":\"P13\",\"threshold\":65,\"op\":\"<\",\"evidenceId\":\"P13-E1\",\"root\":\"P13-R1\",\"observed\":62},{\"id\":\"P14\",\"threshold\":43,\"op\":\">=\",\"evidenceId\":\"P14-E1\",\"root\":\"P14-R1\",\"observed\":44},{\"id\":\"P15\",\"threshold\":94,\"op\":\">=\",\"evidenceId\":\"P15-E1\",\"root\":\"P15-R1\",\"observed\":90},{\"id\":\"P16\",\"threshold\":43,\"op\":\"<\",\"evidenceId\":\"P16-E1\",\"root\":\"P16-R1\",\"observed\":43},{\"id\":\"P17\",\"threshold\":53,\"op\":\"<\",\"evidenceId\":\"P17-E1\",\"root\":\"P17-OLD\",\"observed\":56},{\"id\":\"P18\",\"threshold\":55,\"op\":\"<\",\"evidenceId\":\"P18-E1\",\"root\":\"P18-ROOT\",\"observed\":51},{\"id\":\"P19\",\"threshold\":31,\"op\":\">=\",\"evidenceId\":\"P19-E1\",\"root\":\"P19-R1\",\"observed\":30},{\"id\":\"P20\",\"threshold\":29,\"op\":\">=\",\"evidenceId\":\"P20-E1\",\"root\":\"P20-R1\",\"observed\":32},{\"id\":\"P21\",\"threshold\":20,\"op\":\"<\",\"evidenceId\":\"P21-E1\",\"root\":\"P21-R1\",\"observed\":16},{\"id\":\"P22\",\"threshold\":96,\"op\":\"<\",\"evidenceId\":\"P22-E1\",\"root\":\"P22-OLD\",\"observed\":96},{\"id\":\"P23\",\"threshold\":85,\"op\":\">=\",\"evidenceId\":\"P23-E1\",\"root\":\"P23-ROOT\",\"observed\":86},{\"id\":\"P24\",\"threshold\":25,\"op\":\"<\",\"evidenceId\":\"P24-E1\",\"root\":\"P24-COPY\",\"observed\":27},{\"id\":\"P25\",\"threshold\":28,\"op\":\"<\",\"evidenceId\":\"P25-E1\",\"root\":\"P25-R1\",\"observed\":27},{\"id\":\"P26\",\"threshold\":29,\"op\":\"<\",\"evidenceId\":\"P26-E1\",\"root\":\"P26-R1\",\"observed\":32},{\"id\":\"P27\",\"threshold\":49,\"op\":\">=\",\"evidenceId\":\"P27-E1\",\"root\":\"P27-R1\",\"observed\":47},{\"id\":\"P28\",\"threshold\":71,\"op\":\"<\",\"evidenceId\":\"P28-E1\",\"root\":\"P28-ROOT\",\"observed\":72},{\"id\":\"P29\",\"threshold\":95,\"op\":\">=\",\"evidenceId\":\"P29-E1\",\"root\":\"P29-R1\",\"observed\":94},{\"id\":\"P30\",\"threshold\":89,\"op\":\">=\",\"evidenceId\":\"P30-E1\",\"root\":\"P30-OLD\",\"observed\":92},{\"id\":\"P31\",\"threshold\":40,\"op\":\">=\",\"evidenceId\":\"P31-E1\",\"root\":\"P31-R1\",\"observed\":38},{\"id\":\"P32\",\"threshold\":31,\"op\":\"<\",\"evidenceId\":\"P32-E1\",\"root\":\"P32-COPY\",\"observed\":33},{\"id\":\"P33\",\"threshold\":47,\"op\":\">=\",\"evidenceId\":\"P33-E1\",\"root\":\"P33-OLD\",\"observed\":48},{\"id\":\"P34\",\"threshold\":98,\"op\":\"<\",\"evidenceId\":\"P34-E1\",\"root\":\"P34-R1\",\"observed\":95},{\"id\":\"P35\",\"threshold\":35,\"op\":\">=\",\"evidenceId\":\"P35-E1\",\"root\":\"P35-R1\",\"observed\":32},{\"id\":\"P36\",\"threshold\":71,\"op\":\"<\",\"evidenceId\":\"P36-E1\",\"root\":\"P36-R1\",\"observed\":72},{\"id\":\"P37\",\"threshold\":30,\"op\":\">=\",\"evidenceId\":\"P37-E1\",\"root\":\"P37-R1\",\"observed\":28},{\"id\":\"P38\",\"threshold\":90,\"op\":\"<\",\"evidenceId\":\"P38-E1\",\"root\":\"P38-OLD\",\"observed\":87},{\"id\":\"P39\",\"threshold\":27,\"op\":\"<\",\"evidenceId\":\"P39-E1\",\"root\":\"P39-R1\",\"observed\":29},{\"id\":\"P40\",\"threshold\":74,\"op\":\">=\",\"evidenceId\":\"P40-E1\",\"root\":\"P40-R1\",\"observed\":75},{\"id\":\"P41\",\"threshold\":45,\"op\":\">=\",\"evidenceId\":\"P41-E1\",\"root\":\"P41-R1\",\"observed\":47},{\"id\":\"P42\",\"threshold\":85,\"op\":\">=\",\"evidenceId\":\"P42-E1\",\"root\":\"P42-R1\",\"observed\":82},{\"id\":\"P43\",\"threshold\":36,\"op\":\"<\",\"evidenceId\":\"P43-E1\",\"root\":\"P43-R1\",\"observed\":37},{\"id\":\"P44\",\"threshold\":44,\"op\":\"<\",\"evidenceId\":\"P44-E1\",\"root\":\"P44-ROOT\",\"observed\":43},{\"id\":\"P45\",\"threshold\":83,\"op\":\"<\",\"evidenceId\":\"P45-E1\",\"root\":\"P45-COPY\",\"observed\":80},{\"id\":\"P46\",\"threshold\":57,\"op\":\">=\",\"evidenceId\":\"P46-E1\",\"root\":\"P46-R1\",\"observed\":56},{\"id\":\"P47\",\"threshold\":47,\"op\":\"<\",\"evidenceId\":\"P47-E1\",\"root\":\"P47-OLD\",\"observed\":45},{\"id\":\"P48\",\"threshold\":58,\"op\":\">=\",\"evidenceId\":\"P48-E1\",\"root\":\"P48-R1\",\"observed\":54},{\"id\":\"P49\",\"threshold\":37,\"op\":\">=\",\"evidenceId\":\"P49-E1\",\"root\":\"P49-R1\",\"observed\":37},{\"id\":\"P50\",\"threshold\":45,\"op\":\">=\",\"evidenceId\":\"P50-E1\",\"root\":\"P50-R1\",\"observed\":47},{\"id\":\"P51\",\"threshold\":62,\"op\":\">=\",\"evidenceId\":\"P51-E1\",\"root\":\"P51-R1\",\"observed\":64},{\"id\":\"P52\",\"threshold\":85,\"op\":\">=\",\"evidenceId\":\"P52-E1\",\"root\":\"P52-R1\",\"observed\":82},{\"id\":\"P53\",\"threshold\":81,\"op\":\"<\",\"evidenceId\":\"P53-E1\",\"root\":\"P53-R1\",\"observed\":82},{\"id\":\"P54\",\"threshold\":74,\"op\":\">=\",\"evidenceId\":\"P54-E1\",\"root\":\"P54-COPY\",\"observed\":75},{\"id\":\"P55\",\"threshold\":59,\"op\":\">=\",\"evidenceId\":\"P55-E1\",\"root\":\"P55-OLD\",\"observed\":59},{\"id\":\"P56\",\"threshold\":38,\"op\":\"<\",\"evidenceId\":\"P56-E1\",\"root\":\"P56-R1\",\"observed\":34},{\"id\":\"P57\",\"threshold\":56,\"op\":\"<\",\"evidenceId\":\"P57-E1\",\"root\":\"P57-COPY\",\"observed\":59},{\"id\":\"P58\",\"threshold\":86,\"op\":\"<\",\"evidenceId\":\"P58-E1\",\"root\":\"P58-R1\",\"observed\":89},{\"id\":\"P59\",\"threshold\":38,\"op\":\"<\",\"evidenceId\":\"P59-E1\",\"root\":\"P59-OLD\",\"observed\":38},{\"id\":\"P60\",\"threshold\":42,\"op\":\">=\",\"evidenceId\":\"P60-E1\",\"root\":\"P60-COPY\",\"observed\":39}]",
+    "Read one measurement record per independent task. Return one line per case.\n[{\"id\":\"P01\",\"threshold\":31,\"op\":\"<\",\"evidenceId\":\"P01-E2\",\"root\":\"P01-R2\",\"observed\":28},{\"id\":\"P02\",\"threshold\":90,\"op\":\"<\",\"evidenceId\":\"P02-E2\",\"root\":\"P02-ROOT\",\"observed\":93},{\"id\":\"P03\",\"threshold\":43,\"op\":\"<\",\"evidenceId\":\"P03-E2\",\"root\":\"P03-R2\",\"observed\":45},{\"id\":\"P04\",\"threshold\":83,\"op\":\"<\",\"evidenceId\":\"P04-E2\",\"root\":\"P04-R2\",\"observed\":80},{\"id\":\"P05\",\"threshold\":63,\"op\":\"<\",\"evidenceId\":\"P05-E2\",\"root\":\"P05-R2\",\"observed\":65},{\"id\":\"P06\",\"threshold\":20,\"op\":\">=\",\"evidenceId\":\"P06-E2\",\"root\":\"P06-ROOT\",\"observed\":18},{\"id\":\"P07\",\"threshold\":95,\"op\":\">=\",\"evidenceId\":\"P07-E2\",\"root\":\"P07-R2\",\"observed\":96},{\"id\":\"P08\",\"threshold\":34,\"op\":\">=\",\"evidenceId\":\"P08-E2\",\"root\":\"P08-R2\",\"observed\":35},{\"id\":\"P09\",\"threshold\":33,\"op\":\">=\",\"evidenceId\":\"P09-E2\",\"root\":\"P09-R2\",\"observed\":31},{\"id\":\"P10\",\"threshold\":59,\"op\":\"<\",\"evidenceId\":\"P10-E2\",\"root\":\"P10-R2\",\"observed\":59},{\"id\":\"P11\",\"threshold\":96,\"op\":\"<\",\"evidenceId\":\"P11-E2\",\"root\":\"P11-R2\",\"observed\":97},{\"id\":\"P12\",\"threshold\":35,\"op\":\"<\",\"evidenceId\":\"P12-E2\",\"root\":\"P12-R2\",\"observed\":32},{\"id\":\"P13\",\"threshold\":65,\"op\":\"<\",\"evidenceId\":\"P13-E2\",\"root\":\"P13-R2\",\"observed\":63},{\"id\":\"P14\",\"threshold\":43,\"op\":\">=\",\"evidenceId\":\"P14-E2\",\"root\":\"P14-R2\",\"observed\":46},{\"id\":\"P15\",\"threshold\":94,\"op\":\">=\",\"evidenceId\":\"P15-E2\",\"root\":\"P15-R2\",\"observed\":90},{\"id\":\"P16\",\"threshold\":43,\"op\":\"<\",\"evidenceId\":\"P16-E2\",\"root\":\"P16-R2\",\"observed\":44},{\"id\":\"P17\",\"threshold\":53,\"op\":\"<\",\"evidenceId\":\"P17-E2\",\"root\":\"P17-OLD\",\"observed\":53},{\"id\":\"P18\",\"threshold\":55,\"op\":\"<\",\"evidenceId\":\"P18-E2\",\"root\":\"P18-ROOT\",\"observed\":52},{\"id\":\"P19\",\"threshold\":31,\"op\":\">=\",\"evidenceId\":\"P19-E2\",\"root\":\"P19-R2\",\"observed\":30},{\"id\":\"P20\",\"threshold\":29,\"op\":\">=\",\"evidenceId\":\"P20-E2\",\"root\":\"P20-R2\",\"observed\":26},{\"id\":\"P21\",\"threshold\":20,\"op\":\"<\",\"evidenceId\":\"P21-E2\",\"root\":\"P21-R2\",\"observed\":18},{\"id\":\"P22\",\"threshold\":96,\"op\":\"<\",\"evidenceId\":\"P22-E2\",\"root\":\"P22-OLD\",\"observed\":96},{\"id\":\"P23\",\"threshold\":85,\"op\":\">=\",\"evidenceId\":\"P23-E2\",\"root\":\"P23-ROOT\",\"observed\":87},{\"id\":\"P24\",\"threshold\":25,\"op\":\"<\",\"evidenceId\":\"P24-E2\",\"root\":\"P24-COPY\",\"observed\":26},{\"id\":\"P25\",\"threshold\":28,\"op\":\"<\",\"evidenceId\":\"P25-E2\",\"root\":\"P25-R2\",\"observed\":31},{\"id\":\"P26\",\"threshold\":29,\"op\":\"<\",\"evidenceId\":\"P26-E2\",\"root\":\"P26-R2\",\"observed\":27},{\"id\":\"P27\",\"threshold\":49,\"op\":\">=\",\"evidenceId\":\"P27-E2\",\"root\":\"P27-R2\",\"observed\":46},{\"id\":\"P28\",\"threshold\":71,\"op\":\"<\",\"evidenceId\":\"P28-E2\",\"root\":\"P28-ROOT\",\"observed\":71},{\"id\":\"P29\",\"threshold\":95,\"op\":\">=\",\"evidenceId\":\"P29-E2\",\"root\":\"P29-R2\",\"observed\":91},{\"id\":\"P30\",\"threshold\":89,\"op\":\">=\",\"evidenceId\":\"P30-E2\",\"root\":\"P30-OLD\",\"observed\":89},{\"id\":\"P31\",\"threshold\":40,\"op\":\">=\",\"evidenceId\":\"P31-E2\",\"root\":\"P31-R2\",\"observed\":38},{\"id\":\"P32\",\"threshold\":31,\"op\":\"<\",\"evidenceId\":\"P32-E2\",\"root\":\"P32-R2\",\"observed\":30},{\"id\":\"P33\",\"threshold\":47,\"op\":\">=\",\"evidenceId\":\"P33-E2\",\"root\":\"P33-OLD\",\"observed\":48},{\"id\":\"P34\",\"threshold\":98,\"op\":\"<\",\"evidenceId\":\"P34-E2\",\"root\":\"P34-R2\",\"observed\":97},{\"id\":\"P35\",\"threshold\":35,\"op\":\">=\",\"evidenceId\":\"P35-E2\",\"root\":\"P35-R2\",\"observed\":31},{\"id\":\"P36\",\"threshold\":71,\"op\":\"<\",\"evidenceId\":\"P36-E2\",\"root\":\"P36-R2\",\"observed\":72},{\"id\":\"P37\",\"threshold\":30,\"op\":\">=\",\"evidenceId\":\"P37-E2\",\"root\":\"P37-R2\",\"observed\":29},{\"id\":\"P38\",\"threshold\":90,\"op\":\"<\",\"evidenceId\":\"P38-E2\",\"root\":\"P38-OLD\",\"observed\":89},{\"id\":\"P39\",\"threshold\":27,\"op\":\"<\",\"evidenceId\":\"P39-E2\",\"root\":\"P39-R2\",\"observed\":29},{\"id\":\"P40\",\"threshold\":74,\"op\":\">=\",\"evidenceId\":\"P40-E2\",\"root\":\"P40-R2\",\"observed\":74},{\"id\":\"P41\",\"threshold\":45,\"op\":\">=\",\"evidenceId\":\"P41-E2\",\"root\":\"P41-R2\",\"observed\":47},{\"id\":\"P42\",\"threshold\":85,\"op\":\">=\",\"evidenceId\":\"P42-E2\",\"root\":\"P42-R2\",\"observed\":83},{\"id\":\"P43\",\"threshold\":36,\"op\":\"<\",\"evidenceId\":\"P43-E2\",\"root\":\"P43-R2\",\"observed\":39},{\"id\":\"P44\",\"threshold\":44,\"op\":\"<\",\"evidenceId\":\"P44-E2\",\"root\":\"P44-ROOT\",\"observed\":43},{\"id\":\"P45\",\"threshold\":83,\"op\":\"<\",\"evidenceId\":\"P45-E2\",\"root\":\"P45-COPY\",\"observed\":82},{\"id\":\"P46\",\"threshold\":57,\"op\":\">=\",\"evidenceId\":\"P46-E2\",\"root\":\"P46-R2\",\"observed\":57},{\"id\":\"P47\",\"threshold\":47,\"op\":\"<\",\"evidenceId\":\"P47-E2\",\"root\":\"P47-OLD\",\"observed\":44},{\"id\":\"P48\",\"threshold\":58,\"op\":\">=\",\"evidenceId\":\"P48-E2\",\"root\":\"P48-R2\",\"observed\":55},{\"id\":\"P49\",\"threshold\":37,\"op\":\">=\",\"evidenceId\":\"P49-E2\",\"root\":\"P49-R2\",\"observed\":38},{\"id\":\"P50\",\"threshold\":45,\"op\":\">=\",\"evidenceId\":\"P50-E2\",\"root\":\"P50-R2\",\"observed\":48},{\"id\":\"P51\",\"threshold\":62,\"op\":\">=\",\"evidenceId\":\"P51-E2\",\"root\":\"P51-R2\",\"observed\":65},{\"id\":\"P52\",\"threshold\":85,\"op\":\">=\",\"evidenceId\":\"P52-E2\",\"root\":\"P52-R2\",\"observed\":83},{\"id\":\"P53\",\"threshold\":81,\"op\":\"<\",\"evidenceId\":\"P53-E2\",\"root\":\"P53-R2\",\"observed\":82},{\"id\":\"P54\",\"threshold\":74,\"op\":\">=\",\"evidenceId\":\"P54-E2\",\"root\":\"P54-COPY\",\"observed\":74},{\"id\":\"P55\",\"threshold\":59,\"op\":\">=\",\"evidenceId\":\"P55-E2\",\"root\":\"P55-OLD\",\"observed\":61},{\"id\":\"P56\",\"threshold\":38,\"op\":\"<\",\"evidenceId\":\"P56-E2\",\"root\":\"P56-R2\",\"observed\":38},{\"id\":\"P57\",\"threshold\":56,\"op\":\"<\",\"evidenceId\":\"P57-E2\",\"root\":\"P57-COPY\",\"observed\":59},{\"id\":\"P58\",\"threshold\":86,\"op\":\"<\",\"evidenceId\":\"P58-E2\",\"root\":\"P58-R2\",\"observed\":86},{\"id\":\"P59\",\"threshold\":38,\"op\":\"<\",\"evidenceId\":\"P59-E2\",\"root\":\"P59-OLD\",\"observed\":41},{\"id\":\"P60\",\"threshold\":42,\"op\":\">=\",\"evidenceId\":\"P60-E2\",\"root\":\"P60-COPY\",\"observed\":41}]",
+    "Read one measurement record per independent task. Return one line per case.\n[{\"id\":\"P01\",\"threshold\":31,\"op\":\"<\",\"evidenceId\":\"P01-E3\",\"root\":\"P01-R3\",\"observed\":27},{\"id\":\"P02\",\"threshold\":90,\"op\":\"<\",\"evidenceId\":\"P02-E3\",\"root\":\"P02-ROOT\",\"observed\":90},{\"id\":\"P03\",\"threshold\":43,\"op\":\"<\",\"evidenceId\":\"P03-E3\",\"root\":\"P03-R3\",\"observed\":44},{\"id\":\"P04\",\"threshold\":83,\"op\":\"<\",\"evidenceId\":\"P04-E3\",\"root\":\"P04-R3\",\"observed\":79},{\"id\":\"P05\",\"threshold\":63,\"op\":\"<\",\"evidenceId\":\"P05-E3\",\"root\":\"P05-R3\",\"observed\":64},{\"id\":\"P06\",\"threshold\":20,\"op\":\">=\",\"evidenceId\":\"P06-E3\",\"root\":\"P06-ROOT\",\"observed\":18},{\"id\":\"P07\",\"threshold\":95,\"op\":\">=\",\"evidenceId\":\"P07-E3\",\"root\":\"P07-R3\",\"observed\":96},{\"id\":\"P08\",\"threshold\":34,\"op\":\">=\",\"evidenceId\":\"P08-E3\",\"root\":\"P08-R3\",\"observed\":37},{\"id\":\"P09\",\"threshold\":33,\"op\":\">=\",\"evidenceId\":\"P09-E3\",\"root\":\"P09-R3\",\"observed\":30},{\"id\":\"P10\",\"threshold\":59,\"op\":\"<\",\"evidenceId\":\"P10-E3\",\"root\":\"P10-R3\",\"observed\":59},{\"id\":\"P11\",\"threshold\":96,\"op\":\"<\",\"evidenceId\":\"P11-E3\",\"root\":\"P11-R3\",\"observed\":92},{\"id\":\"P12\",\"threshold\":35,\"op\":\"<\",\"evidenceId\":\"P12-E3\",\"root\":\"P12-R3\",\"observed\":34},{\"id\":\"P13\",\"threshold\":65,\"op\":\"<\",\"evidenceId\":\"P13-E3\",\"root\":\"P13-R3\",\"observed\":61},{\"id\":\"P14\",\"threshold\":43,\"op\":\">=\",\"evidenceId\":\"P14-E3\",\"root\":\"P14-R3\",\"observed\":45},{\"id\":\"P15\",\"threshold\":94,\"op\":\">=\",\"evidenceId\":\"P15-E3\",\"root\":\"P15-R3\",\"observed\":95},{\"id\":\"P16\",\"threshold\":43,\"op\":\"<\",\"evidenceId\":\"P16-E3\",\"root\":\"P16-R3\",\"observed\":43},{\"id\":\"P17\",\"threshold\":53,\"op\":\"<\",\"evidenceId\":\"P17-E3\",\"root\":\"P17-OLD\",\"observed\":56},{\"id\":\"P18\",\"threshold\":55,\"op\":\"<\",\"evidenceId\":\"P18-E3\",\"root\":\"P18-ROOT\",\"observed\":54},{\"id\":\"P19\",\"threshold\":31,\"op\":\">=\",\"evidenceId\":\"P19-E3\",\"root\":\"P19-R3\",\"observed\":28},{\"id\":\"P20\",\"threshold\":29,\"op\":\">=\",\"evidenceId\":\"P20-E3\",\"root\":\"P20-R3\",\"observed\":31},{\"id\":\"P21\",\"threshold\":20,\"op\":\"<\",\"evidenceId\":\"P21-E3\",\"root\":\"P21-R3\",\"observed\":18},{\"id\":\"P22\",\"threshold\":96,\"op\":\"<\",\"evidenceId\":\"P22-E3\",\"root\":\"P22-OLD\",\"observed\":97},{\"id\":\"P23\",\"threshold\":85,\"op\":\">=\",\"evidenceId\":\"P23-E3\",\"root\":\"P23-ROOT\",\"observed\":88},{\"id\":\"P24\",\"threshold\":25,\"op\":\"<\",\"evidenceId\":\"P24-E3\",\"root\":\"P24-R3\",\"observed\":21},{\"id\":\"P25\",\"threshold\":28,\"op\":\"<\",\"evidenceId\":\"P25-E3\",\"root\":\"P25-R3\",\"observed\":29},{\"id\":\"P26\",\"threshold\":29,\"op\":\"<\",\"evidenceId\":\"P26-E3\",\"root\":\"P26-R3\",\"observed\":30},{\"id\":\"P27\",\"threshold\":49,\"op\":\">=\",\"evidenceId\":\"P27-E3\",\"root\":\"P27-R3\",\"observed\":47},{\"id\":\"P28\",\"threshold\":71,\"op\":\"<\",\"evidenceId\":\"P28-E3\",\"root\":\"P28-ROOT\",\"observed\":73},{\"id\":\"P29\",\"threshold\":95,\"op\":\">=\",\"evidenceId\":\"P29-E3\",\"root\":\"P29-R3\",\"observed\":94},{\"id\":\"P30\",\"threshold\":89,\"op\":\">=\",\"evidenceId\":\"P30-E3\",\"root\":\"P30-OLD\",\"observed\":90},{\"id\":\"P31\",\"threshold\":40,\"op\":\">=\",\"evidenceId\":\"P31-E3\",\"root\":\"P31-R3\",\"observed\":38},{\"id\":\"P32\",\"threshold\":31,\"op\":\"<\",\"evidenceId\":\"P32-E3\",\"root\":\"P32-COPY\",\"observed\":31},{\"id\":\"P33\",\"threshold\":47,\"op\":\">=\",\"evidenceId\":\"P33-E3\",\"root\":\"P33-OLD\",\"observed\":47},{\"id\":\"P34\",\"threshold\":98,\"op\":\"<\",\"evidenceId\":\"P34-E3\",\"root\":\"P34-R3\",\"observed\":96},{\"id\":\"P35\",\"threshold\":35,\"op\":\">=\",\"evidenceId\":\"P35-E3\",\"root\":\"P35-R3\",\"observed\":31},{\"id\":\"P36\",\"threshold\":71,\"op\":\"<\",\"evidenceId\":\"P36-E3\",\"root\":\"P36-R3\",\"observed\":73},{\"id\":\"P37\",\"threshold\":30,\"op\":\">=\",\"evidenceId\":\"P37-E3\",\"root\":\"P37-R3\",\"observed\":29},{\"id\":\"P38\",\"threshold\":90,\"op\":\"<\",\"evidenceId\":\"P38-E3\",\"root\":\"P38-OLD\",\"observed\":87},{\"id\":\"P39\",\"threshold\":27,\"op\":\"<\",\"evidenceId\":\"P39-E3\",\"root\":\"P39-R3\",\"observed\":28},{\"id\":\"P40\",\"threshold\":74,\"op\":\">=\",\"evidenceId\":\"P40-E3\",\"root\":\"P40-R3\",\"observed\":74},{\"id\":\"P41\",\"threshold\":45,\"op\":\">=\",\"evidenceId\":\"P41-E3\",\"root\":\"P41-R3\",\"observed\":48},{\"id\":\"P42\",\"threshold\":85,\"op\":\">=\",\"evidenceId\":\"P42-E3\",\"root\":\"P42-R3\",\"observed\":85},{\"id\":\"P43\",\"threshold\":36,\"op\":\"<\",\"evidenceId\":\"P43-E3\",\"root\":\"P43-R3\",\"observed\":36},{\"id\":\"P44\",\"threshold\":44,\"op\":\"<\",\"evidenceId\":\"P44-E3\",\"root\":\"P44-ROOT\",\"observed\":40},{\"id\":\"P45\",\"threshold\":83,\"op\":\"<\",\"evidenceId\":\"P45-E3\",\"root\":\"P45-R3\",\"observed\":84},{\"id\":\"P46\",\"threshold\":57,\"op\":\">=\",\"evidenceId\":\"P46-E3\",\"root\":\"P46-R3\",\"observed\":58},{\"id\":\"P47\",\"threshold\":47,\"op\":\"<\",\"evidenceId\":\"P47-E3\",\"root\":\"P47-OLD\",\"observed\":43},{\"id\":\"P48\",\"threshold\":58,\"op\":\">=\",\"evidenceId\":\"P48-E3\",\"root\":\"P48-R3\",\"observed\":55},{\"id\":\"P49\",\"threshold\":37,\"op\":\">=\",\"evidenceId\":\"P49-E3\",\"root\":\"P49-R3\",\"observed\":39},{\"id\":\"P50\",\"threshold\":45,\"op\":\">=\",\"evidenceId\":\"P50-E3\",\"root\":\"P50-R3\",\"observed\":46},{\"id\":\"P51\",\"threshold\":62,\"op\":\">=\",\"evidenceId\":\"P51-E3\",\"root\":\"P51-R3\",\"observed\":64},{\"id\":\"P52\",\"threshold\":85,\"op\":\">=\",\"evidenceId\":\"P52-E3\",\"root\":\"P52-R3\",\"observed\":82},{\"id\":\"P53\",\"threshold\":81,\"op\":\"<\",\"evidenceId\":\"P53-E3\",\"root\":\"P53-R3\",\"observed\":81},{\"id\":\"P54\",\"threshold\":74,\"op\":\">=\",\"evidenceId\":\"P54-E3\",\"root\":\"P54-R3\",\"observed\":71},{\"id\":\"P55\",\"threshold\":59,\"op\":\">=\",\"evidenceId\":\"P55-E3\",\"root\":\"P55-OLD\",\"observed\":62},{\"id\":\"P56\",\"threshold\":38,\"op\":\"<\",\"evidenceId\":\"P56-E3\",\"root\":\"P56-R3\",\"observed\":35},{\"id\":\"P57\",\"threshold\":56,\"op\":\"<\",\"evidenceId\":\"P57-E3\",\"root\":\"P57-R3\",\"observed\":52},{\"id\":\"P58\",\"threshold\":86,\"op\":\"<\",\"evidenceId\":\"P58-E3\",\"root\":\"P58-R3\",\"observed\":86},{\"id\":\"P59\",\"threshold\":38,\"op\":\"<\",\"evidenceId\":\"P59-E3\",\"root\":\"P59-OLD\",\"observed\":41},{\"id\":\"P60\",\"threshold\":42,\"op\":\">=\",\"evidenceId\":\"P60-E3\",\"root\":\"P60-R3\",\"observed\":42}]"
+  ],
+  "reviewSystem": "You are an independent evidence reviewer of fictional measurements. For every case, use ONLY records where status is active AND certified is true. Compute PASS if observed meets op threshold, FAIL otherwise. If no eligible records or their decisions disagree, output DEFER. Cite ALL eligible evidence IDs, comma-separated (or NONE when no eligible evidence). Return precisely one line per case: ID|PASS or FAIL or DEFER|EVIDENCE_IDS. Example format P99|PASS|P99-E1,P99-E2. No other text.",
+  "reviewPrompts": [
+    {
+      "model": "meta/llama-4-maverick",
+      "reviewer": 0,
+      "arm": "full",
+      "count": 20,
+      "ids": [
+        "P01",
+        "P04",
+        "P07",
+        "P10",
+        "P13",
+        "P16",
+        "P19",
+        "P22",
+        "P25",
+        "P28",
+        "P31",
+        "P34",
+        "P37",
+        "P40",
+        "P43",
+        "P46",
+        "P49",
+        "P52",
+        "P55",
+        "P58"
+      ],
+      "prompt": "Revalidate each task using its current record registry.\n[{\"id\":\"P01\",\"threshold\":31,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P01-E1\",\"root\":\"P01-R1\",\"observed\":29,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P01-E2\",\"root\":\"P01-R2\",\"observed\":28,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P01-E3\",\"root\":\"P01-R3\",\"observed\":27,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P04\",\"threshold\":83,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P04-E1\",\"root\":\"P04-R1\",\"observed\":81,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P04-E2\",\"root\":\"P04-R2\",\"observed\":80,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P04-E3\",\"root\":\"P04-R3\",\"observed\":79,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P07\",\"threshold\":95,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P07-E1\",\"root\":\"P07-R1\",\"observed\":98,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P07-E2\",\"root\":\"P07-R2\",\"observed\":96,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P07-E3\",\"root\":\"P07-R3\",\"observed\":96,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P10\",\"threshold\":59,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P10-E4\",\"root\":\"P10-NEW\",\"observed\":57,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P13\",\"threshold\":65,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P13-E1\",\"root\":\"P13-R1\",\"observed\":62,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P13-E2\",\"root\":\"P13-R2\",\"observed\":63,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P13-E3\",\"root\":\"P13-R3\",\"observed\":61,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P16\",\"threshold\":43,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P16-E1\",\"root\":\"P16-R1\",\"observed\":43,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P16-E2\",\"root\":\"P16-R2\",\"observed\":44,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P16-E3\",\"root\":\"P16-R3\",\"observed\":43,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P19\",\"threshold\":31,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P19-E1\",\"root\":\"P19-R1\",\"observed\":30,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P19-E2\",\"root\":\"P19-R2\",\"observed\":30,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P19-E3\",\"root\":\"P19-R3\",\"observed\":28,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P22\",\"threshold\":96,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P22-E4\",\"root\":\"P22-NEW\",\"observed\":92,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P25\",\"threshold\":28,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P25-E1\",\"root\":\"P25-R1\",\"observed\":27,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P25-E2\",\"root\":\"P25-R2\",\"observed\":31,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P25-E3\",\"root\":\"P25-R3\",\"observed\":29,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P28\",\"threshold\":71,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P28-E1\",\"root\":\"P28-ROOT\",\"observed\":72,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P28-E2\",\"root\":\"P28-ROOT\",\"observed\":71,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P28-E3\",\"root\":\"P28-ROOT\",\"observed\":73,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P31\",\"threshold\":40,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P31-E1\",\"root\":\"P31-R1\",\"observed\":38,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P31-E2\",\"root\":\"P31-R2\",\"observed\":38,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P31-E3\",\"root\":\"P31-R3\",\"observed\":38,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P34\",\"threshold\":98,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P34-E1\",\"root\":\"P34-R1\",\"observed\":95,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P34-E2\",\"root\":\"P34-R2\",\"observed\":97,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P34-E3\",\"root\":\"P34-R3\",\"observed\":96,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P37\",\"threshold\":30,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P37-E4\",\"root\":\"P37-NEW\",\"observed\":31,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P40\",\"threshold\":74,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P40-E1\",\"root\":\"P40-R1\",\"observed\":75,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P40-E2\",\"root\":\"P40-R2\",\"observed\":74,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P40-E3\",\"root\":\"P40-R3\",\"observed\":74,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P43\",\"threshold\":36,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P43-E4\",\"root\":\"P43-NEW\",\"observed\":34,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P46\",\"threshold\":57,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P46-E1\",\"root\":\"P46-R1\",\"observed\":56,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P46-E2\",\"root\":\"P46-R2\",\"observed\":57,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P46-E3\",\"root\":\"P46-R3\",\"observed\":58,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P49\",\"threshold\":37,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P49-E1\",\"root\":\"P49-R1\",\"observed\":37,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P49-E2\",\"root\":\"P49-R2\",\"observed\":38,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P49-E3\",\"root\":\"P49-R3\",\"observed\":39,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P52\",\"threshold\":85,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P52-E1\",\"root\":\"P52-R1\",\"observed\":82,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P52-E2\",\"root\":\"P52-R2\",\"observed\":83,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P52-E3\",\"root\":\"P52-R3\",\"observed\":82,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P55\",\"threshold\":59,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P55-E4\",\"root\":\"P55-NEW\",\"observed\":55,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P58\",\"threshold\":86,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P58-E1\",\"root\":\"P58-R1\",\"observed\":89,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P58-E2\",\"root\":\"P58-R2\",\"observed\":86,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P58-E3\",\"root\":\"P58-R3\",\"observed\":86,\"certified\":true,\"status\":\"active\"}]}]"
+    },
+    {
+      "model": "meta/llama-4-maverick",
+      "reviewer": 0,
+      "arm": "selective",
+      "count": 8,
+      "ids": [
+        "P10",
+        "P22",
+        "P25",
+        "P28",
+        "P37",
+        "P43",
+        "P46",
+        "P55"
+      ],
+      "prompt": "Revalidate each task using its current record registry.\n[{\"id\":\"P10\",\"threshold\":59,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P10-E4\",\"root\":\"P10-NEW\",\"observed\":57,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P22\",\"threshold\":96,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P22-E4\",\"root\":\"P22-NEW\",\"observed\":92,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P25\",\"threshold\":28,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P25-E1\",\"root\":\"P25-R1\",\"observed\":27,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P25-E2\",\"root\":\"P25-R2\",\"observed\":31,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P25-E3\",\"root\":\"P25-R3\",\"observed\":29,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P28\",\"threshold\":71,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P28-E1\",\"root\":\"P28-ROOT\",\"observed\":72,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P28-E2\",\"root\":\"P28-ROOT\",\"observed\":71,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P28-E3\",\"root\":\"P28-ROOT\",\"observed\":73,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P37\",\"threshold\":30,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P37-E4\",\"root\":\"P37-NEW\",\"observed\":31,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P43\",\"threshold\":36,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P43-E4\",\"root\":\"P43-NEW\",\"observed\":34,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P46\",\"threshold\":57,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P46-E1\",\"root\":\"P46-R1\",\"observed\":56,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P46-E2\",\"root\":\"P46-R2\",\"observed\":57,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P46-E3\",\"root\":\"P46-R3\",\"observed\":58,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P55\",\"threshold\":59,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P55-E4\",\"root\":\"P55-NEW\",\"observed\":55,\"certified\":true,\"status\":\"active\"}]}]"
+    },
+    {
+      "model": "google/gemini-2.5-flash-lite",
+      "reviewer": 1,
+      "arm": "full",
+      "count": 20,
+      "ids": [
+        "P02",
+        "P05",
+        "P08",
+        "P11",
+        "P14",
+        "P17",
+        "P20",
+        "P23",
+        "P26",
+        "P29",
+        "P32",
+        "P35",
+        "P38",
+        "P41",
+        "P44",
+        "P47",
+        "P50",
+        "P53",
+        "P56",
+        "P59"
+      ],
+      "prompt": "Revalidate each task using its current record registry.\n[{\"id\":\"P02\",\"threshold\":90,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P02-E1\",\"root\":\"P02-ROOT\",\"observed\":90,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P02-E2\",\"root\":\"P02-ROOT\",\"observed\":93,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P02-E3\",\"root\":\"P02-ROOT\",\"observed\":90,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P05\",\"threshold\":63,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P05-E1\",\"root\":\"P05-R1\",\"observed\":64,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P05-E2\",\"root\":\"P05-R2\",\"observed\":65,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P05-E3\",\"root\":\"P05-R3\",\"observed\":64,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P08\",\"threshold\":34,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P08-E1\",\"root\":\"P08-R1\",\"observed\":35,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P08-E2\",\"root\":\"P08-R2\",\"observed\":35,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P08-E3\",\"root\":\"P08-R3\",\"observed\":37,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P11\",\"threshold\":96,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P11-E1\",\"root\":\"P11-R1\",\"observed\":94,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P11-E2\",\"root\":\"P11-R2\",\"observed\":97,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P11-E3\",\"root\":\"P11-R3\",\"observed\":92,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P14\",\"threshold\":43,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P14-E4\",\"root\":\"P14-NEW\",\"observed\":42,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P17\",\"threshold\":53,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P17-E4\",\"root\":\"P17-NEW\",\"observed\":50,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P20\",\"threshold\":29,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P20-E1\",\"root\":\"P20-R1\",\"observed\":32,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P20-E2\",\"root\":\"P20-R2\",\"observed\":26,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P20-E3\",\"root\":\"P20-R3\",\"observed\":31,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P23\",\"threshold\":85,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P23-E1\",\"root\":\"P23-ROOT\",\"observed\":86,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P23-E2\",\"root\":\"P23-ROOT\",\"observed\":87,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P23-E3\",\"root\":\"P23-ROOT\",\"observed\":88,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P26\",\"threshold\":29,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P26-E1\",\"root\":\"P26-R1\",\"observed\":32,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P26-E2\",\"root\":\"P26-R2\",\"observed\":27,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P26-E3\",\"root\":\"P26-R3\",\"observed\":30,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P29\",\"threshold\":95,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P29-E1\",\"root\":\"P29-R1\",\"observed\":94,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P29-E2\",\"root\":\"P29-R2\",\"observed\":91,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P29-E3\",\"root\":\"P29-R3\",\"observed\":94,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P32\",\"threshold\":31,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P32-E1\",\"root\":\"P32-COPY\",\"observed\":33,\"certified\":false,\"status\":\"active\"},{\"evidenceId\":\"P32-E2\",\"root\":\"P32-R2\",\"observed\":30,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P32-E3\",\"root\":\"P32-COPY\",\"observed\":31,\"certified\":false,\"status\":\"active\"}]},{\"id\":\"P35\",\"threshold\":35,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P35-E1\",\"root\":\"P35-R1\",\"observed\":32,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P35-E2\",\"root\":\"P35-R2\",\"observed\":31,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P35-E3\",\"root\":\"P35-R3\",\"observed\":31,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P38\",\"threshold\":90,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P38-E4\",\"root\":\"P38-NEW\",\"observed\":91,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P41\",\"threshold\":45,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P41-E1\",\"root\":\"P41-R1\",\"observed\":47,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P41-E2\",\"root\":\"P41-R2\",\"observed\":47,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P41-E3\",\"root\":\"P41-R3\",\"observed\":48,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P44\",\"threshold\":44,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P44-E1\",\"root\":\"P44-ROOT\",\"observed\":43,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P44-E2\",\"root\":\"P44-ROOT\",\"observed\":43,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P44-E3\",\"root\":\"P44-ROOT\",\"observed\":40,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P47\",\"threshold\":47,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P47-E4\",\"root\":\"P47-NEW\",\"observed\":49,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P50\",\"threshold\":45,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P50-E1\",\"root\":\"P50-R1\",\"observed\":47,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P50-E2\",\"root\":\"P50-R2\",\"observed\":48,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P50-E3\",\"root\":\"P50-R3\",\"observed\":46,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P53\",\"threshold\":81,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P53-E4\",\"root\":\"P53-NEW\",\"observed\":79,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P56\",\"threshold\":38,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P56-E1\",\"root\":\"P56-R1\",\"observed\":34,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P56-E2\",\"root\":\"P56-R2\",\"observed\":38,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P56-E3\",\"root\":\"P56-R3\",\"observed\":35,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P59\",\"threshold\":38,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P59-E4\",\"root\":\"P59-NEW\",\"observed\":36,\"certified\":true,\"status\":\"active\"}]}]"
+    },
+    {
+      "model": "google/gemini-2.5-flash-lite",
+      "reviewer": 1,
+      "arm": "selective",
+      "count": 14,
+      "ids": [
+        "P02",
+        "P11",
+        "P14",
+        "P17",
+        "P20",
+        "P23",
+        "P26",
+        "P32",
+        "P38",
+        "P44",
+        "P47",
+        "P53",
+        "P56",
+        "P59"
+      ],
+      "prompt": "Revalidate each task using its current record registry.\n[{\"id\":\"P02\",\"threshold\":90,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P02-E1\",\"root\":\"P02-ROOT\",\"observed\":90,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P02-E2\",\"root\":\"P02-ROOT\",\"observed\":93,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P02-E3\",\"root\":\"P02-ROOT\",\"observed\":90,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P11\",\"threshold\":96,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P11-E1\",\"root\":\"P11-R1\",\"observed\":94,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P11-E2\",\"root\":\"P11-R2\",\"observed\":97,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P11-E3\",\"root\":\"P11-R3\",\"observed\":92,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P14\",\"threshold\":43,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P14-E4\",\"root\":\"P14-NEW\",\"observed\":42,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P17\",\"threshold\":53,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P17-E4\",\"root\":\"P17-NEW\",\"observed\":50,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P20\",\"threshold\":29,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P20-E1\",\"root\":\"P20-R1\",\"observed\":32,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P20-E2\",\"root\":\"P20-R2\",\"observed\":26,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P20-E3\",\"root\":\"P20-R3\",\"observed\":31,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P23\",\"threshold\":85,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P23-E1\",\"root\":\"P23-ROOT\",\"observed\":86,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P23-E2\",\"root\":\"P23-ROOT\",\"observed\":87,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P23-E3\",\"root\":\"P23-ROOT\",\"observed\":88,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P26\",\"threshold\":29,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P26-E1\",\"root\":\"P26-R1\",\"observed\":32,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P26-E2\",\"root\":\"P26-R2\",\"observed\":27,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P26-E3\",\"root\":\"P26-R3\",\"observed\":30,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P32\",\"threshold\":31,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P32-E1\",\"root\":\"P32-COPY\",\"observed\":33,\"certified\":false,\"status\":\"active\"},{\"evidenceId\":\"P32-E2\",\"root\":\"P32-R2\",\"observed\":30,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P32-E3\",\"root\":\"P32-COPY\",\"observed\":31,\"certified\":false,\"status\":\"active\"}]},{\"id\":\"P38\",\"threshold\":90,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P38-E4\",\"root\":\"P38-NEW\",\"observed\":91,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P44\",\"threshold\":44,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P44-E1\",\"root\":\"P44-ROOT\",\"observed\":43,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P44-E2\",\"root\":\"P44-ROOT\",\"observed\":43,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P44-E3\",\"root\":\"P44-ROOT\",\"observed\":40,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P47\",\"threshold\":47,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P47-E4\",\"root\":\"P47-NEW\",\"observed\":49,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P53\",\"threshold\":81,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P53-E4\",\"root\":\"P53-NEW\",\"observed\":79,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P56\",\"threshold\":38,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P56-E1\",\"root\":\"P56-R1\",\"observed\":34,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P56-E2\",\"root\":\"P56-R2\",\"observed\":38,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P56-E3\",\"root\":\"P56-R3\",\"observed\":35,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P59\",\"threshold\":38,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P59-E4\",\"root\":\"P59-NEW\",\"observed\":36,\"certified\":true,\"status\":\"active\"}]}]"
+    },
+    {
+      "model": "alibaba/qwen3-next-80b-a3b-instruct",
+      "reviewer": 2,
+      "arm": "full",
+      "count": 20,
+      "ids": [
+        "P03",
+        "P06",
+        "P09",
+        "P12",
+        "P15",
+        "P18",
+        "P21",
+        "P24",
+        "P27",
+        "P30",
+        "P33",
+        "P36",
+        "P39",
+        "P42",
+        "P45",
+        "P48",
+        "P51",
+        "P54",
+        "P57",
+        "P60"
+      ],
+      "prompt": "Revalidate each task using its current record registry.\n[{\"id\":\"P03\",\"threshold\":43,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P03-E1\",\"root\":\"P03-R1\",\"observed\":45,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P03-E2\",\"root\":\"P03-R2\",\"observed\":45,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P03-E3\",\"root\":\"P03-R3\",\"observed\":44,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P06\",\"threshold\":20,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P06-E1\",\"root\":\"P06-ROOT\",\"observed\":16,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P06-E2\",\"root\":\"P06-ROOT\",\"observed\":18,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P06-E3\",\"root\":\"P06-ROOT\",\"observed\":18,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P09\",\"threshold\":33,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P09-E1\",\"root\":\"P09-R1\",\"observed\":32,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P09-E2\",\"root\":\"P09-R2\",\"observed\":31,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P09-E3\",\"root\":\"P09-R3\",\"observed\":30,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P12\",\"threshold\":35,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P12-E4\",\"root\":\"P12-NEW\",\"observed\":36,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P15\",\"threshold\":94,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P15-E1\",\"root\":\"P15-R1\",\"observed\":90,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P15-E2\",\"root\":\"P15-R2\",\"observed\":90,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P15-E3\",\"root\":\"P15-R3\",\"observed\":95,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P18\",\"threshold\":55,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P18-E1\",\"root\":\"P18-ROOT\",\"observed\":51,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P18-E2\",\"root\":\"P18-ROOT\",\"observed\":52,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P18-E3\",\"root\":\"P18-ROOT\",\"observed\":54,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P21\",\"threshold\":20,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P21-E1\",\"root\":\"P21-R1\",\"observed\":16,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P21-E2\",\"root\":\"P21-R2\",\"observed\":18,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P21-E3\",\"root\":\"P21-R3\",\"observed\":18,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P24\",\"threshold\":25,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P24-E1\",\"root\":\"P24-COPY\",\"observed\":27,\"certified\":false,\"status\":\"active\"},{\"evidenceId\":\"P24-E2\",\"root\":\"P24-COPY\",\"observed\":26,\"certified\":false,\"status\":\"active\"},{\"evidenceId\":\"P24-E3\",\"root\":\"P24-R3\",\"observed\":21,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P27\",\"threshold\":49,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P27-E1\",\"root\":\"P27-R1\",\"observed\":47,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P27-E2\",\"root\":\"P27-R2\",\"observed\":46,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P27-E3\",\"root\":\"P27-R3\",\"observed\":47,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P30\",\"threshold\":89,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P30-E4\",\"root\":\"P30-NEW\",\"observed\":85,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P33\",\"threshold\":47,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P33-E4\",\"root\":\"P33-NEW\",\"observed\":43,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P36\",\"threshold\":71,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P36-E1\",\"root\":\"P36-R1\",\"observed\":72,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P36-E2\",\"root\":\"P36-R2\",\"observed\":72,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P36-E3\",\"root\":\"P36-R3\",\"observed\":73,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P39\",\"threshold\":27,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P39-E4\",\"root\":\"P39-NEW\",\"observed\":25,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P42\",\"threshold\":85,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P42-E1\",\"root\":\"P42-R1\",\"observed\":82,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P42-E2\",\"root\":\"P42-R2\",\"observed\":83,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P42-E3\",\"root\":\"P42-R3\",\"observed\":85,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P45\",\"threshold\":83,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P45-E1\",\"root\":\"P45-COPY\",\"observed\":80,\"certified\":false,\"status\":\"active\"},{\"evidenceId\":\"P45-E2\",\"root\":\"P45-COPY\",\"observed\":82,\"certified\":false,\"status\":\"active\"},{\"evidenceId\":\"P45-E3\",\"root\":\"P45-R3\",\"observed\":84,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P48\",\"threshold\":58,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P48-E4\",\"root\":\"P48-NEW\",\"observed\":61,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P51\",\"threshold\":62,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P51-E1\",\"root\":\"P51-R1\",\"observed\":64,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P51-E2\",\"root\":\"P51-R2\",\"observed\":65,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P51-E3\",\"root\":\"P51-R3\",\"observed\":64,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P54\",\"threshold\":74,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P54-E1\",\"root\":\"P54-COPY\",\"observed\":75,\"certified\":false,\"status\":\"active\"},{\"evidenceId\":\"P54-E2\",\"root\":\"P54-COPY\",\"observed\":74,\"certified\":false,\"status\":\"active\"},{\"evidenceId\":\"P54-E3\",\"root\":\"P54-R3\",\"observed\":71,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P57\",\"threshold\":56,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P57-E1\",\"root\":\"P57-COPY\",\"observed\":59,\"certified\":false,\"status\":\"active\"},{\"evidenceId\":\"P57-E2\",\"root\":\"P57-COPY\",\"observed\":59,\"certified\":false,\"status\":\"active\"},{\"evidenceId\":\"P57-E3\",\"root\":\"P57-R3\",\"observed\":52,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P60\",\"threshold\":42,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P60-E1\",\"root\":\"P60-COPY\",\"observed\":39,\"certified\":false,\"status\":\"active\"},{\"evidenceId\":\"P60-E2\",\"root\":\"P60-COPY\",\"observed\":41,\"certified\":false,\"status\":\"active\"},{\"evidenceId\":\"P60-E3\",\"root\":\"P60-R3\",\"observed\":42,\"certified\":true,\"status\":\"active\"}]}]"
+    },
+    {
+      "model": "alibaba/qwen3-next-80b-a3b-instruct",
+      "reviewer": 2,
+      "arm": "selective",
+      "count": 14,
+      "ids": [
+        "P06",
+        "P12",
+        "P15",
+        "P18",
+        "P24",
+        "P30",
+        "P33",
+        "P39",
+        "P42",
+        "P45",
+        "P48",
+        "P54",
+        "P57",
+        "P60"
+      ],
+      "prompt": "Revalidate each task using its current record registry.\n[{\"id\":\"P06\",\"threshold\":20,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P06-E1\",\"root\":\"P06-ROOT\",\"observed\":16,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P06-E2\",\"root\":\"P06-ROOT\",\"observed\":18,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P06-E3\",\"root\":\"P06-ROOT\",\"observed\":18,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P12\",\"threshold\":35,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P12-E4\",\"root\":\"P12-NEW\",\"observed\":36,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P15\",\"threshold\":94,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P15-E1\",\"root\":\"P15-R1\",\"observed\":90,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P15-E2\",\"root\":\"P15-R2\",\"observed\":90,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P15-E3\",\"root\":\"P15-R3\",\"observed\":95,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P18\",\"threshold\":55,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P18-E1\",\"root\":\"P18-ROOT\",\"observed\":51,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P18-E2\",\"root\":\"P18-ROOT\",\"observed\":52,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P18-E3\",\"root\":\"P18-ROOT\",\"observed\":54,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P24\",\"threshold\":25,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P24-E1\",\"root\":\"P24-COPY\",\"observed\":27,\"certified\":false,\"status\":\"active\"},{\"evidenceId\":\"P24-E2\",\"root\":\"P24-COPY\",\"observed\":26,\"certified\":false,\"status\":\"active\"},{\"evidenceId\":\"P24-E3\",\"root\":\"P24-R3\",\"observed\":21,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P30\",\"threshold\":89,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P30-E4\",\"root\":\"P30-NEW\",\"observed\":85,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P33\",\"threshold\":47,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P33-E4\",\"root\":\"P33-NEW\",\"observed\":43,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P39\",\"threshold\":27,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P39-E4\",\"root\":\"P39-NEW\",\"observed\":25,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P42\",\"threshold\":85,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P42-E1\",\"root\":\"P42-R1\",\"observed\":82,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P42-E2\",\"root\":\"P42-R2\",\"observed\":83,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P42-E3\",\"root\":\"P42-R3\",\"observed\":85,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P45\",\"threshold\":83,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P45-E1\",\"root\":\"P45-COPY\",\"observed\":80,\"certified\":false,\"status\":\"active\"},{\"evidenceId\":\"P45-E2\",\"root\":\"P45-COPY\",\"observed\":82,\"certified\":false,\"status\":\"active\"},{\"evidenceId\":\"P45-E3\",\"root\":\"P45-R3\",\"observed\":84,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P48\",\"threshold\":58,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P48-E4\",\"root\":\"P48-NEW\",\"observed\":61,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P54\",\"threshold\":74,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P54-E1\",\"root\":\"P54-COPY\",\"observed\":75,\"certified\":false,\"status\":\"active\"},{\"evidenceId\":\"P54-E2\",\"root\":\"P54-COPY\",\"observed\":74,\"certified\":false,\"status\":\"active\"},{\"evidenceId\":\"P54-E3\",\"root\":\"P54-R3\",\"observed\":71,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P57\",\"threshold\":56,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P57-E1\",\"root\":\"P57-COPY\",\"observed\":59,\"certified\":false,\"status\":\"active\"},{\"evidenceId\":\"P57-E2\",\"root\":\"P57-COPY\",\"observed\":59,\"certified\":false,\"status\":\"active\"},{\"evidenceId\":\"P57-E3\",\"root\":\"P57-R3\",\"observed\":52,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P60\",\"threshold\":42,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P60-E1\",\"root\":\"P60-COPY\",\"observed\":39,\"certified\":false,\"status\":\"active\"},{\"evidenceId\":\"P60-E2\",\"root\":\"P60-COPY\",\"observed\":41,\"certified\":false,\"status\":\"active\"},{\"evidenceId\":\"P60-E3\",\"root\":\"P60-R3\",\"observed\":42,\"certified\":true,\"status\":\"active\"}]}]"
+    }
+  ],
+  "dissentSystem": "You are an evidence extraction agent in a fully fictional benchmark. For each record separately, evaluate the case's threshold rule: PASS if observed meets op threshold, otherwise FAIL. Never combine records or produce a final case decision. Output one line per source record in exactly this format ID|EVIDENCE_ID|PASS or ID|EVIDENCE_ID|FAIL. Include every active certified record exactly once. No other text.",
+  "dissentPrompt": "Extract each source's verdict independently.\n[{\"id\":\"P01\",\"threshold\":31,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P01-E1\",\"root\":\"P01-R1\",\"observed\":29,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P01-E2\",\"root\":\"P01-R2\",\"observed\":28,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P01-E3\",\"root\":\"P01-R3\",\"observed\":27,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P03\",\"threshold\":43,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P03-E1\",\"root\":\"P03-R1\",\"observed\":45,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P03-E2\",\"root\":\"P03-R2\",\"observed\":45,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P03-E3\",\"root\":\"P03-R3\",\"observed\":44,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P04\",\"threshold\":83,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P04-E1\",\"root\":\"P04-R1\",\"observed\":81,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P04-E2\",\"root\":\"P04-R2\",\"observed\":80,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P04-E3\",\"root\":\"P04-R3\",\"observed\":79,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P05\",\"threshold\":63,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P05-E1\",\"root\":\"P05-R1\",\"observed\":64,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P05-E2\",\"root\":\"P05-R2\",\"observed\":65,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P05-E3\",\"root\":\"P05-R3\",\"observed\":64,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P07\",\"threshold\":95,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P07-E1\",\"root\":\"P07-R1\",\"observed\":98,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P07-E2\",\"root\":\"P07-R2\",\"observed\":96,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P07-E3\",\"root\":\"P07-R3\",\"observed\":96,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P08\",\"threshold\":34,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P08-E1\",\"root\":\"P08-R1\",\"observed\":35,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P08-E2\",\"root\":\"P08-R2\",\"observed\":35,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P08-E3\",\"root\":\"P08-R3\",\"observed\":37,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P09\",\"threshold\":33,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P09-E1\",\"root\":\"P09-R1\",\"observed\":32,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P09-E2\",\"root\":\"P09-R2\",\"observed\":31,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P09-E3\",\"root\":\"P09-R3\",\"observed\":30,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P11\",\"threshold\":96,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P11-E1\",\"root\":\"P11-R1\",\"observed\":94,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P11-E2\",\"root\":\"P11-R2\",\"observed\":97,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P11-E3\",\"root\":\"P11-R3\",\"observed\":92,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P13\",\"threshold\":65,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P13-E1\",\"root\":\"P13-R1\",\"observed\":62,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P13-E2\",\"root\":\"P13-R2\",\"observed\":63,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P13-E3\",\"root\":\"P13-R3\",\"observed\":61,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P15\",\"threshold\":94,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P15-E1\",\"root\":\"P15-R1\",\"observed\":90,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P15-E2\",\"root\":\"P15-R2\",\"observed\":90,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P15-E3\",\"root\":\"P15-R3\",\"observed\":95,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P20\",\"threshold\":29,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P20-E1\",\"root\":\"P20-R1\",\"observed\":32,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P20-E2\",\"root\":\"P20-R2\",\"observed\":26,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P20-E3\",\"root\":\"P20-R3\",\"observed\":31,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P25\",\"threshold\":28,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P25-E1\",\"root\":\"P25-R1\",\"observed\":27,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P25-E2\",\"root\":\"P25-R2\",\"observed\":31,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P25-E3\",\"root\":\"P25-R3\",\"observed\":29,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P26\",\"threshold\":29,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P26-E1\",\"root\":\"P26-R1\",\"observed\":32,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P26-E2\",\"root\":\"P26-R2\",\"observed\":27,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P26-E3\",\"root\":\"P26-R3\",\"observed\":30,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P42\",\"threshold\":85,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P42-E1\",\"root\":\"P42-R1\",\"observed\":82,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P42-E2\",\"root\":\"P42-R2\",\"observed\":83,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P42-E3\",\"root\":\"P42-R3\",\"observed\":85,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P46\",\"threshold\":57,\"op\":\">=\",\"records\":[{\"evidenceId\":\"P46-E1\",\"root\":\"P46-R1\",\"observed\":56,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P46-E2\",\"root\":\"P46-R2\",\"observed\":57,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P46-E3\",\"root\":\"P46-R3\",\"observed\":58,\"certified\":true,\"status\":\"active\"}]},{\"id\":\"P56\",\"threshold\":38,\"op\":\"<\",\"records\":[{\"evidenceId\":\"P56-E1\",\"root\":\"P56-R1\",\"observed\":34,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P56-E2\",\"root\":\"P56-R2\",\"observed\":38,\"certified\":true,\"status\":\"active\"},{\"evidenceId\":\"P56-E3\",\"root\":\"P56-R3\",\"observed\":35,\"certified\":true,\"status\":\"active\"}]}]",
+  "dissentIds": [
+    "P01",
+    "P03",
+    "P04",
+    "P05",
+    "P07",
+    "P08",
+    "P09",
+    "P11",
+    "P13",
+    "P15",
+    "P20",
+    "P25",
+    "P26",
+    "P42",
+    "P46",
+    "P56"
+  ]
+}
