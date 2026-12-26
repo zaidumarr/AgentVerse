@@ -1,0 +1,297 @@
+{
+  "repository": "https://github.com/CourtGPT/us-code",
+  "commit": "fbb76033825661e124636ef96af8fb8588386c62",
+  "sourceDescription": "Third-party mirror of U.S. Code; the selected text field was used without reconstructing missing material. Partial title acquisition may occur.",
+  "sourceFiles": [
+    {
+      "name": "title-01-general-provisions.json",
+      "sha": "bedc1e4d9f587180a20fe2c30f234d76a31a39bf",
+      "size": 197043
+    },
+    {
+      "name": "title-02-the-congress.json",
+      "sha": "c19c14f85f4d61551f2d7085d43d8254a78067ae",
+      "size": 4225851
+    },
+    {
+      "name": "title-03-the-president.json",
+      "sha": "f0da8be3581166c6f28a702c1f30fe3c7dd38a00",
+      "size": 593850
+    },
+    {
+      "name": "title-04-flag-and-seal-seat-of-government-and-the-states.json",
+      "sha": "211d1d41b2f1fb089f409ca2f71c303dd90adf5a",
+      "size": 136653
+    },
+    {
+      "name": "title-05-government-organization-and-employees.json",
+      "sha": "262cf625adee9de3daddbdd78bf5d78624002b99",
+      "size": 10064123
+    },
+    {
+      "name": "title-06-domestic-security.json",
+      "sha": "30e44762c07ac596e349d6890198d1adffcc9753",
+      "size": 1937162
+    },
+    {
+      "name": "title-07-agriculture.json",
+      "sha": "3925db4e088a83631ae49b55cf48216f5a80646d",
+      "size": 11731652
+    },
+    {
+      "name": "title-08-aliens-and-nationality.json",
+      "sha": "eac67ed297db21903bbdaa68dce97180dd6167df",
+      "size": 4342448
+    },
+    {
+      "name": "title-09-arbitration.json",
+      "sha": "b81ba66993359886ed9a6c5edd71b624c70fb627",
+      "size": 42880
+    },
+    {
+      "name": "title-10-armed-forces.json",
+      "sha": "a3095cb30da17378e3e61686b16a8f54e1de5efb",
+      "size": 30040539
+    },
+    {
+      "name": "title-11-bankruptcy.json",
+      "sha": "1105f4079782cdba10f5d0c29ebb52213ba0a462",
+      "size": 2355823
+    },
+    {
+      "name": "title-11a-bankruptcy-rules.json",
+      "sha": "bc7804541981fb83634c616e9d6ff7ec99a3f517",
+      "size": 1497362
+    },
+    {
+      "name": "title-12-banks-and-banking.json",
+      "sha": "c63149734b45db4f17de1dee55d3b66f85638fa8",
+      "size": 10327916
+    },
+    {
+      "name": "title-13-census.json",
+      "sha": "08d94e1b85c1b14c6da4e8dec112d6d633049772",
+      "size": 351606
+    },
+    {
+      "name": "title-14-coast-guard.json",
+      "sha": "1a0ec47b45b23d58cc0eff3809d265163ae323d9",
+      "size": 1639774
+    },
+    {
+      "name": "title-15-commerce-and-trade.json",
+      "sha": "0115b35976f4988339875553cb9cdc5558119073",
+      "size": 11537740
+    },
+    {
+      "name": "title-16-conservation.json",
+      "sha": "f7e9def581b7a33f1239ee997a6348def57c446e",
+      "size": 14150107
+    },
+    {
+      "name": "title-17-copyrights.json",
+      "sha": "1d10d1bea7fee59bec314c1e3e9061122c00fd40",
+      "size": 1445158
+    },
+    {
+      "name": "title-18-crimes-and-criminal-procedure.json",
+      "sha": "096a5bcf60915dba322be414ab662f9b13132927",
+      "size": 6152882
+    },
+    {
+      "name": "title-18a-unlawful-possession-or-receipt-of-firearms.json",
+      "sha": "c9aa7c1ba78d705c1b828ab973e027f131fc8af1",
+      "size": 2402811
+    },
+    {
+      "name": "title-19-customs-duties.json",
+      "sha": "0f98f84252eff79f27623f47940e2560b81eaa5e",
+      "size": 8178826
+    },
+    {
+      "name": "title-20-education.json",
+      "sha": "11ed3aec8434bd633d08788a760d3a4fb18497fe",
+      "size": 9262734
+    },
+    {
+      "name": "title-21-food-and-drugs.json",
+      "sha": "2008b7a22d9ef09c5a3026a5b989556788badbf1",
+      "size": 4752477
+    },
+    {
+      "name": "title-22-foreign-relations-and-intercourse.json",
+      "sha": "87fb7330715060feab7ca8a4b6f5cfcf6cf4b555",
+      "size": 15004124
+    },
+    {
+      "name": "title-23-highways.json",
+      "sha": "d7f0353b8506bbfc5f44456a99b972d90e90fb9e",
+      "size": 3602787
+    },
+    {
+      "name": "title-24-hospitals-and-asylums.json",
+      "sha": "592a6d5b7093dbe8090bb00eb245d5df10bbd04b",
+      "size": 356695
+    },
+    {
+      "name": "title-25-indians.json",
+      "sha": "9e6f3461abb841c1cc938c6e5f872db6f5ccb088",
+      "size": 4550056
+    },
+    {
+      "name": "title-26-internal-revenue-code.json",
+      "sha": "4b72a8f655b9748a36cd073884a76103fda3fada",
+      "size": 28204383
+    },
+    {
+      "name": "title-27-intoxicating-liquors.json",
+      "sha": "3f43c339a7b53e8c6d1202ffcfab0cf8e1355467",
+      "size": 126065
+    },
+    {
+      "name": "title-28-judiciary-and-judicial-procedure.json",
+      "sha": "18b37a29a92a1b4b4c41d1bc6cff86d14b66faa0",
+      "size": 5249208
+    },
+    {
+      "name": "title-28a-judicial-personnel-financial-disclosure-requirements.json",
+      "sha": "5c6b67118c0e63b9f33cfeb32ad1f63084b6a6b7",
+      "size": 5160907
+    },
+    {
+      "name": "title-29-labor.json",
+      "sha": "9dd88df275c25cb9431f5ee095656cd255422bee",
+      "size": 4291448
+    },
+    {
+      "name": "title-30-mineral-lands-and-mining.json",
+      "sha": "f403b790ab5ba8ca4967c3bac04df223d2204e1e",
+      "size": 1854182
+    },
+    {
+      "name": "title-31-money-and-finance.json",
+      "sha": "ea0ca520de573ebef2ab132ab307ffc6874e1693",
+      "size": 4218401
+    },
+    {
+      "name": "title-32-national-guard.json",
+      "sha": "289ae5884485765dc0cab8fb8e4da3537d9b9c49",
+      "size": 476123
+    },
+    {
+      "name": "title-33-navigation-and-navigable-waters.json",
+      "sha": "6b15ca98b0f966d28f566ea199840ca8a004f9cd",
+      "size": 5493278
+    },
+    {
+      "name": "title-34-crime-control-and-law-enforcement.json",
+      "sha": "0ab1573ee1c5d8640b004844ec9929ca1c30bfdd",
+      "size": 2967365
+    },
+    {
+      "name": "title-35-patents.json",
+      "sha": "834d255b5bdb9ed056ecdb1233068e02e2b9223d",
+      "size": 1182862
+    },
+    {
+      "name": "title-36-patriotic-and-national-observances-ceremonies-and-organizations.json",
+      "sha": "6c117619c02d909e0e0a60de86aec320a7893812",
+      "size": 2088901
+    },
+    {
+      "name": "title-37-pay-and-allowances-of-the-uniformed-services.json",
+      "sha": "7b535ab0d690b23be358b9d68fca79855462d92a",
+      "size": 1958364
+    },
+    {
+      "name": "title-38-veterans-benefits.json",
+      "sha": "6e0d7e96f4ef8a52bc611152e66499de17d7f19a",
+      "size": 10354740
+    },
+    {
+      "name": "title-39-postal-service.json",
+      "sha": "81d9d30b3db759b6b3f18ef6ac7e12f6ff6bd25a",
+      "size": 705915
+    },
+    {
+      "name": "title-40-public-buildings-property-and-works.json",
+      "sha": "e593b49e5936922e48a9d6e722866c1467683bb1",
+      "size": 1852212
+    },
+    {
+      "name": "title-41-public-contracts.json",
+      "sha": "1e1fe5946520703526d00fe67ed49599ef506fda",
+      "size": 1175449
+    },
+    {
+      "name": "title-42-the-public-health-and-welfare.json",
+      "sha": "befe4c19f37565f4bfbddd437cd28e1804eea1e8",
+      "size": 48481138
+    },
+    {
+      "name": "title-43-public-lands.json",
+      "sha": "dc42a21f02bcb79d892da5c03c0a75190476cb8d",
+      "size": 4037246
+    },
+    {
+      "name": "title-44-public-printing-and-documents.json",
+      "sha": "aceb5e3107bc6a217232fcf8a045764d72abfc5a",
+      "size": 1720567
+    },
+    {
+      "name": "title-45-railroads.json",
+      "sha": "25abf212a5ece1a544c3e1a70ecaee5272cf17be",
+      "size": 1644110
+    },
+    {
+      "name": "title-46-shipping.json",
+      "sha": "90a538d51f829e6d59e9ed6228449a5efa9bd0b4",
+      "size": 3512216
+    },
+    {
+      "name": "title-47-telecommunications.json",
+      "sha": "0321605dd07456e469d781f7c5de4f9b18e0e9bc",
+      "size": 2264458
+    },
+    {
+      "name": "title-48-territories-and-insular-possessions.json",
+      "sha": "67321120af21631c7e216eae483bac352d7fbe32",
+      "size": 3201872
+    },
+    {
+      "name": "title-49-transportation.json",
+      "sha": "c8066ac979835a8f5a897759715fd3d40eb85a06",
+      "size": 13020597
+    },
+    {
+      "name": "title-50-war-and-national-defense.json",
+      "sha": "1d00424bc93c64087a80b1af609d3b8745a6bc75",
+      "size": 7863437
+    },
+    {
+      "name": "title-50a-war-and-national-defense-eliminated-current-through-114-86u1.json",
+      "sha": "6db199b52378d4bdecfafb337a30ea5c455664a4",
+      "size": 229
+    },
+    {
+      "name": "title-51-national-and-commercial-space-programs.json",
+      "sha": "394002f048623138a845901f3e12371982222395",
+      "size": 1261499
+    },
+    {
+      "name": "title-52-voting-and-elections.json",
+      "sha": "14c9b6773101e235acc74f78e2f26d78a16b5b70",
+      "size": 545610
+    },
+    {
+      "name": "title-54-national-park-service-and-related-programs.json",
+      "sha": "7359cc37a41a7f527238de9d3cda9353bbe24f1e",
+      "size": 1021996
+    },
+    {
+      "name": "title-5a-federal-advisory-committee-act.json",
+      "sha": "aee3084345235bf07830c539a5881942217b92f8",
+      "size": 77310
+    }
+  ]
+}
