@@ -1,0 +1,151 @@
+[
+  {
+    "condition": "isolated",
+    "runs": 30,
+    "trainingSuccessLast": {
+      "mean": 0.17913333333333334,
+      "min": 0.1375,
+      "max": 0.2455
+    },
+    "heldoutAccuracy": {
+      "mean": 0.1413227513227513,
+      "min": 0.09603174603174604,
+      "max": 0.18253968253968253
+    },
+    "withinGroup": {
+      "mean": 0.41074074074074074,
+      "min": 0.29444444444444445,
+      "max": 0.5333333333333333
+    },
+    "crossGroup": {
+      "mean": 0.033555555555555554,
+      "min": 0.01,
+      "max": 0.06777777777777778
+    },
+    "noisyHeldout": {
+      "mean": 0.12253968253968255,
+      "min": 0.08412698412698413,
+      "max": 0.15476190476190477
+    },
+    "observerKnownLabelAccuracy": {
+      "mean": 0.20407407407407413,
+      "min": 0.1,
+      "max": 0.3
+    }
+  },
+  {
+    "condition": "collaborative",
+    "runs": 30,
+    "trainingSuccessLast": {
+      "mean": 0.07286666666666666,
+      "min": 0.047,
+      "max": 0.104
+    },
+    "heldoutAccuracy": {
+      "mean": 0.16814814814814819,
+      "min": 0.10555555555555556,
+      "max": 0.2777777777777778
+    },
+    "withinGroup": {
+      "mean": 0.16092592592592592,
+      "min": 0.09166666666666666,
+      "max": 0.29444444444444445
+    },
+    "crossGroup": {
+      "mean": 0.17103703703703704,
+      "min": 0.1111111111111111,
+      "max": 0.2777777777777778
+    },
+    "noisyHeldout": {
+      "mean": 0.1463227513227513,
+      "min": 0.09682539682539683,
+      "max": 0.24761904761904763
+    },
+    "observerKnownLabelAccuracy": {
+      "mean": 0.2959259259259259,
+      "min": 0.15555555555555556,
+      "max": 0.4777777777777778
+    }
+  },
+  {
+    "condition": "shared_matrix",
+    "runs": 30,
+    "trainingSuccessLast": {
+      "mean": 0.9953166666666665,
+      "min": 0.9805,
+      "max": 0.9985
+    },
+    "heldoutAccuracy": {
+      "mean": 1,
+      "min": 1,
+      "max": 1
+    },
+    "withinGroup": {
+      "mean": 1,
+      "min": 1,
+      "max": 1
+    },
+    "crossGroup": {
+      "mean": 1,
+      "min": 1,
+      "max": 1
+    },
+    "noisyHeldout": {
+      "mean": 0.8210846560846562,
+      "min": 0.7984126984126985,
+      "max": 0.8468253968253968
+    },
+    "observerKnownLabelAccuracy": {
+      "mean": 1,
+      "min": 1,
+      "max": 1
+    }
+  },
+  {
+    "condition": "federated_matrix",
+    "runs": 30,
+    "trainingSuccessLast": {
+      "mean": 0.9957166666666666,
+      "min": 0.991,
+      "max": 0.9985
+    },
+    "heldoutAccuracy": {
+      "mean": 1,
+      "min": 1,
+      "max": 1
+    },
+    "withinGroup": {
+      "mean": 1,
+      "min": 1,
+      "max": 1
+    },
+    "crossGroup": {
+      "mean": 1,
+      "min": 1,
+      "max": 1
+    },
+    "noisyHeldout": {
+      "mean": 0.8193386243386247,
+      "min": 0.8007936507936508,
+      "max": 0.8396825396825397
+    },
+    "observerKnownLabelAccuracy": {
+      "mean": 1,
+      "min": 1,
+      "max": 1
+    }
+  }
+]
+{
+  keys: 15,
+  roundtrips: 1500,
+  correctRoundtrips: 1500,
+  tamperTests: 150,
+  tamperRejected: 150,
+  medianRoundtripMs: 0.12037499999951251,
+  p95RoundtripMs: 0.1289999999999054,
+  averageEnvelopeBytes: 1151.6666666666667,
+  algorithms: [ 'ML-KEM-768', 'HKDF-SHA-256', 'AES-256-GCM' ],
+  runtime: 'v26.8.1',
+  limitations: 'No quantum computer or cryptanalytic security proof; standard library interoperability and tamper detection only.'
+}

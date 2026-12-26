@@ -1,0 +1,17 @@
+{
+  "keys": 15,
+  "roundtrips": 1500,
+  "correctRoundtrips": 1500,
+  "tamperTests": 150,
+  "tamperRejected": 150,
+  "medianRoundtripMs": 0.12037499999951251,
+  "p95RoundtripMs": 0.1289999999999054,
+  "averageEnvelopeBytes": 1151.6666666666667,
+  "algorithms": [
+    "ML-KEM-768",
+    "HKDF-SHA-256",
+    "AES-256-GCM"
+  ],
+  "runtime": "v26.8.1",
+  "limitations": "No quantum computer or cryptanalytic security proof; standard library interoperability and tamper detection only."
+}
