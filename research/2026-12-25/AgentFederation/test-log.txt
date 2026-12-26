@@ -1,0 +1,16 @@
+✔ deterministic environment and policy (6.201916ms)
+✔ all 15 projects contribute a role at each federated step (0.814958ms)
+✔ strict budget and metric invariants across conditions (37.074458ms)
+✔ verification ablation cannot issue readbacks or rollbacks (0.570458ms)
+✔ memory guard ablation never quarantines (0.281125ms)
+✔ all policy arms share the same exogenous mission (0.162667ms)
+✔ invalid configuration rejected (0.2115ms)
+✔ adaptive federation reserves enough operations for every step under a four-operation budget (9.01675ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 139.046875

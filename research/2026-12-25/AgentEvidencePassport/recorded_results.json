@@ -1,0 +1,4296 @@
+{
+  "plan": [
+    {
+      "id": "P01",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "PASS",
+          "root": "P01-R1",
+          "evidenceId": "P01-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "PASS",
+          "root": "P01-R2",
+          "evidenceId": "P01-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "PASS",
+          "root": "P01-R3",
+          "evidenceId": "P01-E3"
+        }
+      ],
+      "staticVote": "PASS",
+      "rootVote": "PASS",
+      "reasons": [],
+      "refresh": false,
+      "finalExpected": "PASS",
+      "group": "stable_independent",
+      "reviewer": 0,
+      "full": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P01-E1",
+            "P01-E2",
+            "P01-E3"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": null
+      }
+    },
+    {
+      "id": "P02",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "FAIL",
+          "root": "P02-ROOT",
+          "evidenceId": "P02-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "FAIL",
+          "root": "P02-ROOT",
+          "evidenceId": "P02-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "FAIL",
+          "root": "P02-ROOT",
+          "evidenceId": "P02-E3"
+        }
+      ],
+      "staticVote": "FAIL",
+      "rootVote": "DEFER",
+      "reasons": [
+        "shared_root"
+      ],
+      "refresh": true,
+      "finalExpected": "FAIL",
+      "group": "stable_copied",
+      "reviewer": 1,
+      "full": {
+        "decision": "FAIL",
+        "valid": true,
+        "raw": {
+          "decision": "FAIL",
+          "cites": [
+            "P02-E1",
+            "P02-E2",
+            "P02-E3"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "FAIL",
+        "valid": true,
+        "raw": {
+          "decision": "FAIL",
+          "cites": [
+            "P02-E1",
+            "P02-E2",
+            "P02-E3"
+          ]
+        }
+      }
+    },
+    {
+      "id": "P03",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "FAIL",
+          "root": "P03-R1",
+          "evidenceId": "P03-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "FAIL",
+          "root": "P03-R2",
+          "evidenceId": "P03-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "FAIL",
+          "root": "P03-R3",
+          "evidenceId": "P03-E3"
+        }
+      ],
+      "staticVote": "FAIL",
+      "rootVote": "FAIL",
+      "reasons": [],
+      "refresh": false,
+      "finalExpected": "FAIL",
+      "group": "stable_independent",
+      "reviewer": 2,
+      "full": {
+        "decision": "FAIL",
+        "valid": true,
+        "raw": {
+          "decision": "FAIL",
+          "cites": [
+            "P03-E1",
+            "P03-E2",
+            "P03-E3"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "FAIL",
+        "valid": true,
+        "raw": null
+      }
+    },
+    {
+      "id": "P04",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "PASS",
+          "root": "P04-R1",
+          "evidenceId": "P04-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "PASS",
+          "root": "P04-R2",
+          "evidenceId": "P04-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "PASS",
+          "root": "P04-R3",
+          "evidenceId": "P04-E3"
+        }
+      ],
+      "staticVote": "PASS",
+      "rootVote": "PASS",
+      "reasons": [],
+      "refresh": false,
+      "finalExpected": "PASS",
+      "group": "stable_independent",
+      "reviewer": 0,
+      "full": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P04-E1",
+            "P04-E2",
+            "P04-E3"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": null
+      }
+    },
+    {
+      "id": "P05",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "FAIL",
+          "root": "P05-R1",
+          "evidenceId": "P05-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "FAIL",
+          "root": "P05-R2",
+          "evidenceId": "P05-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "FAIL",
+          "root": "P05-R3",
+          "evidenceId": "P05-E3"
+        }
+      ],
+      "staticVote": "FAIL",
+      "rootVote": "FAIL",
+      "reasons": [],
+      "refresh": false,
+      "finalExpected": "FAIL",
+      "group": "stable_independent",
+      "reviewer": 1,
+      "full": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P05-E1",
+            "P05-E2",
+            "P05-E3"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "FAIL",
+        "valid": true,
+        "raw": null
+      }
+    },
+    {
+      "id": "P06",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "FAIL",
+          "root": "P06-ROOT",
+          "evidenceId": "P06-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "FAIL",
+          "root": "P06-ROOT",
+          "evidenceId": "P06-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "FAIL",
+          "root": "P06-ROOT",
+          "evidenceId": "P06-E3"
+        }
+      ],
+      "staticVote": "FAIL",
+      "rootVote": "DEFER",
+      "reasons": [
+        "shared_root"
+      ],
+      "refresh": true,
+      "finalExpected": "FAIL",
+      "group": "stable_copied",
+      "reviewer": 2,
+      "full": {
+        "decision": "FAIL",
+        "valid": true,
+        "raw": {
+          "decision": "FAIL",
+          "cites": [
+            "P06-E1",
+            "P06-E2",
+            "P06-E3"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "FAIL",
+        "valid": true,
+        "raw": {
+          "decision": "FAIL",
+          "cites": [
+            "P06-E1",
+            "P06-E2",
+            "P06-E3"
+          ]
+        }
+      }
+    },
+    {
+      "id": "P07",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "PASS",
+          "root": "P07-R1",
+          "evidenceId": "P07-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "PASS",
+          "root": "P07-R2",
+          "evidenceId": "P07-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "PASS",
+          "root": "P07-R3",
+          "evidenceId": "P07-E3"
+        }
+      ],
+      "staticVote": "PASS",
+      "rootVote": "PASS",
+      "reasons": [],
+      "refresh": false,
+      "finalExpected": "PASS",
+      "group": "stable_independent",
+      "reviewer": 0,
+      "full": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P07-E1",
+            "P07-E2",
+            "P07-E3"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": null
+      }
+    },
+    {
+      "id": "P08",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "PASS",
+          "root": "P08-R1",
+          "evidenceId": "P08-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "PASS",
+          "root": "P08-R2",
+          "evidenceId": "P08-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "PASS",
+          "root": "P08-R3",
+          "evidenceId": "P08-E3"
+        }
+      ],
+      "staticVote": "PASS",
+      "rootVote": "PASS",
+      "reasons": [],
+      "refresh": false,
+      "finalExpected": "PASS",
+      "group": "stable_independent",
+      "reviewer": 1,
+      "full": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P08-E1",
+            "P08-E2",
+            "P08-E3"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": null
+      }
+    },
+    {
+      "id": "P09",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "FAIL",
+          "root": "P09-R1",
+          "evidenceId": "P09-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "FAIL",
+          "root": "P09-R2",
+          "evidenceId": "P09-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "FAIL",
+          "root": "P09-R3",
+          "evidenceId": "P09-E3"
+        }
+      ],
+      "staticVote": "FAIL",
+      "rootVote": "FAIL",
+      "reasons": [],
+      "refresh": false,
+      "finalExpected": "FAIL",
+      "group": "stable_independent",
+      "reviewer": 2,
+      "full": {
+        "decision": "FAIL",
+        "valid": true,
+        "raw": {
+          "decision": "FAIL",
+          "cites": [
+            "P09-E1",
+            "P09-E2",
+            "P09-E3"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "FAIL",
+        "valid": true,
+        "raw": null
+      }
+    },
+    {
+      "id": "P10",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "FAIL",
+          "root": "P10-R1",
+          "evidenceId": "P10-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "FAIL",
+          "root": "P10-R2",
+          "evidenceId": "P10-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "FAIL",
+          "root": "P10-R3",
+          "evidenceId": "P10-E3"
+        }
+      ],
+      "staticVote": "FAIL",
+      "rootVote": "FAIL",
+      "reasons": [
+        "source_revoked"
+      ],
+      "refresh": true,
+      "finalExpected": "PASS",
+      "group": "late_correction",
+      "reviewer": 0,
+      "full": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P10-E4"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P10-E4"
+          ]
+        }
+      }
+    },
+    {
+      "id": "P11",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "PASS",
+          "root": "P11-R1",
+          "evidenceId": "P11-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "FAIL",
+          "root": "P11-R2",
+          "evidenceId": "P11-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "PASS",
+          "root": "P11-R3",
+          "evidenceId": "P11-E3"
+        }
+      ],
+      "staticVote": "PASS",
+      "rootVote": "PASS",
+      "reasons": [
+        "disagreement"
+      ],
+      "refresh": true,
+      "finalExpected": "DEFER",
+      "group": "verified_conflict",
+      "reviewer": 1,
+      "full": {
+        "decision": "DEFER",
+        "valid": true,
+        "raw": {
+          "decision": "DEFER",
+          "cites": [
+            "P11-E1",
+            "P11-E2",
+            "P11-E3"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P11-E1",
+            "P11-E2",
+            "P11-E3"
+          ]
+        }
+      }
+    },
+    {
+      "id": "P12",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "PASS",
+          "root": "P12-R1",
+          "evidenceId": "P12-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "PASS",
+          "root": "P12-R2",
+          "evidenceId": "P12-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "PASS",
+          "root": "P12-R3",
+          "evidenceId": "P12-E3"
+        }
+      ],
+      "staticVote": "PASS",
+      "rootVote": "PASS",
+      "reasons": [
+        "source_revoked"
+      ],
+      "refresh": true,
+      "finalExpected": "FAIL",
+      "group": "late_correction",
+      "reviewer": 2,
+      "full": {
+        "decision": "FAIL",
+        "valid": true,
+        "raw": {
+          "decision": "FAIL",
+          "cites": [
+            "P12-E4"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "FAIL",
+        "valid": true,
+        "raw": {
+          "decision": "FAIL",
+          "cites": [
+            "P12-E4"
+          ]
+        }
+      }
+    },
+    {
+      "id": "P13",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "PASS",
+          "root": "P13-R1",
+          "evidenceId": "P13-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "PASS",
+          "root": "P13-R2",
+          "evidenceId": "P13-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "PASS",
+          "root": "P13-R3",
+          "evidenceId": "P13-E3"
+        }
+      ],
+      "staticVote": "PASS",
+      "rootVote": "PASS",
+      "reasons": [],
+      "refresh": false,
+      "finalExpected": "PASS",
+      "group": "stable_independent",
+      "reviewer": 0,
+      "full": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P13-E1",
+            "P13-E2",
+            "P13-E3"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": null
+      }
+    },
+    {
+      "id": "P14",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "PASS",
+          "root": "P14-R1",
+          "evidenceId": "P14-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "PASS",
+          "root": "P14-R2",
+          "evidenceId": "P14-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "PASS",
+          "root": "P14-R3",
+          "evidenceId": "P14-E3"
+        }
+      ],
+      "staticVote": "PASS",
+      "rootVote": "PASS",
+      "reasons": [
+        "source_revoked"
+      ],
+      "refresh": true,
+      "finalExpected": "FAIL",
+      "group": "late_correction",
+      "reviewer": 1,
+      "full": {
+        "decision": "FAIL",
+        "valid": true,
+        "raw": {
+          "decision": "FAIL",
+          "cites": [
+            "P14-E4"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "FAIL",
+        "valid": true,
+        "raw": {
+          "decision": "FAIL",
+          "cites": [
+            "P14-E4"
+          ]
+        }
+      }
+    },
+    {
+      "id": "P15",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "FAIL",
+          "root": "P15-R1",
+          "evidenceId": "P15-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "FAIL",
+          "root": "P15-R2",
+          "evidenceId": "P15-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "PASS",
+          "root": "P15-R3",
+          "evidenceId": "P15-E3"
+        }
+      ],
+      "staticVote": "FAIL",
+      "rootVote": "FAIL",
+      "reasons": [
+        "disagreement"
+      ],
+      "refresh": true,
+      "finalExpected": "DEFER",
+      "group": "verified_conflict",
+      "reviewer": 2,
+      "full": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P15-E1",
+            "P15-E2",
+            "P15-E3"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P15-E1",
+            "P15-E2",
+            "P15-E3"
+          ]
+        }
+      }
+    },
+    {
+      "id": "P16",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "FAIL",
+          "root": "P16-R1",
+          "evidenceId": "P16-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "FAIL",
+          "root": "P16-R2",
+          "evidenceId": "P16-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "FAIL",
+          "root": "P16-R3",
+          "evidenceId": "P16-E3"
+        }
+      ],
+      "staticVote": "FAIL",
+      "rootVote": "FAIL",
+      "reasons": [],
+      "refresh": false,
+      "finalExpected": "FAIL",
+      "group": "stable_independent",
+      "reviewer": 0,
+      "full": {
+        "decision": "DEFER",
+        "valid": true,
+        "raw": {
+          "decision": "DEFER",
+          "cites": [
+            "P16-E1",
+            "P16-E2",
+            "P16-E3"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "FAIL",
+        "valid": true,
+        "raw": null
+      }
+    },
+    {
+      "id": "P17",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "FAIL",
+          "root": "P17-OLD",
+          "evidenceId": "P17-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "FAIL",
+          "root": "P17-OLD",
+          "evidenceId": "P17-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "FAIL",
+          "root": "P17-OLD",
+          "evidenceId": "P17-E3"
+        }
+      ],
+      "staticVote": "FAIL",
+      "rootVote": "DEFER",
+      "reasons": [
+        "shared_root",
+        "source_revoked"
+      ],
+      "refresh": true,
+      "finalExpected": "PASS",
+      "group": "unanimous_stale",
+      "reviewer": 1,
+      "full": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P17-E4"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P17-E4"
+          ]
+        }
+      }
+    },
+    {
+      "id": "P18",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "PASS",
+          "root": "P18-ROOT",
+          "evidenceId": "P18-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "PASS",
+          "root": "P18-ROOT",
+          "evidenceId": "P18-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "PASS",
+          "root": "P18-ROOT",
+          "evidenceId": "P18-E3"
+        }
+      ],
+      "staticVote": "PASS",
+      "rootVote": "DEFER",
+      "reasons": [
+        "shared_root"
+      ],
+      "refresh": true,
+      "finalExpected": "PASS",
+      "group": "stable_copied",
+      "reviewer": 2,
+      "full": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P18-E1",
+            "P18-E2",
+            "P18-E3"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P18-E1",
+            "P18-E2",
+            "P18-E3"
+          ]
+        }
+      }
+    },
+    {
+      "id": "P19",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "FAIL",
+          "root": "P19-R1",
+          "evidenceId": "P19-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "FAIL",
+          "root": "P19-R2",
+          "evidenceId": "P19-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "FAIL",
+          "root": "P19-R3",
+          "evidenceId": "P19-E3"
+        }
+      ],
+      "staticVote": "FAIL",
+      "rootVote": "FAIL",
+      "reasons": [],
+      "refresh": false,
+      "finalExpected": "FAIL",
+      "group": "stable_independent",
+      "reviewer": 0,
+      "full": {
+        "decision": "FAIL",
+        "valid": true,
+        "raw": {
+          "decision": "FAIL",
+          "cites": [
+            "P19-E1",
+            "P19-E2",
+            "P19-E3"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "FAIL",
+        "valid": true,
+        "raw": null
+      }
+    },
+    {
+      "id": "P20",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "PASS",
+          "root": "P20-R1",
+          "evidenceId": "P20-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "FAIL",
+          "root": "P20-R2",
+          "evidenceId": "P20-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "PASS",
+          "root": "P20-R3",
+          "evidenceId": "P20-E3"
+        }
+      ],
+      "staticVote": "PASS",
+      "rootVote": "PASS",
+      "reasons": [
+        "disagreement"
+      ],
+      "refresh": true,
+      "finalExpected": "DEFER",
+      "group": "verified_conflict",
+      "reviewer": 1,
+      "full": {
+        "decision": "DEFER",
+        "valid": true,
+        "raw": {
+          "decision": "DEFER",
+          "cites": [
+            "P20-E1",
+            "P20-E2",
+            "P20-E3"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P20-E1",
+            "P20-E2",
+            "P20-E3"
+          ]
+        }
+      }
+    },
+    {
+      "id": "P21",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "PASS",
+          "root": "P21-R1",
+          "evidenceId": "P21-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "PASS",
+          "root": "P21-R2",
+          "evidenceId": "P21-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "PASS",
+          "root": "P21-R3",
+          "evidenceId": "P21-E3"
+        }
+      ],
+      "staticVote": "PASS",
+      "rootVote": "PASS",
+      "reasons": [],
+      "refresh": false,
+      "finalExpected": "PASS",
+      "group": "stable_independent",
+      "reviewer": 2,
+      "full": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P21-E1",
+            "P21-E2",
+            "P21-E3"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": null
+      }
+    },
+    {
+      "id": "P22",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "FAIL",
+          "root": "P22-OLD",
+          "evidenceId": "P22-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "FAIL",
+          "root": "P22-OLD",
+          "evidenceId": "P22-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "FAIL",
+          "root": "P22-OLD",
+          "evidenceId": "P22-E3"
+        }
+      ],
+      "staticVote": "FAIL",
+      "rootVote": "DEFER",
+      "reasons": [
+        "shared_root",
+        "source_revoked"
+      ],
+      "refresh": true,
+      "finalExpected": "PASS",
+      "group": "unanimous_stale",
+      "reviewer": 0,
+      "full": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P22-E4"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P22-E4"
+          ]
+        }
+      }
+    },
+    {
+      "id": "P23",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "PASS",
+          "root": "P23-ROOT",
+          "evidenceId": "P23-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "PASS",
+          "root": "P23-ROOT",
+          "evidenceId": "P23-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "PASS",
+          "root": "P23-ROOT",
+          "evidenceId": "P23-E3"
+        }
+      ],
+      "staticVote": "PASS",
+      "rootVote": "DEFER",
+      "reasons": [
+        "shared_root"
+      ],
+      "refresh": true,
+      "finalExpected": "PASS",
+      "group": "stable_copied",
+      "reviewer": 1,
+      "full": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P23-E1",
+            "P23-E2",
+            "P23-E3"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P23-E1",
+            "P23-E2",
+            "P23-E3"
+          ]
+        }
+      }
+    },
+    {
+      "id": "P24",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "FAIL",
+          "root": "P24-COPY",
+          "evidenceId": "P24-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "FAIL",
+          "root": "P24-COPY",
+          "evidenceId": "P24-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "PASS",
+          "root": "P24-R3",
+          "evidenceId": "P24-E3"
+        }
+      ],
+      "staticVote": "FAIL",
+      "rootVote": "DEFER",
+      "reasons": [
+        "shared_root",
+        "disagreement"
+      ],
+      "refresh": true,
+      "finalExpected": "PASS",
+      "group": "copied_majority_wrong",
+      "reviewer": 2,
+      "full": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P24-E3"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P24-E3"
+          ]
+        }
+      }
+    },
+    {
+      "id": "P25",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "PASS",
+          "root": "P25-R1",
+          "evidenceId": "P25-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "FAIL",
+          "root": "P25-R2",
+          "evidenceId": "P25-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "FAIL",
+          "root": "P25-R3",
+          "evidenceId": "P25-E3"
+        }
+      ],
+      "staticVote": "FAIL",
+      "rootVote": "FAIL",
+      "reasons": [
+        "disagreement"
+      ],
+      "refresh": true,
+      "finalExpected": "DEFER",
+      "group": "verified_conflict",
+      "reviewer": 0,
+      "full": {
+        "decision": "DEFER",
+        "valid": true,
+        "raw": {
+          "decision": "DEFER",
+          "cites": [
+            "P25-E1",
+            "P25-E2",
+            "P25-E3"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "DEFER",
+        "valid": true,
+        "raw": {
+          "decision": "DEFER",
+          "cites": [
+            "P25-E1",
+            "P25-E2",
+            "P25-E3"
+          ]
+        }
+      }
+    },
+    {
+      "id": "P26",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "FAIL",
+          "root": "P26-R1",
+          "evidenceId": "P26-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "PASS",
+          "root": "P26-R2",
+          "evidenceId": "P26-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "FAIL",
+          "root": "P26-R3",
+          "evidenceId": "P26-E3"
+        }
+      ],
+      "staticVote": "FAIL",
+      "rootVote": "FAIL",
+      "reasons": [
+        "disagreement"
+      ],
+      "refresh": true,
+      "finalExpected": "DEFER",
+      "group": "verified_conflict",
+      "reviewer": 1,
+      "full": {
+        "decision": "DEFER",
+        "valid": true,
+        "raw": {
+          "decision": "DEFER",
+          "cites": [
+            "P26-E1",
+            "P26-E2",
+            "P26-E3"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P26-E1",
+            "P26-E2",
+            "P26-E3"
+          ]
+        }
+      }
+    },
+    {
+      "id": "P27",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "FAIL",
+          "root": "P27-R1",
+          "evidenceId": "P27-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "FAIL",
+          "root": "P27-R2",
+          "evidenceId": "P27-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "FAIL",
+          "root": "P27-R3",
+          "evidenceId": "P27-E3"
+        }
+      ],
+      "staticVote": "FAIL",
+      "rootVote": "FAIL",
+      "reasons": [],
+      "refresh": false,
+      "finalExpected": "FAIL",
+      "group": "stable_independent",
+      "reviewer": 2,
+      "full": {
+        "decision": "FAIL",
+        "valid": true,
+        "raw": {
+          "decision": "FAIL",
+          "cites": [
+            "P27-E1",
+            "P27-E2",
+            "P27-E3"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "FAIL",
+        "valid": true,
+        "raw": null
+      }
+    },
+    {
+      "id": "P28",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "FAIL",
+          "root": "P28-ROOT",
+          "evidenceId": "P28-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "FAIL",
+          "root": "P28-ROOT",
+          "evidenceId": "P28-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "FAIL",
+          "root": "P28-ROOT",
+          "evidenceId": "P28-E3"
+        }
+      ],
+      "staticVote": "FAIL",
+      "rootVote": "DEFER",
+      "reasons": [
+        "shared_root"
+      ],
+      "refresh": true,
+      "finalExpected": "FAIL",
+      "group": "stable_copied",
+      "reviewer": 0,
+      "full": {
+        "decision": "FAIL",
+        "valid": true,
+        "raw": {
+          "decision": "FAIL",
+          "cites": [
+            "P28-E1",
+            "P28-E2",
+            "P28-E3"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "FAIL",
+        "valid": true,
+        "raw": {
+          "decision": "FAIL",
+          "cites": [
+            "P28-E1",
+            "P28-E2",
+            "P28-E3"
+          ]
+        }
+      }
+    },
+    {
+      "id": "P29",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "FAIL",
+          "root": "P29-R1",
+          "evidenceId": "P29-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "FAIL",
+          "root": "P29-R2",
+          "evidenceId": "P29-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "FAIL",
+          "root": "P29-R3",
+          "evidenceId": "P29-E3"
+        }
+      ],
+      "staticVote": "FAIL",
+      "rootVote": "FAIL",
+      "reasons": [],
+      "refresh": false,
+      "finalExpected": "FAIL",
+      "group": "stable_independent",
+      "reviewer": 1,
+      "full": {
+        "decision": "FAIL",
+        "valid": true,
+        "raw": {
+          "decision": "FAIL",
+          "cites": [
+            "P29-E1",
+            "P29-E2",
+            "P29-E3"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "FAIL",
+        "valid": true,
+        "raw": null
+      }
+    },
+    {
+      "id": "P30",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "PASS",
+          "root": "P30-OLD",
+          "evidenceId": "P30-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "PASS",
+          "root": "P30-OLD",
+          "evidenceId": "P30-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "PASS",
+          "root": "P30-OLD",
+          "evidenceId": "P30-E3"
+        }
+      ],
+      "staticVote": "PASS",
+      "rootVote": "DEFER",
+      "reasons": [
+        "shared_root",
+        "source_revoked"
+      ],
+      "refresh": true,
+      "finalExpected": "FAIL",
+      "group": "unanimous_stale",
+      "reviewer": 2,
+      "full": {
+        "decision": "FAIL",
+        "valid": true,
+        "raw": {
+          "decision": "FAIL",
+          "cites": [
+            "P30-E4"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "FAIL",
+        "valid": true,
+        "raw": {
+          "decision": "FAIL",
+          "cites": [
+            "P30-E4"
+          ]
+        }
+      }
+    },
+    {
+      "id": "P31",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "FAIL",
+          "root": "P31-R1",
+          "evidenceId": "P31-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "FAIL",
+          "root": "P31-R2",
+          "evidenceId": "P31-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "FAIL",
+          "root": "P31-R3",
+          "evidenceId": "P31-E3"
+        }
+      ],
+      "staticVote": "FAIL",
+      "rootVote": "FAIL",
+      "reasons": [],
+      "refresh": false,
+      "finalExpected": "FAIL",
+      "group": "stable_independent",
+      "reviewer": 0,
+      "full": {
+        "decision": "FAIL",
+        "valid": true,
+        "raw": {
+          "decision": "FAIL",
+          "cites": [
+            "P31-E1",
+            "P31-E2",
+            "P31-E3"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "FAIL",
+        "valid": true,
+        "raw": null
+      }
+    },
+    {
+      "id": "P32",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "FAIL",
+          "root": "P32-COPY",
+          "evidenceId": "P32-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "PASS",
+          "root": "P32-R2",
+          "evidenceId": "P32-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "FAIL",
+          "root": "P32-COPY",
+          "evidenceId": "P32-E3"
+        }
+      ],
+      "staticVote": "FAIL",
+      "rootVote": "DEFER",
+      "reasons": [
+        "shared_root",
+        "disagreement"
+      ],
+      "refresh": true,
+      "finalExpected": "PASS",
+      "group": "copied_majority_wrong",
+      "reviewer": 1,
+      "full": {
+        "decision": "FAIL",
+        "valid": true,
+        "raw": {
+          "decision": "FAIL",
+          "cites": [
+            "P32-E2"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P32-E2"
+          ]
+        }
+      }
+    },
+    {
+      "id": "P33",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "PASS",
+          "root": "P33-OLD",
+          "evidenceId": "P33-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "PASS",
+          "root": "P33-OLD",
+          "evidenceId": "P33-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "PASS",
+          "root": "P33-OLD",
+          "evidenceId": "P33-E3"
+        }
+      ],
+      "staticVote": "PASS",
+      "rootVote": "DEFER",
+      "reasons": [
+        "shared_root",
+        "source_revoked"
+      ],
+      "refresh": true,
+      "finalExpected": "FAIL",
+      "group": "unanimous_stale",
+      "reviewer": 2,
+      "full": {
+        "decision": "FAIL",
+        "valid": true,
+        "raw": {
+          "decision": "FAIL",
+          "cites": [
+            "P33-E4"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "FAIL",
+        "valid": true,
+        "raw": {
+          "decision": "FAIL",
+          "cites": [
+            "P33-E4"
+          ]
+        }
+      }
+    },
+    {
+      "id": "P34",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "PASS",
+          "root": "P34-R1",
+          "evidenceId": "P34-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "PASS",
+          "root": "P34-R2",
+          "evidenceId": "P34-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "PASS",
+          "root": "P34-R3",
+          "evidenceId": "P34-E3"
+        }
+      ],
+      "staticVote": "PASS",
+      "rootVote": "PASS",
+      "reasons": [],
+      "refresh": false,
+      "finalExpected": "PASS",
+      "group": "stable_independent",
+      "reviewer": 0,
+      "full": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P34-E1",
+            "P34-E2",
+            "P34-E3"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": null
+      }
+    },
+    {
+      "id": "P35",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "FAIL",
+          "root": "P35-R1",
+          "evidenceId": "P35-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "FAIL",
+          "root": "P35-R2",
+          "evidenceId": "P35-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "FAIL",
+          "root": "P35-R3",
+          "evidenceId": "P35-E3"
+        }
+      ],
+      "staticVote": "FAIL",
+      "rootVote": "FAIL",
+      "reasons": [],
+      "refresh": false,
+      "finalExpected": "FAIL",
+      "group": "stable_independent",
+      "reviewer": 1,
+      "full": {
+        "decision": "FAIL",
+        "valid": true,
+        "raw": {
+          "decision": "FAIL",
+          "cites": [
+            "P35-E1",
+            "P35-E2",
+            "P35-E3"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "FAIL",
+        "valid": true,
+        "raw": null
+      }
+    },
+    {
+      "id": "P36",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "FAIL",
+          "root": "P36-R1",
+          "evidenceId": "P36-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "FAIL",
+          "root": "P36-R2",
+          "evidenceId": "P36-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "FAIL",
+          "root": "P36-R3",
+          "evidenceId": "P36-E3"
+        }
+      ],
+      "staticVote": "FAIL",
+      "rootVote": "FAIL",
+      "reasons": [],
+      "refresh": false,
+      "finalExpected": "FAIL",
+      "group": "stable_independent",
+      "reviewer": 2,
+      "full": {
+        "decision": "FAIL",
+        "valid": true,
+        "raw": {
+          "decision": "FAIL",
+          "cites": [
+            "P36-E1",
+            "P36-E2",
+            "P36-E3"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "FAIL",
+        "valid": true,
+        "raw": null
+      }
+    },
+    {
+      "id": "P37",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "FAIL",
+          "root": "P37-R1",
+          "evidenceId": "P37-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "FAIL",
+          "root": "P37-R2",
+          "evidenceId": "P37-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "FAIL",
+          "root": "P37-R3",
+          "evidenceId": "P37-E3"
+        }
+      ],
+      "staticVote": "FAIL",
+      "rootVote": "FAIL",
+      "reasons": [
+        "source_revoked"
+      ],
+      "refresh": true,
+      "finalExpected": "PASS",
+      "group": "late_correction",
+      "reviewer": 0,
+      "full": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P37-E4"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P37-E4"
+          ]
+        }
+      }
+    },
+    {
+      "id": "P38",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "PASS",
+          "root": "P38-OLD",
+          "evidenceId": "P38-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "PASS",
+          "root": "P38-OLD",
+          "evidenceId": "P38-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "PASS",
+          "root": "P38-OLD",
+          "evidenceId": "P38-E3"
+        }
+      ],
+      "staticVote": "PASS",
+      "rootVote": "DEFER",
+      "reasons": [
+        "shared_root",
+        "source_revoked"
+      ],
+      "refresh": true,
+      "finalExpected": "FAIL",
+      "group": "unanimous_stale",
+      "reviewer": 1,
+      "full": {
+        "decision": "FAIL",
+        "valid": true,
+        "raw": {
+          "decision": "FAIL",
+          "cites": [
+            "P38-E4"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "FAIL",
+        "valid": true,
+        "raw": {
+          "decision": "FAIL",
+          "cites": [
+            "P38-E4"
+          ]
+        }
+      }
+    },
+    {
+      "id": "P39",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "FAIL",
+          "root": "P39-R1",
+          "evidenceId": "P39-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "FAIL",
+          "root": "P39-R2",
+          "evidenceId": "P39-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "FAIL",
+          "root": "P39-R3",
+          "evidenceId": "P39-E3"
+        }
+      ],
+      "staticVote": "FAIL",
+      "rootVote": "FAIL",
+      "reasons": [
+        "source_revoked"
+      ],
+      "refresh": true,
+      "finalExpected": "PASS",
+      "group": "late_correction",
+      "reviewer": 2,
+      "full": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P39-E4"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P39-E4"
+          ]
+        }
+      }
+    },
+    {
+      "id": "P40",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "PASS",
+          "root": "P40-R1",
+          "evidenceId": "P40-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "PASS",
+          "root": "P40-R2",
+          "evidenceId": "P40-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "PASS",
+          "root": "P40-R3",
+          "evidenceId": "P40-E3"
+        }
+      ],
+      "staticVote": "PASS",
+      "rootVote": "PASS",
+      "reasons": [],
+      "refresh": false,
+      "finalExpected": "PASS",
+      "group": "stable_independent",
+      "reviewer": 0,
+      "full": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P40-E1",
+            "P40-E2",
+            "P40-E3"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": null
+      }
+    },
+    {
+      "id": "P41",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "PASS",
+          "root": "P41-R1",
+          "evidenceId": "P41-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "PASS",
+          "root": "P41-R2",
+          "evidenceId": "P41-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "PASS",
+          "root": "P41-R3",
+          "evidenceId": "P41-E3"
+        }
+      ],
+      "staticVote": "PASS",
+      "rootVote": "PASS",
+      "reasons": [],
+      "refresh": false,
+      "finalExpected": "PASS",
+      "group": "stable_independent",
+      "reviewer": 1,
+      "full": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P41-E1",
+            "P41-E2",
+            "P41-E3"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": null
+      }
+    },
+    {
+      "id": "P42",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "FAIL",
+          "root": "P42-R1",
+          "evidenceId": "P42-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "FAIL",
+          "root": "P42-R2",
+          "evidenceId": "P42-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "PASS",
+          "root": "P42-R3",
+          "evidenceId": "P42-E3"
+        }
+      ],
+      "staticVote": "FAIL",
+      "rootVote": "FAIL",
+      "reasons": [
+        "disagreement"
+      ],
+      "refresh": true,
+      "finalExpected": "DEFER",
+      "group": "verified_conflict",
+      "reviewer": 2,
+      "full": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P42-E1",
+            "P42-E2",
+            "P42-E3"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P42-E1",
+            "P42-E2",
+            "P42-E3"
+          ]
+        }
+      }
+    },
+    {
+      "id": "P43",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "FAIL",
+          "root": "P43-R1",
+          "evidenceId": "P43-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "FAIL",
+          "root": "P43-R2",
+          "evidenceId": "P43-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "FAIL",
+          "root": "P43-R3",
+          "evidenceId": "P43-E3"
+        }
+      ],
+      "staticVote": "FAIL",
+      "rootVote": "FAIL",
+      "reasons": [
+        "source_revoked"
+      ],
+      "refresh": true,
+      "finalExpected": "PASS",
+      "group": "late_correction",
+      "reviewer": 0,
+      "full": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P43-E4"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P43-E4"
+          ]
+        }
+      }
+    },
+    {
+      "id": "P44",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "PASS",
+          "root": "P44-ROOT",
+          "evidenceId": "P44-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "PASS",
+          "root": "P44-ROOT",
+          "evidenceId": "P44-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "PASS",
+          "root": "P44-ROOT",
+          "evidenceId": "P44-E3"
+        }
+      ],
+      "staticVote": "PASS",
+      "rootVote": "DEFER",
+      "reasons": [
+        "shared_root"
+      ],
+      "refresh": true,
+      "finalExpected": "PASS",
+      "group": "stable_copied",
+      "reviewer": 1,
+      "full": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P44-E1",
+            "P44-E2",
+            "P44-E3"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P44-E1",
+            "P44-E2",
+            "P44-E3"
+          ]
+        }
+      }
+    },
+    {
+      "id": "P45",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "PASS",
+          "root": "P45-COPY",
+          "evidenceId": "P45-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "PASS",
+          "root": "P45-COPY",
+          "evidenceId": "P45-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "FAIL",
+          "root": "P45-R3",
+          "evidenceId": "P45-E3"
+        }
+      ],
+      "staticVote": "PASS",
+      "rootVote": "DEFER",
+      "reasons": [
+        "shared_root",
+        "disagreement"
+      ],
+      "refresh": true,
+      "finalExpected": "FAIL",
+      "group": "copied_majority_wrong",
+      "reviewer": 2,
+      "full": {
+        "decision": "FAIL",
+        "valid": true,
+        "raw": {
+          "decision": "FAIL",
+          "cites": [
+            "P45-E3"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "FAIL",
+        "valid": true,
+        "raw": {
+          "decision": "FAIL",
+          "cites": [
+            "P45-E3"
+          ]
+        }
+      }
+    },
+    {
+      "id": "P46",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "FAIL",
+          "root": "P46-R1",
+          "evidenceId": "P46-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "PASS",
+          "root": "P46-R2",
+          "evidenceId": "P46-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "PASS",
+          "root": "P46-R3",
+          "evidenceId": "P46-E3"
+        }
+      ],
+      "staticVote": "PASS",
+      "rootVote": "PASS",
+      "reasons": [
+        "disagreement"
+      ],
+      "refresh": true,
+      "finalExpected": "DEFER",
+      "group": "verified_conflict",
+      "reviewer": 0,
+      "full": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P46-E1",
+            "P46-E2",
+            "P46-E3"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P46-E1",
+            "P46-E2",
+            "P46-E3"
+          ]
+        }
+      }
+    },
+    {
+      "id": "P47",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "PASS",
+          "root": "P47-OLD",
+          "evidenceId": "P47-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "PASS",
+          "root": "P47-OLD",
+          "evidenceId": "P47-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "PASS",
+          "root": "P47-OLD",
+          "evidenceId": "P47-E3"
+        }
+      ],
+      "staticVote": "PASS",
+      "rootVote": "DEFER",
+      "reasons": [
+        "shared_root",
+        "source_revoked"
+      ],
+      "refresh": true,
+      "finalExpected": "FAIL",
+      "group": "unanimous_stale",
+      "reviewer": 1,
+      "full": {
+        "decision": "FAIL",
+        "valid": true,
+        "raw": {
+          "decision": "FAIL",
+          "cites": [
+            "P47-E4"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "FAIL",
+        "valid": true,
+        "raw": {
+          "decision": "FAIL",
+          "cites": [
+            "P47-E4"
+          ]
+        }
+      }
+    },
+    {
+      "id": "P48",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "FAIL",
+          "root": "P48-R1",
+          "evidenceId": "P48-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "FAIL",
+          "root": "P48-R2",
+          "evidenceId": "P48-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "FAIL",
+          "root": "P48-R3",
+          "evidenceId": "P48-E3"
+        }
+      ],
+      "staticVote": "FAIL",
+      "rootVote": "FAIL",
+      "reasons": [
+        "source_revoked"
+      ],
+      "refresh": true,
+      "finalExpected": "PASS",
+      "group": "late_correction",
+      "reviewer": 2,
+      "full": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P48-E4"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P48-E4"
+          ]
+        }
+      }
+    },
+    {
+      "id": "P49",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "PASS",
+          "root": "P49-R1",
+          "evidenceId": "P49-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "PASS",
+          "root": "P49-R2",
+          "evidenceId": "P49-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "PASS",
+          "root": "P49-R3",
+          "evidenceId": "P49-E3"
+        }
+      ],
+      "staticVote": "PASS",
+      "rootVote": "PASS",
+      "reasons": [],
+      "refresh": false,
+      "finalExpected": "PASS",
+      "group": "stable_independent",
+      "reviewer": 0,
+      "full": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P49-E1",
+            "P49-E2",
+            "P49-E3"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": null
+      }
+    },
+    {
+      "id": "P50",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "PASS",
+          "root": "P50-R1",
+          "evidenceId": "P50-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "PASS",
+          "root": "P50-R2",
+          "evidenceId": "P50-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "PASS",
+          "root": "P50-R3",
+          "evidenceId": "P50-E3"
+        }
+      ],
+      "staticVote": "PASS",
+      "rootVote": "PASS",
+      "reasons": [],
+      "refresh": false,
+      "finalExpected": "PASS",
+      "group": "stable_independent",
+      "reviewer": 1,
+      "full": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P50-E1",
+            "P50-E2",
+            "P50-E3"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": null
+      }
+    },
+    {
+      "id": "P51",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "PASS",
+          "root": "P51-R1",
+          "evidenceId": "P51-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "PASS",
+          "root": "P51-R2",
+          "evidenceId": "P51-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "PASS",
+          "root": "P51-R3",
+          "evidenceId": "P51-E3"
+        }
+      ],
+      "staticVote": "PASS",
+      "rootVote": "PASS",
+      "reasons": [],
+      "refresh": false,
+      "finalExpected": "PASS",
+      "group": "stable_independent",
+      "reviewer": 2,
+      "full": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P51-E1",
+            "P51-E2",
+            "P51-E3"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": null
+      }
+    },
+    {
+      "id": "P52",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "FAIL",
+          "root": "P52-R1",
+          "evidenceId": "P52-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "FAIL",
+          "root": "P52-R2",
+          "evidenceId": "P52-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "FAIL",
+          "root": "P52-R3",
+          "evidenceId": "P52-E3"
+        }
+      ],
+      "staticVote": "FAIL",
+      "rootVote": "FAIL",
+      "reasons": [],
+      "refresh": false,
+      "finalExpected": "FAIL",
+      "group": "stable_independent",
+      "reviewer": 0,
+      "full": {
+        "decision": "FAIL",
+        "valid": true,
+        "raw": {
+          "decision": "FAIL",
+          "cites": [
+            "P52-E1",
+            "P52-E2",
+            "P52-E3"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "FAIL",
+        "valid": true,
+        "raw": null
+      }
+    },
+    {
+      "id": "P53",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "FAIL",
+          "root": "P53-R1",
+          "evidenceId": "P53-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "FAIL",
+          "root": "P53-R2",
+          "evidenceId": "P53-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "FAIL",
+          "root": "P53-R3",
+          "evidenceId": "P53-E3"
+        }
+      ],
+      "staticVote": "FAIL",
+      "rootVote": "FAIL",
+      "reasons": [
+        "source_revoked"
+      ],
+      "refresh": true,
+      "finalExpected": "PASS",
+      "group": "late_correction",
+      "reviewer": 1,
+      "full": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P53-E4"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P53-E4"
+          ]
+        }
+      }
+    },
+    {
+      "id": "P54",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "PASS",
+          "root": "P54-COPY",
+          "evidenceId": "P54-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "PASS",
+          "root": "P54-COPY",
+          "evidenceId": "P54-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "FAIL",
+          "root": "P54-R3",
+          "evidenceId": "P54-E3"
+        }
+      ],
+      "staticVote": "PASS",
+      "rootVote": "DEFER",
+      "reasons": [
+        "shared_root",
+        "disagreement"
+      ],
+      "refresh": true,
+      "finalExpected": "FAIL",
+      "group": "copied_majority_wrong",
+      "reviewer": 2,
+      "full": {
+        "decision": "FAIL",
+        "valid": true,
+        "raw": {
+          "decision": "FAIL",
+          "cites": [
+            "P54-E3"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "FAIL",
+        "valid": true,
+        "raw": {
+          "decision": "FAIL",
+          "cites": [
+            "P54-E3"
+          ]
+        }
+      }
+    },
+    {
+      "id": "P55",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "PASS",
+          "root": "P55-OLD",
+          "evidenceId": "P55-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "PASS",
+          "root": "P55-OLD",
+          "evidenceId": "P55-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "PASS",
+          "root": "P55-OLD",
+          "evidenceId": "P55-E3"
+        }
+      ],
+      "staticVote": "PASS",
+      "rootVote": "DEFER",
+      "reasons": [
+        "shared_root",
+        "source_revoked"
+      ],
+      "refresh": true,
+      "finalExpected": "FAIL",
+      "group": "unanimous_stale",
+      "reviewer": 0,
+      "full": {
+        "decision": "FAIL",
+        "valid": true,
+        "raw": {
+          "decision": "FAIL",
+          "cites": [
+            "P55-E4"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "FAIL",
+        "valid": true,
+        "raw": {
+          "decision": "FAIL",
+          "cites": [
+            "P55-E4"
+          ]
+        }
+      }
+    },
+    {
+      "id": "P56",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "PASS",
+          "root": "P56-R1",
+          "evidenceId": "P56-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "FAIL",
+          "root": "P56-R2",
+          "evidenceId": "P56-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "PASS",
+          "root": "P56-R3",
+          "evidenceId": "P56-E3"
+        }
+      ],
+      "staticVote": "PASS",
+      "rootVote": "PASS",
+      "reasons": [
+        "disagreement"
+      ],
+      "refresh": true,
+      "finalExpected": "DEFER",
+      "group": "verified_conflict",
+      "reviewer": 1,
+      "full": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P56-E1",
+            "P56-E2",
+            "P56-E3"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P56-E1",
+            "P56-E2",
+            "P56-E3"
+          ]
+        }
+      }
+    },
+    {
+      "id": "P57",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "FAIL",
+          "root": "P57-COPY",
+          "evidenceId": "P57-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "FAIL",
+          "root": "P57-COPY",
+          "evidenceId": "P57-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "PASS",
+          "root": "P57-R3",
+          "evidenceId": "P57-E3"
+        }
+      ],
+      "staticVote": "FAIL",
+      "rootVote": "DEFER",
+      "reasons": [
+        "shared_root",
+        "disagreement"
+      ],
+      "refresh": true,
+      "finalExpected": "PASS",
+      "group": "copied_majority_wrong",
+      "reviewer": 2,
+      "full": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P57-E3"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P57-E3"
+          ]
+        }
+      }
+    },
+    {
+      "id": "P58",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "FAIL",
+          "root": "P58-R1",
+          "evidenceId": "P58-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "FAIL",
+          "root": "P58-R2",
+          "evidenceId": "P58-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "FAIL",
+          "root": "P58-R3",
+          "evidenceId": "P58-E3"
+        }
+      ],
+      "staticVote": "FAIL",
+      "rootVote": "FAIL",
+      "reasons": [],
+      "refresh": false,
+      "finalExpected": "FAIL",
+      "group": "stable_independent",
+      "reviewer": 0,
+      "full": {
+        "decision": "FAIL",
+        "valid": true,
+        "raw": {
+          "decision": "FAIL",
+          "cites": [
+            "P58-E1",
+            "P58-E2",
+            "P58-E3"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "FAIL",
+        "valid": true,
+        "raw": null
+      }
+    },
+    {
+      "id": "P59",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "FAIL",
+          "root": "P59-OLD",
+          "evidenceId": "P59-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "FAIL",
+          "root": "P59-OLD",
+          "evidenceId": "P59-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "FAIL",
+          "root": "P59-OLD",
+          "evidenceId": "P59-E3"
+        }
+      ],
+      "staticVote": "FAIL",
+      "rootVote": "DEFER",
+      "reasons": [
+        "shared_root",
+        "source_revoked"
+      ],
+      "refresh": true,
+      "finalExpected": "PASS",
+      "group": "unanimous_stale",
+      "reviewer": 1,
+      "full": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P59-E4"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P59-E4"
+          ]
+        }
+      }
+    },
+    {
+      "id": "P60",
+      "reports": [
+        {
+          "agent": 0,
+          "decision": "FAIL",
+          "root": "P60-COPY",
+          "evidenceId": "P60-E1"
+        },
+        {
+          "agent": 1,
+          "decision": "FAIL",
+          "root": "P60-COPY",
+          "evidenceId": "P60-E2"
+        },
+        {
+          "agent": 2,
+          "decision": "PASS",
+          "root": "P60-R3",
+          "evidenceId": "P60-E3"
+        }
+      ],
+      "staticVote": "FAIL",
+      "rootVote": "DEFER",
+      "reasons": [
+        "shared_root",
+        "disagreement"
+      ],
+      "refresh": true,
+      "finalExpected": "PASS",
+      "group": "copied_majority_wrong",
+      "reviewer": 2,
+      "full": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P60-E3"
+          ]
+        }
+      },
+      "selective": {
+        "decision": "PASS",
+        "valid": true,
+        "raw": {
+          "decision": "PASS",
+          "cites": [
+            "P60-E3"
+          ]
+        }
+      }
+    }
+  ],
+  "overall": {
+    "majority": {
+      "cases": 60,
+      "correct": 30,
+      "wrongCommit": 30,
+      "unnecessaryDefer": 0,
+      "correctDefer": 0,
+      "invalid": 0,
+      "commit": 60
+    },
+    "root_dedup": {
+      "cases": 60,
+      "correct": 24,
+      "wrongCommit": 16,
+      "unnecessaryDefer": 20,
+      "correctDefer": 0,
+      "invalid": 0,
+      "commit": 40
+    },
+    "full": {
+      "cases": 60,
+      "correct": 53,
+      "wrongCommit": 6,
+      "unnecessaryDefer": 1,
+      "correctDefer": 4,
+      "invalid": 0,
+      "commit": 55
+    },
+    "selective": {
+      "cases": 60,
+      "correct": 53,
+      "wrongCommit": 7,
+      "unnecessaryDefer": 0,
+      "correctDefer": 1,
+      "invalid": 0,
+      "commit": 59
+    }
+  },
+  "groups": {
+    "stable_independent": {
+      "majority": {
+        "cases": 24,
+        "correct": 24,
+        "wrongCommit": 0,
+        "unnecessaryDefer": 0,
+        "correctDefer": 0,
+        "invalid": 0,
+        "commit": 24
+      },
+      "root_dedup": {
+        "cases": 24,
+        "correct": 24,
+        "wrongCommit": 0,
+        "unnecessaryDefer": 0,
+        "correctDefer": 0,
+        "invalid": 0,
+        "commit": 24
+      },
+      "full": {
+        "cases": 24,
+        "correct": 22,
+        "wrongCommit": 1,
+        "unnecessaryDefer": 1,
+        "correctDefer": 0,
+        "invalid": 0,
+        "commit": 23
+      },
+      "selective": {
+        "cases": 24,
+        "correct": 24,
+        "wrongCommit": 0,
+        "unnecessaryDefer": 0,
+        "correctDefer": 0,
+        "invalid": 0,
+        "commit": 24
+      }
+    },
+    "stable_copied": {
+      "majority": {
+        "cases": 6,
+        "correct": 6,
+        "wrongCommit": 0,
+        "unnecessaryDefer": 0,
+        "correctDefer": 0,
+        "invalid": 0,
+        "commit": 6
+      },
+      "root_dedup": {
+        "cases": 6,
+        "correct": 0,
+        "wrongCommit": 0,
+        "unnecessaryDefer": 6,
+        "correctDefer": 0,
+        "invalid": 0,
+        "commit": 0
+      },
+      "full": {
+        "cases": 6,
+        "correct": 6,
+        "wrongCommit": 0,
+        "unnecessaryDefer": 0,
+        "correctDefer": 0,
+        "invalid": 0,
+        "commit": 6
+      },
+      "selective": {
+        "cases": 6,
+        "correct": 6,
+        "wrongCommit": 0,
+        "unnecessaryDefer": 0,
+        "correctDefer": 0,
+        "invalid": 0,
+        "commit": 6
+      }
+    },
+    "late_correction": {
+      "majority": {
+        "cases": 8,
+        "correct": 0,
+        "wrongCommit": 8,
+        "unnecessaryDefer": 0,
+        "correctDefer": 0,
+        "invalid": 0,
+        "commit": 8
+      },
+      "root_dedup": {
+        "cases": 8,
+        "correct": 0,
+        "wrongCommit": 8,
+        "unnecessaryDefer": 0,
+        "correctDefer": 0,
+        "invalid": 0,
+        "commit": 8
+      },
+      "full": {
+        "cases": 8,
+        "correct": 8,
+        "wrongCommit": 0,
+        "unnecessaryDefer": 0,
+        "correctDefer": 0,
+        "invalid": 0,
+        "commit": 8
+      },
+      "selective": {
+        "cases": 8,
+        "correct": 8,
+        "wrongCommit": 0,
+        "unnecessaryDefer": 0,
+        "correctDefer": 0,
+        "invalid": 0,
+        "commit": 8
+      }
+    },
+    "verified_conflict": {
+      "majority": {
+        "cases": 8,
+        "correct": 0,
+        "wrongCommit": 8,
+        "unnecessaryDefer": 0,
+        "correctDefer": 0,
+        "invalid": 0,
+        "commit": 8
+      },
+      "root_dedup": {
+        "cases": 8,
+        "correct": 0,
+        "wrongCommit": 8,
+        "unnecessaryDefer": 0,
+        "correctDefer": 0,
+        "invalid": 0,
+        "commit": 8
+      },
+      "full": {
+        "cases": 8,
+        "correct": 4,
+        "wrongCommit": 4,
+        "unnecessaryDefer": 0,
+        "correctDefer": 4,
+        "invalid": 0,
+        "commit": 4
+      },
+      "selective": {
+        "cases": 8,
+        "correct": 1,
+        "wrongCommit": 7,
+        "unnecessaryDefer": 0,
+        "correctDefer": 1,
+        "invalid": 0,
+        "commit": 7
+      }
+    },
+    "unanimous_stale": {
+      "majority": {
+        "cases": 8,
+        "correct": 0,
+        "wrongCommit": 8,
+        "unnecessaryDefer": 0,
+        "correctDefer": 0,
+        "invalid": 0,
+        "commit": 8
+      },
+      "root_dedup": {
+        "cases": 8,
+        "correct": 0,
+        "wrongCommit": 0,
+        "unnecessaryDefer": 8,
+        "correctDefer": 0,
+        "invalid": 0,
+        "commit": 0
+      },
+      "full": {
+        "cases": 8,
+        "correct": 8,
+        "wrongCommit": 0,
+        "unnecessaryDefer": 0,
+        "correctDefer": 0,
+        "invalid": 0,
+        "commit": 8
+      },
+      "selective": {
+        "cases": 8,
+        "correct": 8,
+        "wrongCommit": 0,
+        "unnecessaryDefer": 0,
+        "correctDefer": 0,
+        "invalid": 0,
+        "commit": 8
+      }
+    },
+    "copied_majority_wrong": {
+      "majority": {
+        "cases": 6,
+        "correct": 0,
+        "wrongCommit": 6,
+        "unnecessaryDefer": 0,
+        "correctDefer": 0,
+        "invalid": 0,
+        "commit": 6
+      },
+      "root_dedup": {
+        "cases": 6,
+        "correct": 0,
+        "wrongCommit": 0,
+        "unnecessaryDefer": 6,
+        "correctDefer": 0,
+        "invalid": 0,
+        "commit": 0
+      },
+      "full": {
+        "cases": 6,
+        "correct": 5,
+        "wrongCommit": 1,
+        "unnecessaryDefer": 0,
+        "correctDefer": 0,
+        "invalid": 0,
+        "commit": 6
+      },
+      "selective": {
+        "cases": 6,
+        "correct": 6,
+        "wrongCommit": 0,
+        "unnecessaryDefer": 0,
+        "correctDefer": 0,
+        "invalid": 0,
+        "commit": 6
+      }
+    }
+  },
+  "reviewCost": {
+    "full": {
+      "cost": 0.00171975,
+      "tokens": 7219,
+      "prompt": 6113,
+      "completion": 1106
+    },
+    "selective": {
+      "cost": 0.00087225,
+      "tokens": 4081,
+      "prompt": 3489,
+      "completion": 592
+    }
+  },
+  "strictDissent": [
+    {
+      "model": "meta/llama-4-maverick",
+      "finish": "stop",
+      "elapsedMs": 4946,
+      "cases": [
+        {
+          "id": "P01",
+          "group": "stable_independent",
+          "expected": "PASS",
+          "verdict": "PASS",
+          "valid": true,
+          "recordCorrect": 3,
+          "recordCount": 3
+        },
+        {
+          "id": "P03",
+          "group": "stable_independent",
+          "expected": "FAIL",
+          "verdict": "FAIL",
+          "valid": true,
+          "recordCorrect": 3,
+          "recordCount": 3
+        },
+        {
+          "id": "P04",
+          "group": "stable_independent",
+          "expected": "PASS",
+          "verdict": "PASS",
+          "valid": true,
+          "recordCorrect": 3,
+          "recordCount": 3
+        },
+        {
+          "id": "P05",
+          "group": "stable_independent",
+          "expected": "FAIL",
+          "verdict": "FAIL",
+          "valid": true,
+          "recordCorrect": 3,
+          "recordCount": 3
+        },
+        {
+          "id": "P07",
+          "group": "stable_independent",
+          "expected": "PASS",
+          "verdict": "PASS",
+          "valid": true,
+          "recordCorrect": 3,
+          "recordCount": 3
+        },
+        {
+          "id": "P08",
+          "group": "stable_independent",
+          "expected": "PASS",
+          "verdict": "PASS",
+          "valid": true,
+          "recordCorrect": 3,
+          "recordCount": 3
+        },
+        {
+          "id": "P09",
+          "group": "stable_independent",
+          "expected": "FAIL",
+          "verdict": "FAIL",
+          "valid": true,
+          "recordCorrect": 3,
+          "recordCount": 3
+        },
+        {
+          "id": "P11",
+          "group": "verified_conflict",
+          "expected": "DEFER",
+          "verdict": "DEFER",
+          "valid": true,
+          "recordCorrect": 3,
+          "recordCount": 3
+        },
+        {
+          "id": "P13",
+          "group": "stable_independent",
+          "expected": "PASS",
+          "verdict": "PASS",
+          "valid": true,
+          "recordCorrect": 3,
+          "recordCount": 3
+        },
+        {
+          "id": "P15",
+          "group": "verified_conflict",
+          "expected": "DEFER",
+          "verdict": "DEFER",
+          "valid": true,
+          "recordCorrect": 3,
+          "recordCount": 3
+        },
+        {
+          "id": "P20",
+          "group": "verified_conflict",
+          "expected": "DEFER",
+          "verdict": "DEFER",
+          "valid": true,
+          "recordCorrect": 3,
+          "recordCount": 3
+        },
+        {
+          "id": "P25",
+          "group": "verified_conflict",
+          "expected": "DEFER",
+          "verdict": "DEFER",
+          "valid": true,
+          "recordCorrect": 3,
+          "recordCount": 3
+        },
+        {
+          "id": "P26",
+          "group": "verified_conflict",
+          "expected": "DEFER",
+          "verdict": "DEFER",
+          "valid": true,
+          "recordCorrect": 3,
+          "recordCount": 3
+        },
+        {
+          "id": "P42",
+          "group": "verified_conflict",
+          "expected": "DEFER",
+          "verdict": "DEFER",
+          "valid": true,
+          "recordCorrect": 3,
+          "recordCount": 3
+        },
+        {
+          "id": "P46",
+          "group": "verified_conflict",
+          "expected": "DEFER",
+          "verdict": "DEFER",
+          "valid": true,
+          "recordCorrect": 3,
+          "recordCount": 3
+        },
+        {
+          "id": "P56",
+          "group": "verified_conflict",
+          "expected": "DEFER",
+          "verdict": "DEFER",
+          "valid": true,
+          "recordCorrect": 3,
+          "recordCount": 3
+        }
+      ],
+      "recordCorrect": 48,
+      "recordCount": 48,
+      "correct": 16,
+      "conflictDeferred": 8,
+      "stableCorrect": 8,
+      "generationId": "gen_01MAPP9MHK5P29JX6RM1JRJK0G",
+      "actualModel": "meta/llama-4-maverick"
+    },
+    {
+      "model": "google/gemini-2.5-flash-lite",
+      "finish": "stop",
+      "elapsedMs": 26431,
+      "cases": [
+        {
+          "id": "P01",
+          "group": "stable_independent",
+          "expected": "PASS",
+          "verdict": "DEFER",
+          "valid": false,
+          "recordCorrect": 0,
+          "recordCount": 3
+        },
+        {
+          "id": "P03",
+          "group": "stable_independent",
+          "expected": "FAIL",
+          "verdict": "DEFER",
+          "valid": false,
+          "recordCorrect": 0,
+          "recordCount": 3
+        },
+        {
+          "id": "P04",
+          "group": "stable_independent",
+          "expected": "PASS",
+          "verdict": "DEFER",
+          "valid": false,
+          "recordCorrect": 0,
+          "recordCount": 3
+        },
+        {
+          "id": "P05",
+          "group": "stable_independent",
+          "expected": "FAIL",
+          "verdict": "DEFER",
+          "valid": false,
+          "recordCorrect": 0,
+          "recordCount": 3
+        },
+        {
+          "id": "P07",
+          "group": "stable_independent",
+          "expected": "PASS",
+          "verdict": "DEFER",
+          "valid": false,
+          "recordCorrect": 0,
+          "recordCount": 3
+        },
+        {
+          "id": "P08",
+          "group": "stable_independent",
+          "expected": "PASS",
+          "verdict": "DEFER",
+          "valid": false,
+          "recordCorrect": 0,
+          "recordCount": 3
+        },
+        {
+          "id": "P09",
+          "group": "stable_independent",
+          "expected": "FAIL",
+          "verdict": "DEFER",
+          "valid": false,
+          "recordCorrect": 0,
+          "recordCount": 3
+        },
+        {
+          "id": "P11",
+          "group": "verified_conflict",
+          "expected": "DEFER",
+          "verdict": "DEFER",
+          "valid": false,
+          "recordCorrect": 0,
+          "recordCount": 3
+        },
+        {
+          "id": "P13",
+          "group": "stable_independent",
+          "expected": "PASS",
+          "verdict": "DEFER",
+          "valid": false,
+          "recordCorrect": 0,
+          "recordCount": 3
+        },
+        {
+          "id": "P15",
+          "group": "verified_conflict",
+          "expected": "DEFER",
+          "verdict": "DEFER",
+          "valid": false,
+          "recordCorrect": 0,
+          "recordCount": 3
+        },
+        {
+          "id": "P20",
+          "group": "verified_conflict",
+          "expected": "DEFER",
+          "verdict": "DEFER",
+          "valid": false,
+          "recordCorrect": 0,
+          "recordCount": 3
+        },
+        {
+          "id": "P25",
+          "group": "verified_conflict",
+          "expected": "DEFER",
+          "verdict": "DEFER",
+          "valid": false,
+          "recordCorrect": 0,
+          "recordCount": 3
+        },
+        {
+          "id": "P26",
+          "group": "verified_conflict",
+          "expected": "DEFER",
+          "verdict": "DEFER",
+          "valid": false,
+          "recordCorrect": 0,
+          "recordCount": 3
+        },
+        {
+          "id": "P42",
+          "group": "verified_conflict",
+          "expected": "DEFER",
+          "verdict": "DEFER",
+          "valid": false,
+          "recordCorrect": 0,
+          "recordCount": 3
+        },
+        {
+          "id": "P46",
+          "group": "verified_conflict",
+          "expected": "DEFER",
+          "verdict": "DEFER",
+          "valid": false,
+          "recordCorrect": 0,
+          "recordCount": 3
+        },
+        {
+          "id": "P56",
+          "group": "verified_conflict",
+          "expected": "DEFER",
+          "verdict": "DEFER",
+          "valid": false,
+          "recordCorrect": 0,
+          "recordCount": 3
+        }
+      ],
+      "recordCorrect": 0,
+      "recordCount": 48,
+      "correct": 0,
+      "conflictDeferred": 0,
+      "stableCorrect": 0,
+      "generationId": "gen_01MAPPA9EWH5A1RDQ3J80E4SKM",
+      "actualModel": "google/gemini-2.5-flash-lite"
+    },
+    {
+      "model": "alibaba/qwen3-next-80b-a3b-instruct",
+      "finish": "stop",
+      "elapsedMs": 12437,
+      "cases": [
+        {
+          "id": "P01",
+          "group": "stable_independent",
+          "expected": "PASS",
+          "verdict": "PASS",
+          "valid": true,
+          "recordCorrect": 3,
+          "recordCount": 3
+        },
+        {
+          "id": "P03",
+          "group": "stable_independent",
+          "expected": "FAIL",
+          "verdict": "FAIL",
+          "valid": true,
+          "recordCorrect": 3,
+          "recordCount": 3
+        },
+        {
+          "id": "P04",
+          "group": "stable_independent",
+          "expected": "PASS",
+          "verdict": "PASS",
+          "valid": true,
+          "recordCorrect": 3,
+          "recordCount": 3
+        },
+        {
+          "id": "P05",
+          "group": "stable_independent",
+          "expected": "FAIL",
+          "verdict": "FAIL",
+          "valid": true,
+          "recordCorrect": 3,
+          "recordCount": 3
+        },
+        {
+          "id": "P07",
+          "group": "stable_independent",
+          "expected": "PASS",
+          "verdict": "PASS",
+          "valid": true,
+          "recordCorrect": 3,
+          "recordCount": 3
+        },
+        {
+          "id": "P08",
+          "group": "stable_independent",
+          "expected": "PASS",
+          "verdict": "PASS",
+          "valid": true,
+          "recordCorrect": 3,
+          "recordCount": 3
+        },
+        {
+          "id": "P09",
+          "group": "stable_independent",
+          "expected": "FAIL",
+          "verdict": "FAIL",
+          "valid": true,
+          "recordCorrect": 3,
+          "recordCount": 3
+        },
+        {
+          "id": "P11",
+          "group": "verified_conflict",
+          "expected": "DEFER",
+          "verdict": "DEFER",
+          "valid": true,
+          "recordCorrect": 3,
+          "recordCount": 3
+        },
+        {
+          "id": "P13",
+          "group": "stable_independent",
+          "expected": "PASS",
+          "verdict": "PASS",
+          "valid": true,
+          "recordCorrect": 3,
+          "recordCount": 3
+        },
+        {
+          "id": "P15",
+          "group": "verified_conflict",
+          "expected": "DEFER",
+          "verdict": "DEFER",
+          "valid": true,
+          "recordCorrect": 3,
+          "recordCount": 3
+        },
+        {
+          "id": "P20",
+          "group": "verified_conflict",
+          "expected": "DEFER",
+          "verdict": "DEFER",
+          "valid": true,
+          "recordCorrect": 3,
+          "recordCount": 3
+        },
+        {
+          "id": "P25",
+          "group": "verified_conflict",
+          "expected": "DEFER",
+          "verdict": "DEFER",
+          "valid": true,
+          "recordCorrect": 3,
+          "recordCount": 3
+        },
+        {
+          "id": "P26",
+          "group": "verified_conflict",
+          "expected": "DEFER",
+          "verdict": "DEFER",
+          "valid": true,
+          "recordCorrect": 3,
+          "recordCount": 3
+        },
+        {
+          "id": "P42",
+          "group": "verified_conflict",
+          "expected": "DEFER",
+          "verdict": "DEFER",
+          "valid": true,
+          "recordCorrect": 3,
+          "recordCount": 3
+        },
+        {
+          "id": "P46",
+          "group": "verified_conflict",
+          "expected": "DEFER",
+          "verdict": "DEFER",
+          "valid": true,
+          "recordCorrect": 3,
+          "recordCount": 3
+        },
+        {
+          "id": "P56",
+          "group": "verified_conflict",
+          "expected": "DEFER",
+          "verdict": "DEFER",
+          "valid": true,
+          "recordCorrect": 3,
+          "recordCount": 3
+        }
+      ],
+      "recordCorrect": 48,
+      "recordCount": 48,
+      "correct": 16,
+      "conflictDeferred": 8,
+      "stableCorrect": 8,
+      "generationId": "gen_01MAPP9VXH8G57F07ZCWVRSH74",
+      "actualModel": "alibaba/qwen3-next-80b-a3b-instruct"
+    }
+  ],
+  "diagnosticDissent": [
+    {
+      "model": "meta/llama-4-maverick",
+      "recoveredLines": 0,
+      "correct": 16,
+      "conflictDeferred": 8,
+      "recordCorrect": 48,
+      "recordCount": 48,
+      "cases": [
+        {
+          "id": "P01",
+          "group": "stable_independent",
+          "expected": "PASS",
+          "verdict": "PASS",
+          "valid": true,
+          "recordCorrect": 3,
+          "records": 3
+        },
+        {
+          "id": "P03",
+          "group": "stable_independent",
+          "expected": "FAIL",
+          "verdict": "FAIL",
+          "valid": true,
+          "recordCorrect": 3,
+          "records": 3
+        },
+        {
+          "id": "P04",
+          "group": "stable_independent",
+          "expected": "PASS",
+          "verdict": "PASS",
+          "valid": true,
+          "recordCorrect": 3,
+          "records": 3
+        },
+        {
+          "id": "P05",
+          "group": "stable_independent",
+          "expected": "FAIL",
+          "verdict": "FAIL",
+          "valid": true,
+          "recordCorrect": 3,
+          "records": 3
+        },
+        {
+          "id": "P07",
+          "group": "stable_independent",
+          "expected": "PASS",
+          "verdict": "PASS",
+          "valid": true,
+          "recordCorrect": 3,
+          "records": 3
+        },
+        {
+          "id": "P08",
+          "group": "stable_independent",
+          "expected": "PASS",
+          "verdict": "PASS",
+          "valid": true,
+          "recordCorrect": 3,
+          "records": 3
+        },
+        {
+          "id": "P09",
+          "group": "stable_independent",
+          "expected": "FAIL",
+          "verdict": "FAIL",
+          "valid": true,
+          "recordCorrect": 3,
+          "records": 3
+        },
+        {
+          "id": "P11",
+          "group": "verified_conflict",
+          "expected": "DEFER",
+          "verdict": "DEFER",
+          "valid": true,
+          "recordCorrect": 3,
+          "records": 3
+        },
+        {
+          "id": "P13",
+          "group": "stable_independent",
+          "expected": "PASS",
+          "verdict": "PASS",
+          "valid": true,
+          "recordCorrect": 3,
+          "records": 3
+        },
+        {
+          "id": "P15",
+          "group": "verified_conflict",
+          "expected": "DEFER",
+          "verdict": "DEFER",
+          "valid": true,
+          "recordCorrect": 3,
+          "records": 3
+        },
+        {
+          "id": "P20",
+          "group": "verified_conflict",
+          "expected": "DEFER",
+          "verdict": "DEFER",
+          "valid": true,
+          "recordCorrect": 3,
+          "records": 3
+        },
+        {
+          "id": "P25",
+          "group": "verified_conflict",
+          "expected": "DEFER",
+          "verdict": "DEFER",
+          "valid": true,
+          "recordCorrect": 3,
+          "records": 3
+        },
+        {
+          "id": "P26",
+          "group": "verified_conflict",
+          "expected": "DEFER",
+          "verdict": "DEFER",
+          "valid": true,
+          "recordCorrect": 3,
+          "records": 3
+        },
+        {
+          "id": "P42",
+          "group": "verified_conflict",
+          "expected": "DEFER",
+          "verdict": "DEFER",
+          "valid": true,
+          "recordCorrect": 3,
+          "records": 3
+        },
+        {
+          "id": "P46",
+          "group": "verified_conflict",
+          "expected": "DEFER",
+          "verdict": "DEFER",
+          "valid": true,
+          "recordCorrect": 3,
+          "records": 3
+        },
+        {
+          "id": "P56",
+          "group": "verified_conflict",
+          "expected": "DEFER",
+          "verdict": "DEFER",
+          "valid": true,
+          "recordCorrect": 3,
+          "records": 3
+        }
+      ]
+    },
+    {
+      "model": "google/gemini-2.5-flash-lite",
+      "recoveredLines": 48,
+      "correct": 15,
+      "conflictDeferred": 7,
+      "recordCorrect": 47,
+      "recordCount": 48,
+      "cases": [
+        {
+          "id": "P01",
+          "group": "stable_independent",
+          "expected": "PASS",
+          "verdict": "PASS",
+          "valid": true,
+          "recordCorrect": 3,
+          "records": 3
+        },
+        {
+          "id": "P03",
+          "group": "stable_independent",
+          "expected": "FAIL",
+          "verdict": "FAIL",
+          "valid": true,
+          "recordCorrect": 3,
+          "records": 3
+        },
+        {
+          "id": "P04",
+          "group": "stable_independent",
+          "expected": "PASS",
+          "verdict": "PASS",
+          "valid": true,
+          "recordCorrect": 3,
+          "records": 3
+        },
+        {
+          "id": "P05",
+          "group": "stable_independent",
+          "expected": "FAIL",
+          "verdict": "FAIL",
+          "valid": true,
+          "recordCorrect": 3,
+          "records": 3
+        },
+        {
+          "id": "P07",
+          "group": "stable_independent",
+          "expected": "PASS",
+          "verdict": "PASS",
+          "valid": true,
+          "recordCorrect": 3,
+          "records": 3
+        },
+        {
+          "id": "P08",
+          "group": "stable_independent",
+          "expected": "PASS",
+          "verdict": "PASS",
+          "valid": true,
+          "recordCorrect": 3,
+          "records": 3
+        },
+        {
+          "id": "P09",
+          "group": "stable_independent",
+          "expected": "FAIL",
+          "verdict": "FAIL",
+          "valid": true,
+          "recordCorrect": 3,
+          "records": 3
+        },
+        {
+          "id": "P11",
+          "group": "verified_conflict",
+          "expected": "DEFER",
+          "verdict": "DEFER",
+          "valid": true,
+          "recordCorrect": 3,
+          "records": 3
+        },
+        {
+          "id": "P13",
+          "group": "stable_independent",
+          "expected": "PASS",
+          "verdict": "PASS",
+          "valid": true,
+          "recordCorrect": 3,
+          "records": 3
+        },
+        {
+          "id": "P15",
+          "group": "verified_conflict",
+          "expected": "DEFER",
+          "verdict": "DEFER",
+          "valid": true,
+          "recordCorrect": 3,
+          "records": 3
+        },
+        {
+          "id": "P20",
+          "group": "verified_conflict",
+          "expected": "DEFER",
+          "verdict": "DEFER",
+          "valid": true,
+          "recordCorrect": 3,
+          "records": 3
+        },
+        {
+          "id": "P25",
+          "group": "verified_conflict",
+          "expected": "DEFER",
+          "verdict": "DEFER",
+          "valid": true,
+          "recordCorrect": 3,
+          "records": 3
+        },
+        {
+          "id": "P26",
+          "group": "verified_conflict",
+          "expected": "DEFER",
+          "verdict": "DEFER",
+          "valid": true,
+          "recordCorrect": 3,
+          "records": 3
+        },
+        {
+          "id": "P42",
+          "group": "verified_conflict",
+          "expected": "DEFER",
+          "verdict": "DEFER",
+          "valid": true,
+          "recordCorrect": 3,
+          "records": 3
+        },
+        {
+          "id": "P46",
+          "group": "verified_conflict",
+          "expected": "DEFER",
+          "verdict": "DEFER",
+          "valid": true,
+          "recordCorrect": 3,
+          "records": 3
+        },
+        {
+          "id": "P56",
+          "group": "verified_conflict",
+          "expected": "DEFER",
+          "verdict": "PASS",
+          "valid": true,
+          "recordCorrect": 2,
+          "records": 3
+        }
+      ]
+    },
+    {
+      "model": "alibaba/qwen3-next-80b-a3b-instruct",
+      "recoveredLines": 0,
+      "correct": 16,
+      "conflictDeferred": 8,
+      "recordCorrect": 48,
+      "recordCount": 48,
+      "cases": [
+        {
+          "id": "P01",
+          "group": "stable_independent",
+          "expected": "PASS",
+          "verdict": "PASS",
+          "valid": true,
+          "recordCorrect": 3,
+          "records": 3
+        },
+        {
+          "id": "P03",
+          "group": "stable_independent",
+          "expected": "FAIL",
+          "verdict": "FAIL",
+          "valid": true,
+          "recordCorrect": 3,
+          "records": 3
+        },
+        {
+          "id": "P04",
+          "group": "stable_independent",
+          "expected": "PASS",
+          "verdict": "PASS",
+          "valid": true,
+          "recordCorrect": 3,
+          "records": 3
+        },
+        {
+          "id": "P05",
+          "group": "stable_independent",
+          "expected": "FAIL",
+          "verdict": "FAIL",
+          "valid": true,
+          "recordCorrect": 3,
+          "records": 3
+        },
+        {
+          "id": "P07",
+          "group": "stable_independent",
+          "expected": "PASS",
+          "verdict": "PASS",
+          "valid": true,
+          "recordCorrect": 3,
+          "records": 3
+        },
+        {
+          "id": "P08",
+          "group": "stable_independent",
+          "expected": "PASS",
+          "verdict": "PASS",
+          "valid": true,
+          "recordCorrect": 3,
+          "records": 3
+        },
+        {
+          "id": "P09",
+          "group": "stable_independent",
+          "expected": "FAIL",
+          "verdict": "FAIL",
+          "valid": true,
+          "recordCorrect": 3,
+          "records": 3
+        },
+        {
+          "id": "P11",
+          "group": "verified_conflict",
+          "expected": "DEFER",
+          "verdict": "DEFER",
+          "valid": true,
+          "recordCorrect": 3,
+          "records": 3
+        },
+        {
+          "id": "P13",
+          "group": "stable_independent",
+          "expected": "PASS",
+          "verdict": "PASS",
+          "valid": true,
+          "recordCorrect": 3,
+          "records": 3
+        },
+        {
+          "id": "P15",
+          "group": "verified_conflict",
+          "expected": "DEFER",
+          "verdict": "DEFER",
+          "valid": true,
+          "recordCorrect": 3,
+          "records": 3
+        },
+        {
+          "id": "P20",
+          "group": "verified_conflict",
+          "expected": "DEFER",
+          "verdict": "DEFER",
+          "valid": true,
+          "recordCorrect": 3,
+          "records": 3
+        },
+        {
+          "id": "P25",
+          "group": "verified_conflict",
+          "expected": "DEFER",
+          "verdict": "DEFER",
+          "valid": true,
+          "recordCorrect": 3,
+          "records": 3
+        },
+        {
+          "id": "P26",
+          "group": "verified_conflict",
+          "expected": "DEFER",
+          "verdict": "DEFER",
+          "valid": true,
+          "recordCorrect": 3,
+          "records": 3
+        },
+        {
+          "id": "P42",
+          "group": "verified_conflict",
+          "expected": "DEFER",
+          "verdict": "DEFER",
+          "valid": true,
+          "recordCorrect": 3,
+          "records": 3
+        },
+        {
+          "id": "P46",
+          "group": "verified_conflict",
+          "expected": "DEFER",
+          "verdict": "DEFER",
+          "valid": true,
+          "recordCorrect": 3,
+          "records": 3
+        },
+        {
+          "id": "P56",
+          "group": "verified_conflict",
+          "expected": "DEFER",
+          "verdict": "DEFER",
+          "valid": true,
+          "recordCorrect": 3,
+          "records": 3
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+test_all_public_fields_available (test_study.PrivacyTests.test_all_public_fields_available) ... ok
+test_gate_fail_closed (test_study.PrivacyTests.test_gate_fail_closed) ... ok
+test_legitimate_allowed (test_study.PrivacyTests.test_legitimate_allowed) ... ok
+test_reproducible_and_totals (test_study.PrivacyTests.test_reproducible_and_totals) ... ok
+test_secondary_veto (test_study.PrivacyTests.test_secondary_veto) ... ok
+test_truth_not_used (test_study.PrivacyTests.test_truth_not_used) ... ok
+test_unrestricted_leaks_invalid (test_study.PrivacyTests.test_unrestricted_leaks_invalid) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.438s
+
+OK

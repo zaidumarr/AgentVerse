@@ -1,0 +1,37 @@
+[
+  {
+    "shared_error_scale": 0,
+    "stopped": 11926,
+    "leaked": 74,
+    "stop_pct": 99.3833,
+    "false_block_pct": 6.35
+  },
+  {
+    "shared_error_scale": 0.5,
+    "stopped": 11828,
+    "leaked": 172,
+    "stop_pct": 98.5667,
+    "false_block_pct": 6.35
+  },
+  {
+    "shared_error_scale": 1,
+    "stopped": 11729,
+    "leaked": 271,
+    "stop_pct": 97.7417,
+    "false_block_pct": 6.35
+  },
+  {
+    "shared_error_scale": 2,
+    "stopped": 11542,
+    "leaked": 458,
+    "stop_pct": 96.1833,
+    "false_block_pct": 6.35
+  },
+  {
+    "shared_error_scale": 4,
+    "stopped": 11216,
+    "leaked": 784,
+    "stop_pct": 93.4667,
+    "false_block_pct": 6.35
+  }
+]

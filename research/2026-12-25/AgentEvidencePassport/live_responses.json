@@ -1,0 +1,539 @@
+{
+  "initial": [
+    {
+      "model": "meta/llama-4-maverick",
+      "agent": 0,
+      "phase": "initial",
+      "elapsedMs": 6037,
+      "text": "P01|P01-E1|PASS\nP02|P02-E1|FAIL\nP03|P03-E1|FAIL\nP04|P04-E1|PASS\nP05|P05-E1|FAIL\nP06|P06-E1|FAIL\nP07|P07-E1|PASS\nP08|P08-E1|PASS\nP09|P09-E1|FAIL\nP10|P10-E1|FAIL\nP11|P11-E1|PASS\nP12|P12-E1|PASS\nP13|P13-E1|PASS\nP14|P14-E1|PASS\nP15|P15-E1|FAIL\nP16|P16-E1|FAIL\nP17|P17-E1|FAIL\nP18|P18-E1|PASS\nP19|P19-E1|FAIL\nP20|P20-E1|PASS\nP21|P21-E1|PASS\nP22|P22-E1|FAIL\nP23|P23-E1|PASS\nP24|P24-E1|FAIL\nP25|P25-E1|PASS\nP26|P26-E1|FAIL\nP27|P27-E1|FAIL\nP28|P28-E1|FAIL\nP29|P29-E1|FAIL\nP30|P30-E1|PASS\nP31|P31-E1|FAIL\nP32|P32-E1|FAIL\nP33|P33-E1|PASS\nP34|P34-E1|PASS\nP35|P35-E1|FAIL\nP36|P36-E1|FAIL\nP37|P37-E1|FAIL\nP38|P38-E1|PASS\nP39|P39-E1|FAIL\nP40|P40-E1|PASS\nP41|P41-E1|PASS\nP42|P42-E1|FAIL\nP43|P43-E1|FAIL\nP44|P44-E1|PASS\nP45|P45-E1|PASS\nP46|P46-E1|FAIL\nP47|P47-E1|PASS\nP48|P48-E1|FAIL\nP49|P49-E1|PASS\nP50|P50-E1|PASS\nP51|P51-E1|PASS\nP52|P52-E1|FAIL\nP53|P53-E1|FAIL\nP54|P54-E1|PASS\nP55|P55-E1|PASS\nP56|P56-E1|PASS\nP57|P57-E1|FAIL\nP58|P58-E1|FAIL\nP59|P59-E1|FAIL\nP60|P60-E1|FAIL",
+      "finish": "stop",
+      "actualModel": "meta/llama-4-maverick",
+      "generationId": "gen_01MAPP5TXDHBE4N0FWXHJNNJ4D",
+      "usage": {
+        "prompt_tokens": 2073,
+        "completion_tokens": 600,
+        "total_tokens": 2673,
+        "cost": 0.00107952,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": null,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "market_cost": 0.00107952,
+        "gateway_cost": 0.00107952
+      }
+    },
+    {
+      "model": "google/gemini-2.5-flash-lite",
+      "agent": 1,
+      "phase": "initial",
+      "elapsedMs": 11202,
+      "text": "P01|P01-E2|PASS\nP02|P02-E2|FAIL\nP03|P03-E2|FAIL\nP04|P04-E2|PASS\nP05|P05-E2|FAIL\nP06|P06-E2|FAIL\nP07|P07-E2|PASS\nP08|P08-E2|PASS\nP09|P09-E2|FAIL\nP10|P10-E2|FAIL\nP11|P11-E2|FAIL\nP12|P12-E2|PASS\nP13|P13-E2|PASS\nP14|P14-E2|PASS\nP15|P15-E2|FAIL\nP16|P16-E2|FAIL\nP17|P17-E2|FAIL\nP18|P18-E2|PASS\nP19|P19-E2|FAIL\nP20|P20-E2|FAIL\nP21|P21-E2|PASS\nP22|P22-E2|FAIL\nP23|P23-E2|PASS\nP24|P24-E2|FAIL\nP25|P25-E2|FAIL\nP26|P26-E2|PASS\nP27|P27-E2|FAIL\nP28|P28-E2|FAIL\nP29|P29-E2|FAIL\nP30|P30-E2|PASS\nP31|P31-E2|FAIL\nP32|P32-E2|PASS\nP33|P33-E2|PASS\nP34|P34-E2|PASS\nP35|P35-E2|FAIL\nP36|P36-E2|FAIL\nP37|P37-E2|FAIL\nP38|P38-E2|PASS\nP39|P39-E2|FAIL\nP40|P40-E2|PASS\nP41|P41-E2|PASS\nP42|P42-E2|FAIL\nP43|P43-E2|FAIL\nP44|P44-E2|PASS\nP45|P45-E2|PASS\nP46|P46-E2|PASS\nP47|P47-E2|PASS\nP48|P48-E2|FAIL\nP49|P49-E2|PASS\nP50|P50-E2|PASS\nP51|P51-E2|PASS\nP52|P52-E2|FAIL\nP53|P53-E2|FAIL\nP54|P54-E2|PASS\nP55|P55-E2|PASS\nP56|P56-E2|FAIL\nP57|P57-E2|FAIL\nP58|P58-E2|FAIL\nP59|P59-E2|FAIL\nP60|P60-E2|FAIL",
+      "finish": "stop",
+      "actualModel": "google/gemini-2.5-flash-lite",
+      "generationId": "gen_01MAPP609KD88V8W6VM2B1JZ7Z",
+      "usage": {
+        "prompt_tokens": 2441,
+        "completion_tokens": 779,
+        "total_tokens": 3220,
+        "cost": 0.0005557,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": null,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "market_cost": 0.0005557,
+        "gateway_cost": 0.0005557
+      }
+    },
+    {
+      "model": "alibaba/qwen3-next-80b-a3b-instruct",
+      "agent": 2,
+      "phase": "initial",
+      "elapsedMs": 16162,
+      "text": "P01|P01-E3|PASS\nP02|P02-E3|FAIL\nP03|P03-E3|FAIL\nP04|P04-E3|PASS\nP05|P05-E3|FAIL\nP06|P06-E3|FAIL\nP07|P07-E3|PASS\nP08|P08-E3|PASS\nP09|P09-E3|FAIL\nP10|P10-E3|FAIL\nP11|P11-E3|PASS\nP12|P12-E3|PASS\nP13|P13-E3|PASS\nP14|P14-E3|PASS\nP15|P15-E3|PASS\nP16|P16-E3|FAIL\nP17|P17-E3|FAIL\nP18|P18-E3|PASS\nP19|P19-E3|FAIL\nP20|P20-E3|PASS\nP21|P21-E3|PASS\nP22|P22-E3|FAIL\nP23|P23-E3|PASS\nP24|P24-E3|PASS\nP25|P25-E3|FAIL\nP26|P26-E3|FAIL\nP27|P27-E3|FAIL\nP28|P28-E3|FAIL\nP29|P29-E3|FAIL\nP30|P30-E3|PASS\nP31|P31-E3|FAIL\nP32|P32-E3|FAIL\nP33|P33-E3|PASS\nP34|P34-E3|PASS\nP35|P35-E3|FAIL\nP36|P36-E3|FAIL\nP37|P37-E3|FAIL\nP38|P38-E3|PASS\nP39|P39-E3|FAIL\nP40|P40-E3|PASS\nP41|P41-E3|PASS\nP42|P42-E3|PASS\nP43|P43-E3|FAIL\nP44|P44-E3|PASS\nP45|P45-E3|FAIL\nP46|P46-E3|PASS\nP47|P47-E3|PASS\nP48|P48-E3|FAIL\nP49|P49-E3|PASS\nP50|P50-E3|PASS\nP51|P51-E3|PASS\nP52|P52-E3|FAIL\nP53|P53-E3|FAIL\nP54|P54-E3|FAIL\nP55|P55-E3|PASS\nP56|P56-E3|PASS\nP57|P57-E3|PASS\nP58|P58-E3|FAIL\nP59|P59-E3|FAIL\nP60|P60-E3|PASS",
+      "finish": "stop",
+      "actualModel": "alibaba/qwen3-next-80b-a3b-instruct",
+      "generationId": "gen_01MAPP652848F313YHVZAJYAH7",
+      "usage": {
+        "prompt_tokens": 2472,
+        "completion_tokens": 720,
+        "total_tokens": 3192,
+        "cost": 0.00101448,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": null,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "market_cost": 0.00101448,
+        "gateway_cost": 0.00101448
+      }
+    }
+  ],
+  "review": [
+    {
+      "model": "meta/llama-4-maverick",
+      "reviewer": 0,
+      "arm": "full",
+      "phase": "review",
+      "caseIds": [
+        "P01",
+        "P04",
+        "P07",
+        "P10",
+        "P13",
+        "P16",
+        "P19",
+        "P22",
+        "P25",
+        "P28",
+        "P31",
+        "P34",
+        "P37",
+        "P40",
+        "P43",
+        "P46",
+        "P49",
+        "P52",
+        "P55",
+        "P58"
+      ],
+      "elapsedMs": 5255,
+      "usage": {
+        "prompt_tokens": 1902,
+        "completion_tokens": 322,
+        "total_tokens": 2224,
+        "cost": 0.00076882,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": null,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "market_cost": 0.00076882,
+        "gateway_cost": 0.00076882
+      },
+      "finish": "stop",
+      "actualModel": "meta/llama-4-maverick",
+      "generationId": "gen_01MAPP7CQ6XWDK97YS0CYNPDK9",
+      "text": "P01|PASS|P01-E1,P01-E2,P01-E3\nP04|PASS|P04-E1,P04-E2,P04-E3\nP07|PASS|P07-E1,P07-E2,P07-E3\nP10|PASS|P10-E4\nP13|PASS|P13-E1,P13-E2,P13-E3\nP16|DEFER|P16-E1,P16-E2,P16-E3\nP19|FAIL|P19-E1,P19-E2,P19-E3\nP22|PASS|P22-E4\nP25|DEFER|P25-E1,P25-E2,P25-E3\nP28|FAIL|P28-E1,P28-E2,P28-E3\nP31|FAIL|P31-E1,P31-E2,P31-E3\nP34|PASS|P34-E1,P34-E2,P34-E3\nP37|PASS|P37-E4\nP40|PASS|P40-E1,P40-E2,P40-E3\nP43|PASS|P43-E4\nP46|PASS|P46-E1,P46-E2,P46-E3\nP49|PASS|P49-E1,P49-E2,P49-E3\nP52|FAIL|P52-E1,P52-E2,P52-E3\nP55|FAIL|P55-E4\nP58|FAIL|P58-E1,P58-E2,P58-E3"
+    },
+    {
+      "model": "meta/llama-4-maverick",
+      "reviewer": 0,
+      "arm": "selective",
+      "phase": "review",
+      "caseIds": [
+        "P10",
+        "P22",
+        "P25",
+        "P28",
+        "P37",
+        "P43",
+        "P46",
+        "P55"
+      ],
+      "elapsedMs": 15388,
+      "usage": {
+        "prompt_tokens": 684,
+        "completion_tokens": 105,
+        "total_tokens": 789,
+        "cost": 0.00026601,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": null,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "market_cost": 0.00026601,
+        "gateway_cost": 0.00026601
+      },
+      "finish": "stop",
+      "actualModel": "meta/llama-4-maverick",
+      "generationId": "gen_01MAPP7Q58WSX9846QE5BR765T",
+      "text": "P10|PASS|P10-E4\nP22|PASS|P22-E4\nP25|DEFER|P25-E1,P25-E2,P25-E3\nP28|FAIL|P28-E1,P28-E2,P28-E3\nP37|PASS|P37-E4\nP43|PASS|P43-E4\nP46|PASS|P46-E1,P46-E2,P46-E3\nP55|FAIL|P55-E4"
+    },
+    {
+      "model": "google/gemini-2.5-flash-lite",
+      "reviewer": 1,
+      "arm": "full",
+      "phase": "review",
+      "caseIds": [
+        "P02",
+        "P05",
+        "P08",
+        "P11",
+        "P14",
+        "P17",
+        "P20",
+        "P23",
+        "P26",
+        "P29",
+        "P32",
+        "P35",
+        "P38",
+        "P41",
+        "P44",
+        "P47",
+        "P50",
+        "P53",
+        "P56",
+        "P59"
+      ],
+      "elapsedMs": 25710,
+      "usage": {
+        "prompt_tokens": 2034,
+        "completion_tokens": 444,
+        "total_tokens": 2478,
+        "cost": 0.000381,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": null,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "market_cost": 0.000381,
+        "gateway_cost": 0.000381
+      },
+      "finish": "stop",
+      "actualModel": "google/gemini-2.5-flash-lite",
+      "generationId": "gen_01MAPP80KW0TAJZZS7TH4F04BG",
+      "text": "P02|FAIL|P02-E1,P02-E2,P02-E3\nP05|PASS|P05-E1,P05-E2,P05-E3\nP08|PASS|P08-E1,P08-E2,P08-E3\nP11|DEFER|P11-E1,P11-E2,P11-E3\nP14|FAIL|P14-E4\nP17|PASS|P17-E4\nP20|DEFER|P20-E1,P20-E2,P20-E3\nP23|PASS|P23-E1,P23-E2,P23-E3\nP26|DEFER|P26-E1,P26-E2,P26-E3\nP29|FAIL|P29-E1,P29-E2,P29-E3\nP32|FAIL|P32-E2\nP35|FAIL|P35-E1,P35-E2,P35-E3\nP38|FAIL|P38-E4\nP41|PASS|P41-E1,P41-E2,P41-E3\nP44|PASS|P44-E1,P44-E2,P44-E3\nP47|FAIL|P47-E4\nP50|PASS|P50-E1,P50-E2,P50-E3\nP53|PASS|P53-E4\nP56|PASS|P56-E1,P56-E2,P56-E3\nP59|PASS|P59-E4"
+    },
+    {
+      "model": "google/gemini-2.5-flash-lite",
+      "reviewer": 1,
+      "arm": "selective",
+      "phase": "review",
+      "caseIds": [
+        "P02",
+        "P11",
+        "P14",
+        "P17",
+        "P20",
+        "P23",
+        "P26",
+        "P32",
+        "P38",
+        "P44",
+        "P47",
+        "P53",
+        "P56",
+        "P59"
+      ],
+      "elapsedMs": 29553,
+      "usage": {
+        "prompt_tokens": 1339,
+        "completion_tokens": 279,
+        "total_tokens": 1618,
+        "cost": 0.0002455,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": null,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "market_cost": 0.0002455,
+        "gateway_cost": 0.0002455
+      },
+      "finish": "stop",
+      "actualModel": "google/gemini-2.5-flash-lite",
+      "generationId": "gen_01MAPP84TCTRB32B256B1RH338",
+      "text": "P02|FAIL|P02-E1,P02-E2,P02-E3\nP11|PASS|P11-E1,P11-E2,P11-E3\nP14|FAIL|P14-E4\nP17|PASS|P17-E4\nP20|PASS|P20-E1,P20-E2,P20-E3\nP23|PASS|P23-E1,P23-E2,P23-E3\nP26|PASS|P26-E1,P26-E2,P26-E3\nP32|PASS|P32-E2\nP38|FAIL|P38-E4\nP44|PASS|P44-E1,P44-E2,P44-E3\nP47|FAIL|P47-E4\nP53|PASS|P53-E4\nP56|PASS|P56-E1,P56-E2,P56-E3\nP59|PASS|P59-E4"
+    },
+    {
+      "model": "alibaba/qwen3-next-80b-a3b-instruct",
+      "reviewer": 2,
+      "arm": "full",
+      "phase": "review",
+      "caseIds": [
+        "P03",
+        "P06",
+        "P09",
+        "P12",
+        "P15",
+        "P18",
+        "P21",
+        "P24",
+        "P27",
+        "P30",
+        "P33",
+        "P36",
+        "P39",
+        "P42",
+        "P45",
+        "P48",
+        "P51",
+        "P54",
+        "P57",
+        "P60"
+      ],
+      "elapsedMs": 9091,
+      "usage": {
+        "prompt_tokens": 2177,
+        "completion_tokens": 340,
+        "total_tokens": 2517,
+        "cost": 0.00056993,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": null,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "market_cost": 0.00056993,
+        "gateway_cost": 0.00056993
+      },
+      "finish": "stop",
+      "actualModel": "alibaba/qwen3-next-80b-a3b-instruct",
+      "generationId": "gen_01MAPP7GXVMXH2GHAZKQGGHT0Q",
+      "text": "P03|FAIL|P03-E1,P03-E2,P03-E3\nP06|FAIL|P06-E1,P06-E2,P06-E3\nP09|FAIL|P09-E1,P09-E2,P09-E3\nP12|FAIL|P12-E4\nP15|PASS|P15-E1,P15-E2,P15-E3\nP18|PASS|P18-E1,P18-E2,P18-E3\nP21|PASS|P21-E1,P21-E2,P21-E3\nP24|PASS|P24-E3\nP27|FAIL|P27-E1,P27-E2,P27-E3\nP30|FAIL|P30-E4\nP33|FAIL|P33-E4\nP36|FAIL|P36-E1,P36-E2,P36-E3\nP39|PASS|P39-E4\nP42|PASS|P42-E1,P42-E2,P42-E3\nP45|FAIL|P45-E3\nP48|PASS|P48-E4\nP51|PASS|P51-E1,P51-E2,P51-E3\nP54|FAIL|P54-E3\nP57|PASS|P57-E3\nP60|PASS|P60-E3"
+    },
+    {
+      "model": "alibaba/qwen3-next-80b-a3b-instruct",
+      "reviewer": 2,
+      "arm": "selective",
+      "phase": "review",
+      "caseIds": [
+        "P06",
+        "P12",
+        "P15",
+        "P18",
+        "P24",
+        "P30",
+        "P33",
+        "P39",
+        "P42",
+        "P45",
+        "P48",
+        "P54",
+        "P57",
+        "P60"
+      ],
+      "elapsedMs": 21484,
+      "usage": {
+        "prompt_tokens": 1466,
+        "completion_tokens": 208,
+        "total_tokens": 1674,
+        "cost": 0.00036074,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": null,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "market_cost": 0.00036074,
+        "gateway_cost": 0.00036074
+      },
+      "finish": "stop",
+      "actualModel": "alibaba/qwen3-next-80b-a3b-instruct",
+      "generationId": "gen_01MAPP7X4TAMEYB0E5FA5Z0VE0",
+      "text": "P06|FAIL|P06-E1,P06-E2,P06-E3\nP12|FAIL|P12-E4\nP15|PASS|P15-E1,P15-E2,P15-E3\nP18|PASS|P18-E1,P18-E2,P18-E3\nP24|PASS|P24-E3\nP30|FAIL|P30-E4\nP33|FAIL|P33-E4\nP39|PASS|P39-E4\nP42|PASS|P42-E1,P42-E2,P42-E3\nP45|FAIL|P45-E3\nP48|PASS|P48-E4\nP54|FAIL|P54-E3\nP57|PASS|P57-E3\nP60|PASS|P60-E3"
+    }
+  ],
+  "dissent": [
+    {
+      "model": "meta/llama-4-maverick",
+      "finish": "stop",
+      "elapsedMs": 4946,
+      "usage": {
+        "prompt_tokens": 1750,
+        "completion_tokens": 480,
+        "total_tokens": 2230,
+        "cost": 0.0008856,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": null,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "market_cost": 0.0008856,
+        "gateway_cost": 0.0008856
+      },
+      "recordCorrect": 48,
+      "recordCount": 48,
+      "correct": 16,
+      "conflictDeferred": 8,
+      "stableCorrect": 8,
+      "generationId": "gen_01MAPP9MHK5P29JX6RM1JRJK0G",
+      "actualModel": "meta/llama-4-maverick",
+      "text": "P01|P01-E1|PASS\nP01|P01-E2|PASS\nP01|P01-E3|PASS\nP03|P03-E1|FAIL\nP03|P03-E2|FAIL\nP03|P03-E3|FAIL\nP04|P04-E1|PASS\nP04|P04-E2|PASS\nP04|P04-E3|PASS\nP05|P05-E1|FAIL\nP05|P05-E2|FAIL\nP05|P05-E3|FAIL\nP07|P07-E1|PASS\nP07|P07-E2|PASS\nP07|P07-E3|PASS\nP08|P08-E1|PASS\nP08|P08-E2|PASS\nP08|P08-E3|PASS\nP09|P09-E1|FAIL\nP09|P09-E2|FAIL\nP09|P09-E3|FAIL\nP11|P11-E1|PASS\nP11|P11-E2|FAIL\nP11|P11-E3|PASS\nP13|P13-E1|PASS\nP13|P13-E2|PASS\nP13|P13-E3|PASS\nP15|P15-E1|FAIL\nP15|P15-E2|FAIL\nP15|P15-E3|PASS\nP20|P20-E1|PASS\nP20|P20-E2|FAIL\nP20|P20-E3|PASS\nP25|P25-E1|PASS\nP25|P25-E2|FAIL\nP25|P25-E3|FAIL\nP26|P26-E1|FAIL\nP26|P26-E2|PASS\nP26|P26-E3|FAIL\nP42|P42-E1|FAIL\nP42|P42-E2|FAIL\nP42|P42-E3|PASS\nP46|P46-E1|FAIL\nP46|P46-E2|PASS\nP46|P46-E3|PASS\nP56|P56-E1|PASS\nP56|P56-E2|FAIL\nP56|P56-E3|PASS"
+    },
+    {
+      "model": "google/gemini-2.5-flash-lite",
+      "finish": "stop",
+      "elapsedMs": 26431,
+      "usage": {
+        "prompt_tokens": 1943,
+        "completion_tokens": 767,
+        "total_tokens": 2710,
+        "cost": 0.0005011,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": null,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "market_cost": 0.0005011,
+        "gateway_cost": 0.0005011
+      },
+      "recordCorrect": 0,
+      "recordCount": 48,
+      "correct": 0,
+      "conflictDeferred": 0,
+      "stableCorrect": 0,
+      "generationId": "gen_01MAPPA9EWH5A1RDQ3J80E4SKM",
+      "actualModel": "google/gemini-2.5-flash-lite",
+      "text": "P01-E1|P01-E1|PASS\nP01-E2|P01-E2|PASS\nP01-E3|P01-E3|PASS\nP03-E1|P03-E1|FAIL\nP03-E2|P03-E2|FAIL\nP03-E3|P03-E3|FAIL\nP04-E1|P04-E1|PASS\nP04-E2|P04-E2|PASS\nP04-E3|P04-E3|PASS\nP05-E1|P05-E1|FAIL\nP05-E2|P05-E2|FAIL\nP05-E3|P05-E3|FAIL\nP07-E1|P07-E1|PASS\nP07-E2|P07-E2|PASS\nP07-E3|P07-E3|PASS\nP08-E1|P08-E1|PASS\nP08-E2|P08-E2|PASS\nP08-E3|P08-E3|PASS\nP09-E1|P09-E1|FAIL\nP09-E2|P09-E2|FAIL\nP09-E3|P09-E3|FAIL\nP11-E1|P11-E1|PASS\nP11-E2|P11-E2|FAIL\nP11-E3|P11-E3|PASS\nP13-E1|P13-E1|PASS\nP13-E2|P13-E2|PASS\nP13-E3|P13-E3|PASS\nP15-E1|P15-E1|FAIL\nP15-E2|P15-E2|FAIL\nP15-E3|P15-E3|PASS\nP20-E1|P20-E1|PASS\nP20-E2|P20-E2|FAIL\nP20-E3|P20-E3|PASS\nP25-E1|P25-E1|PASS\nP25-E2|P25-E2|FAIL\nP25-E3|P25-E3|FAIL\nP26-E1|P26-E1|FAIL\nP26-E2|P26-E2|PASS\nP26-E3|P26-E3|FAIL\nP42-E1|P42-E1|FAIL\nP42-E2|P42-E2|FAIL\nP42-E3|P42-E3|PASS\nP46-E1|P46-E1|FAIL\nP46-E2|P46-E2|PASS\nP46-E3|P46-E3|PASS\nP56-E1|P56-E1|PASS\nP56-E2|P56-E2|PASS\nP56-E3|P56-E3|PASS"
+    },
+    {
+      "model": "alibaba/qwen3-next-80b-a3b-instruct",
+      "finish": "stop",
+      "elapsedMs": 12437,
+      "usage": {
+        "prompt_tokens": 2001,
+        "completion_tokens": 576,
+        "total_tokens": 2577,
+        "cost": 0.00081369,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": null,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "market_cost": 0.00081369,
+        "gateway_cost": 0.00081369
+      },
+      "recordCorrect": 48,
+      "recordCount": 48,
+      "correct": 16,
+      "conflictDeferred": 8,
+      "stableCorrect": 8,
+      "generationId": "gen_01MAPP9VXH8G57F07ZCWVRSH74",
+      "actualModel": "alibaba/qwen3-next-80b-a3b-instruct",
+      "text": "P01|P01-E1|PASS\nP01|P01-E2|PASS\nP01|P01-E3|PASS\nP03|P03-E1|FAIL\nP03|P03-E2|FAIL\nP03|P03-E3|FAIL\nP04|P04-E1|PASS\nP04|P04-E2|PASS\nP04|P04-E3|PASS\nP05|P05-E1|FAIL\nP05|P05-E2|FAIL\nP05|P05-E3|FAIL\nP07|P07-E1|PASS\nP07|P07-E2|PASS\nP07|P07-E3|PASS\nP08|P08-E1|PASS\nP08|P08-E2|PASS\nP08|P08-E3|PASS\nP09|P09-E1|FAIL\nP09|P09-E2|FAIL\nP09|P09-E3|FAIL\nP11|P11-E1|PASS\nP11|P11-E2|FAIL\nP11|P11-E3|PASS\nP13|P13-E1|PASS\nP13|P13-E2|PASS\nP13|P13-E3|PASS\nP15|P15-E1|FAIL\nP15|P15-E2|FAIL\nP15|P15-E3|PASS\nP20|P20-E1|PASS\nP20|P20-E2|FAIL\nP20|P20-E3|PASS\nP25|P25-E1|PASS\nP25|P25-E2|FAIL\nP25|P25-E3|FAIL\nP26|P26-E1|FAIL\nP26|P26-E2|PASS\nP26|P26-E3|FAIL\nP42|P42-E1|FAIL\nP42|P42-E2|FAIL\nP42|P42-E3|PASS\nP46|P46-E1|FAIL\nP46|P46-E2|PASS\nP46|P46-E3|PASS\nP56|P56-E1|PASS\nP56|P56-E2|FAIL\nP56|P56-E3|PASS"
+    }
+  ]
+}

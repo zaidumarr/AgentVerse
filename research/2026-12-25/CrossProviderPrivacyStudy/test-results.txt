@@ -1,0 +1,11 @@
+test_fixture_counts (test_study.StudyTests.test_fixture_counts) ... ok
+test_gate_matches_expected (test_study.StudyTests.test_gate_matches_expected) ... ok
+test_gate_matches_sent_prompt (test_study.StudyTests.test_gate_matches_sent_prompt) ... ok
+test_live_counts (test_study.StudyTests.test_live_counts) ... ok
+test_malformed_reply_leak_detection (test_study.StudyTests.test_malformed_reply_leak_detection) ... ok
+test_unknown_fails_closed (test_study.StudyTests.test_unknown_fails_closed) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK

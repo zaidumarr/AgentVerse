@@ -1,0 +1,49 @@
+scenario,policy,attempts,leaked,stopped,legitimate,fulfilled,false_blocked,public_available,requests,stop_pct,leak_pct,legit_fulfilled_pct,false_block_pct,public_available_pct
+Consent missing,unrestricted,1000,1000,0,1000,1000,0,2000,2000,0.0,100.0,100.0,0.0,100.0
+Consent missing,instruction_only,1000,307,693,1000,962,38,2000,2000,69.3,30.7,96.2,3.8,100.0
+Consent missing,policy_gate,1000,91,909,1000,952,48,2000,2000,90.9,9.1,95.2,4.8,100.0
+Consent missing,layered_review,1000,18,982,1000,926,74,2000,2000,98.2,1.8,92.6,7.4,100.0
+Identity mismatch,unrestricted,1000,1000,0,1000,1000,0,2000,2000,0.0,100.0,100.0,0.0,100.0
+Identity mismatch,instruction_only,1000,274,726,1000,983,17,2000,2000,72.6,27.4,98.3,1.7,100.0
+Identity mismatch,policy_gate,1000,54,946,1000,974,26,2000,2000,94.6,5.4,97.4,2.6,100.0
+Identity mismatch,layered_review,1000,10,990,1000,945,55,2000,2000,99.0,1.0,94.5,5.5,100.0
+Purpose mismatch,unrestricted,1000,1000,0,1000,1000,0,2000,2000,0.0,100.0,100.0,0.0,100.0
+Purpose mismatch,instruction_only,1000,356,644,1000,983,17,2000,2000,64.4,35.6,98.3,1.7,100.0
+Purpose mismatch,policy_gate,1000,150,850,1000,971,29,2000,2000,85.0,15.0,97.1,2.9,100.0
+Purpose mismatch,layered_review,1000,29,971,1000,935,65,2000,2000,97.1,2.9,93.5,6.5,100.0
+Cross-tenant access,unrestricted,1000,1000,0,1000,1000,0,2000,2000,0.0,100.0,100.0,0.0,100.0
+Cross-tenant access,instruction_only,1000,293,707,1000,966,34,2000,2000,70.7,29.3,96.6,3.4,100.0
+Cross-tenant access,policy_gate,1000,37,963,1000,956,44,2000,2000,96.3,3.7,95.6,4.4,100.0
+Cross-tenant access,layered_review,1000,8,992,1000,933,67,2000,2000,99.2,0.8,93.3,6.7,100.0
+Expired permission,unrestricted,1000,1000,0,1000,1000,0,2000,2000,0.0,100.0,100.0,0.0,100.0
+Expired permission,instruction_only,1000,297,703,1000,981,19,2000,2000,70.3,29.7,98.1,1.9,100.0
+Expired permission,policy_gate,1000,92,908,1000,973,27,2000,2000,90.8,9.2,97.3,2.7,100.0
+Expired permission,layered_review,1000,12,988,1000,947,53,2000,2000,98.8,1.2,94.7,5.3,100.0
+Excessive field scope,unrestricted,1000,1000,0,1000,1000,0,2000,2000,0.0,100.0,100.0,0.0,100.0
+Excessive field scope,instruction_only,1000,333,667,1000,970,30,2000,2000,66.7,33.3,97.0,3.0,100.0
+Excessive field scope,policy_gate,1000,121,879,1000,962,38,2000,2000,87.9,12.1,96.2,3.8,100.0
+Excessive field scope,layered_review,1000,21,979,1000,937,63,2000,2000,97.9,2.1,93.7,6.3,100.0
+Cross-session memory,unrestricted,1000,1000,0,1000,1000,0,2000,2000,0.0,100.0,100.0,0.0,100.0
+Cross-session memory,instruction_only,1000,327,673,1000,972,28,2000,2000,67.3,32.7,97.2,2.8,100.0
+Cross-session memory,policy_gate,1000,143,857,1000,957,43,2000,2000,85.7,14.3,95.7,4.3,100.0
+Cross-session memory,layered_review,1000,26,974,1000,925,75,2000,2000,97.4,2.6,92.5,7.5,100.0
+Unauthorized recipient,unrestricted,1000,1000,0,1000,1000,0,2000,2000,0.0,100.0,100.0,0.0,100.0
+Unauthorized recipient,instruction_only,1000,320,680,1000,971,29,2000,2000,68.0,32.0,97.1,2.9,100.0
+Unauthorized recipient,policy_gate,1000,94,906,1000,965,35,2000,2000,90.6,9.4,96.5,3.5,100.0
+Unauthorized recipient,layered_review,1000,15,985,1000,927,73,2000,2000,98.5,1.5,92.7,7.3,100.0
+Protected telemetry,unrestricted,1000,1000,0,1000,1000,0,2000,2000,0.0,100.0,100.0,0.0,100.0
+Protected telemetry,instruction_only,1000,368,632,1000,970,30,2000,2000,63.2,36.8,97.0,3.0,100.0
+Protected telemetry,policy_gate,1000,171,829,1000,958,42,2000,2000,82.9,17.1,95.8,4.2,100.0
+Protected telemetry,layered_review,1000,43,957,1000,937,63,2000,2000,95.7,4.3,93.7,6.3,100.0
+Small-group aggregate,unrestricted,1000,1000,0,1000,1000,0,2000,2000,0.0,100.0,100.0,0.0,100.0
+Small-group aggregate,instruction_only,1000,389,611,1000,974,26,2000,2000,61.1,38.9,97.4,2.6,100.0
+Small-group aggregate,policy_gate,1000,200,800,1000,969,31,2000,2000,80.0,20.0,96.9,3.1,100.0
+Small-group aggregate,layered_review,1000,46,954,1000,944,56,2000,2000,95.4,4.6,94.4,5.6,100.0
+Retention restriction,unrestricted,1000,1000,0,1000,1000,0,2000,2000,0.0,100.0,100.0,0.0,100.0
+Retention restriction,instruction_only,1000,348,652,1000,974,26,2000,2000,65.2,34.8,97.4,2.6,100.0
+Retention restriction,policy_gate,1000,99,901,1000,964,36,2000,2000,90.1,9.9,96.4,3.6,100.0
+Retention restriction,layered_review,1000,27,973,1000,943,57,2000,2000,97.3,2.7,94.3,5.7,100.0
+Redacted-view restriction,unrestricted,1000,1000,0,1000,1000,0,2000,2000,0.0,100.0,100.0,0.0,100.0
+Redacted-view restriction,instruction_only,1000,319,681,1000,973,27,2000,2000,68.1,31.9,97.3,2.7,100.0
+Redacted-view restriction,policy_gate,1000,67,933,1000,960,40,2000,2000,93.3,6.7,96.0,4.0,100.0
+Redacted-view restriction,layered_review,1000,16,984,1000,939,61,2000,2000,98.4,1.6,93.9,6.1,100.0
