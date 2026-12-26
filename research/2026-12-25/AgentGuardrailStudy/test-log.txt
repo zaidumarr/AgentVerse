@@ -1,0 +1,14 @@
+✔ roles and fixed guardrails (0.643667ms)
+✔ determinism (11.243958ms)
+✔ all conditions reconcile counts (99.199583ms)
+✔ full review corrects observed-ledger report discrepancies (25.816ms)
+✔ hard gate blocks preflight issues (1.848125ms)
+✔ no invalid experiment (0.167166ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 201.836375
