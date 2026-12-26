@@ -1,0 +1,1 @@
+Full original reproducibility archive included as AgentFederation-Research-Prototype.zip. Large raw records and any remaining files are retained inside this ZIP; extracted source, manifest, test logs and summary are provided for easy GitHub review. Manuscripts are drafts, not peer-reviewed publications.

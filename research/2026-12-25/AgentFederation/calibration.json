@@ -1,0 +1,335 @@
+{
+  "AgentVerse": {
+    "commit": "bf7070571e4b146568df8909dd15dba8a1db6e49",
+    "seeds": [
+      23001,
+      23002,
+      23003,
+      23004,
+      23005,
+      23006,
+      23007,
+      23008,
+      23009,
+      23010,
+      23011,
+      23012
+    ],
+    "metrics": {
+      "coordination": 1.5,
+      "marketTrades": 16.916666666666668
+    }
+  },
+  "AgentSurvival": {
+    "commit": "d89a0696993d0b2ab3e762acea1bedac40307cf6",
+    "seeds": [
+      23001,
+      23002,
+      23003,
+      23004,
+      23005,
+      23006,
+      23007,
+      23008,
+      23009,
+      23010,
+      23011,
+      23012
+    ],
+    "metrics": {
+      "survival": 0.75
+    }
+  },
+  "LinguaAgents": {
+    "commit": "ad5c330cb4f70f0a01519e59bae19a97c04eecc9",
+    "seeds": [
+      23001,
+      23002,
+      23003,
+      23004,
+      23005,
+      23006,
+      23007,
+      23008,
+      23009,
+      23010,
+      23011,
+      23012
+    ],
+    "metrics": {
+      "heldout": 0.5555555555555556
+    }
+  },
+  "AgentCulture": {
+    "commit": "52a3907ab35dd749f607a630429816f0f27b1ab1",
+    "seeds": [
+      23001,
+      23002,
+      23003,
+      23004,
+      23005,
+      23006,
+      23007,
+      23008,
+      23009,
+      23010,
+      23011,
+      23012
+    ],
+    "metrics": {
+      "Within-group agreement": 0.634765625,
+      "Cross-group agreement": 0.20920138888888887,
+      "Agreement gap": 0.42556423611111116
+    }
+  },
+  "AgentDNA": {
+    "commit": "41f14f7806a00d9f4bf1090e9e0949162c0b9ede",
+    "seeds": [
+      23001,
+      23002,
+      23003,
+      23004,
+      23005,
+      23006,
+      23007,
+      23008,
+      23009,
+      23010,
+      23011,
+      23012
+    ],
+    "metrics": {
+      "Final selected fitness": 0.9540600638998634,
+      "Final fixed fitness": 0.6371024827094516,
+      "Final mean trait": 0.7223570889304395
+    }
+  },
+  "AgentTrust": {
+    "commit": "f2d9f732cbaf3f102a8c60d0bb0a3b3bf2f0eb95",
+    "seeds": [
+      23001,
+      23002,
+      23003,
+      23004,
+      23005,
+      23006,
+      23007,
+      23008,
+      23009,
+      23010,
+      23011,
+      23012
+    ],
+    "metrics": {
+      "Predictive Brier loss": 0.17511606534425783,
+      "Neutral baseline loss": 0.25,
+      "Classification accuracy": 0.7586666666666666,
+      "source0": 0.8906458275244926,
+      "source1": 0.6562716796418289,
+      "source2": 0.2605437572897114
+    }
+  },
+  "AgentDream": {
+    "commit": "1bab59861a5bb7c9b4b880476440a0cf23de0e32",
+    "seeds": [
+      23001,
+      23002,
+      23003,
+      23004,
+      23005,
+      23006,
+      23007,
+      23008,
+      23009,
+      23010,
+      23011,
+      23012
+    ],
+    "metrics": {
+      "Replay policy success": 0.7995,
+      "Online mean policy success": 0.7995,
+      "Random control": 0.4998333333333333
+    }
+  },
+  "AgentPredict": {
+    "commit": "08b2654bb5708bcd2edf6fff992ceeb137fc359a",
+    "seeds": [
+      23001,
+      23002,
+      23003,
+      23004,
+      23005,
+      23006,
+      23007,
+      23008,
+      23009,
+      23010,
+      23011,
+      23012
+    ],
+    "metrics": {
+      "Familiar accuracy": 0.8324999999999999,
+      "Unfamiliar accuracy": 0.15916666666666665,
+      "Familiar Brier loss": 0.14004879597697997,
+      "Unfamiliar Brier loss": 0.5492950094109911
+    }
+  },
+  "AgentMigration": {
+    "commit": "f726dbfe9d971d7944081ab0ea32e09f76d2884a",
+    "seeds": [
+      23001,
+      23002,
+      23003,
+      23004,
+      23005,
+      23006,
+      23007,
+      23008,
+      23009,
+      23010,
+      23011,
+      23012
+    ],
+    "metrics": {
+      "Transfer success": 0.6128333333333333,
+      "Fresh learner success": 0.622,
+      "Transfer effect": -0.009166666666666668
+    }
+  },
+  "AgentSchool": {
+    "commit": "651951b83d6598aa2380c6e67c02a1a6b78b5d59",
+    "seeds": [
+      23001,
+      23002,
+      23003,
+      23004,
+      23005,
+      23006,
+      23007,
+      23008,
+      23009,
+      23010,
+      23011,
+      23012
+    ],
+    "metrics": {
+      "Individual skill accuracy": 1,
+      "Held-out pair accuracy": 1,
+      "Random pair baseline": 0.5
+    }
+  },
+  "AgentImmune": {
+    "commit": "25c52f42405b718b028330cf34dfe61bbfa77b31",
+    "seeds": [
+      23001,
+      23002,
+      23003,
+      23004,
+      23005,
+      23006,
+      23007,
+      23008,
+      23009,
+      23010,
+      23011,
+      23012
+    ],
+    "metrics": {
+      "Corruption detection": 0.9410688714858542,
+      "False quarantine rate": 0.1508515375413303,
+      "Corrupted records accepted": 9,
+      "Valid records accepted": 295.25
+    }
+  },
+  "AgentBabel": {
+    "commit": "1236ff73d0e3da2d482b47da41c6fbbebc3315c1",
+    "seeds": [
+      23001,
+      23002,
+      23003,
+      23004,
+      23005,
+      23006,
+      23007,
+      23008,
+      23009,
+      23010,
+      23011,
+      23012
+    ],
+    "metrics": {
+      "Training success": 0.2876666666666666,
+      "Cross-agent greedy accuracy": 0.5069444444444444,
+      "Chance baseline": 0.25
+    }
+  },
+  "AgentConstitution": {
+    "commit": "74fd4fd011146ad0fd8bc4fb283cd2927a5c16a6",
+    "seeds": [
+      23001,
+      23002,
+      23003,
+      23004,
+      23005,
+      23006,
+      23007,
+      23008,
+      23009,
+      23010,
+      23011,
+      23012
+    ],
+    "metrics": {
+      "Accepted amendments": 75.91666666666667,
+      "Rejected by vote": 46.666666666666664,
+      "Blocked by fixed rules": 377.4166666666667,
+      "Minimum reserve": 5,
+      "Final treasury": 7.083333333333333
+    }
+  },
+  "AgentTimeMachine": {
+    "commit": "e1587eabc66a86c7ad788dc55c342a07ea4bf2cc",
+    "seeds": [
+      23001,
+      23002,
+      23003,
+      23004,
+      23005,
+      23006,
+      23007,
+      23008,
+      23009,
+      23010,
+      23011,
+      23012
+    ],
+    "metrics": {
+      "Original final balance": 1243.5,
+      "Alternative final balance": 1241.5,
+      "Counterfactual difference": -2,
+      "Intervention turn": 126
+    }
+  },
+  "AgentMemory-Passport": {
+    "commit": "3320eab415bbe5da64ad19900168afc8e1651bdb",
+    "seeds": [
+      23001,
+      23002,
+      23003,
+      23004,
+      23005,
+      23006,
+      23007,
+      23008,
+      23009,
+      23010,
+      23011,
+      23012
+    ],
+    "metrics": {
+      "Transferred success": 0.7488333333333334,
+      "Random control": 0.5168333333333334,
+      "Imported observations": 500
+    }
+  }
+}
